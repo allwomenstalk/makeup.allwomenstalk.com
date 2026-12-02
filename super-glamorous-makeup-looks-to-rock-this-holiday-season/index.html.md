@@ -1,61 +1,72 @@
 ---
-title: "8 Super Glamorous Makeup Looks to Rock This Holiday Season ..."
-description: "Maroon Lips and Smoky Eyes; Classic Glam; Golden Lady; Silver, Green and Red; Egyptian-like Black and Gold Look"
+title: "Holiday Party Makeup: Frosty Lids, Berry Lips, and a Look That Matches the Outfit"
+description: "Find holiday party makeup to match what you’re wearing. Try icy lids, a berry lip, a jewel-tone smoky eye, or a soft matte flush."
 url: "https://makeup.allwomenstalk.com/super-glamorous-makeup-looks-to-rock-this-holiday-season/"
 category: "makeup"
-last_updated: "2026-11-10"
+last_updated: "2026-12-02"
 ---
 
-# 8 Super Glamorous Makeup Looks to Rock This Holiday Season ...
+# Holiday Party Makeup: Frosty Lids, Berry Lips, and a Look That Matches the Outfit
 
-Makeup looks for holiday get to be a bit glitzier and bit more avant-garde than our regular everyday makeup and that’s of those very special reasons for which I love winter holidays! But hey, let’s not forget the fact that we can even bend the rules a bit when creating a perfect festive makeup look. Bold eyes, bold lips, glittery dust and the best thing about it is that, if you do it right, you don’t even have to pick just one! Seriously, how cool is that? Now, I know that makeup usually comes last and that we often don’t even think about it until it’s time to plaster it on, dress up and rush out, which is why I’m sure this handy list of video tutorials will come handy at this particular moment! Check them out now because this is the perfect time to pick amazing makeup for Christmas as well as a New Year’s Eve party look that won’t go unnoticed!
+Pick your holiday party makeup after you’ve decided what you’re wearing. Sparkly clothes play well with fresh skin and a glossy lip. A simple black dress leaves space for an emerald smoky eye, a thin sweep of icy color, or the berry lipstick you usually save for somewhere special. Choose the feature you’d most enjoy seeing in the pictures, then give it a little space.
 
-## 1. Maroon Lips and Smoky Eyes
+[ELLE’s party beauty guide](https://www.elle.com/beauty/a74526799/best-celebrity-inspired-holiday-party-beauty-looks-2026/) asks makeup artists Rose Siard and Jeanine Lobell how they’d dress up a face. Their ideas range from [frosted lids](#frosted-lids) to a [matte flush](#soft-or-matte). It helps to look at both your face and your outfit in the light where you’ll be getting ready, then make one last check away from the brightest mirror.
 
-Yes, yes and yes! Holiday season is one of those rare occasions in which you do get to make everything pop! Big, sexy eyes – checked! Lush, bold lips –checked! Trendy colors – checked! Don’t know about you but this definitely needs to go on my list of best makeup looks for holiday to experiment with before the big day! Take a peek, I’m sure you’re going to love it! And that handy eye widening trick is absolutely fantastic!
+## Match the finish to your outfit
 
-## 2. Classic Glam
+Lobell likes soft makeup with clothes that already have a lot going on, and a more dramatic eye or lip with a simple dress. That gives you a way to decide what to spend time on. With a textured collar or statement earrings, try a quiet eye and rosy gloss. With a low neckline and almost no jewelry, a richer eye can be the first thing you see. If you love a bold lip and a bold outfit together, keep the finish of the lip straightforward so the two colors can hold their own.
 
-Not sure about the dark on dark combo? No problem – classic glam is a fool proof festive makeup look you can go for and look fab even if you don’t have a lot of time for experimenting. Set the bar even higher this year with this amazing classically beautiful yet just a tad bit different idea and let the year end with nothing less than tons of compliments! Yes, velvety, low-lighted lips, seriously runway-worthy eyeliner and flawless satiny skin really do spell perfection.
+What you’re wearing
+A makeup idea to try
 
-## 3. Golden Lady
+Sequins, beads, or a metallic skirt
+Fresh-looking skin, separated lashes, and a softly tinted gloss.
 
-Say yes to festive glitz and be the bell of the ball this Christmas or New Year’s Eve! Seriously, ladies, how can we even discuss holiday makeup without mentioning glitter as well as gold, silver and all shades of green? And here’s a makeup look for holidays you won’t be able to resist! Glamorous, sparkly gold mixed with some reddish smoky effect, neatly lined cat-eye and nude sure looks like a holiday no-brainer, doesn’t it?
+A plain dark dress or simple suit
+A blurred navy or emerald eye, or a rich berry lip.
 
-## 4. Silver, Green and Red
+Velvet, matte wool, or a fine knit
+Sheer frost on the lid or a flushed cheek.
 
-Now that we’ve mentioned sparkles – here’s another great makeup look for holidays you may want to experiment with! Extraordinary time of the year deserves extraordinary eye makeup and this shading technique, my ladies, is guaranteed to make your eyes pop! Pair your fabulous pair op peepers with neutral, glazed but not sparkly lips and you’re all set!
+A satin top or dress
+Coordinated tones in a soft lip and cheek, or a spot of light at the inner corner.
 
-## 5. Egyptian-like Black and Gold Look
+## Icy or color-shifting lids
 
-Extraordinary? We have yet to see extraordinary and this super talented makeup artist is definitely ready to do some show and tell! Well, show rather than tell but that’s okay because that’s all we need in order to try to recreate this look for the holidays! Totally amazing, isn’t it?
+Siard recommends frost and duo-chrome shadows for the holidays. Press a sheer wash onto the mobile lid, blend the edge, and check it with your eyes open. Start with less than you think you’ll need. The shift is easiest to see when you move and can look different from straight ahead under a bathroom light. With a bolder hue, keep the rest close to your own coloring and add more shadow only where you want more reflection.
 
-## 6. Naughty or Nice?
+If you prefer the effect on the mouth, [frost lipstick](https://makeup.allwomenstalk.com/frost-lipstick/) can give a similarly cool finish. Keeping the edges soft makes it easier to wear with a little mascara and minimal cheek color. If you have a highly reflective necklace near your face, try the full combination in a quick photo before leaving.
 
-Have you been a naughty girl this year or a poster girl for nice? Well, one thing is for sure- if you choose this look to end the year with, I can definitely see you’ve done your fashion-related homework! Popular color plus all the glitz plus an ultra sexy, smoky effect equals a perfect party look and, I don’t know exactly why, but to me, it looks like a perfect match for a trendy, velvet outfit! What do you think?
+## A berry lip with fresh skin
 
-## 7. Classy Gold
+Lobell likes a berry lip with a little well-placed shimmer or a flushed cheek. A sheer stain is easy to touch up after a drink. An opaque berry takes longer to put on but can carry a whole look, especially with a simple wool coat. Blot, check the edges, and take the lipstick with you if you’ll be eating. There are different depths to try in our [berry lips guide](https://makeup.allwomenstalk.com/berry-lips/), from brighter raspberry to a deeper blackberry look.
 
-Yeah, I’m a sucker for gold and sparkles! But hey, how many times a year do we get to use all those wonderful shimmery products? Well, time to put them into a good use and get busy creating this trendy, festive, totally glamorous look! Don’t forget lush burgundy lips either!
+For the cheek, start where you’d naturally flush after walking in the cold and blend outward. Keep any highlight close to the area you actually want to draw attention to. A touch at the inner corner can be enough to connect the eyes and the cheek without asking them to compete with the lip.
 
-## 8. Winter Greens
+## A jewel-tone smoky eye
 
-And last but definitely not the least bit interesting – a fantastic winter green and glam gold makeup look that’s going to make your head spin! Or make everyone else’s heads spin complete with the jaw drop, tongue sticking out thing! Yes, a definite holiday DO, especially if you’re planning on toning it down in the lipstick department. Take a look and see for yourself.
+Lobell suggests navy or emerald for a dramatic eye. Put the color near the lash line first and smudge it just high enough to be seen. Dark color can appear much heavier once you’ve added mascara, so assess it halfway through. A small brush lets you make the outer corner a little deeper without redoing the whole lid.
 
-Ah, so many festive make up looks to choose from! Thank God for both Christmas and New Year’s Eve parties! But hey, there’s also old calendar orthodox Christmas and Chinese New Year – just in case you can’t possibly pick only two! Lol! But, tell me, what are you going to be wearing and how do you plan to do your makeup for the holidays?
+Look for contrast with what you’re wearing. Emerald can carry a simple dark top, while a navy smoky eye looks different against silver jewelry than it does against gold. For another way to take the look further, see [the full glam makeup guide](https://makeup.allwomenstalk.com/lovely-ways-to-achieve-a-glamorous-makeup-look/).
+
+## Soft shine or a matte flush
+
+Siard offers an inner-corner highlight for anyone who likes just a little shimmer. If you’d rather skip sparkle, build blush gradually and keep the eye soft. Lobell’s idea of echoing a nude shade and a similar glow across a few features gives you a more finished version of daily makeup. Take a photo with and without direct light if you’re deciding how much shine you want.
+
+Leave room for your hair in the final check. A dramatic part or an undone updo changes how much of your makeup can be seen from each side. Our [Christmas party hairstyles](https://hair.allwomenstalk.com/the-most-festive-hairstyles-to-wear-in-christmas-card-photos/) can help if you need something that looks good while you’re getting dressed and holds up by the time people start taking pictures.
 
 ## Related Posts
 
-- [loreal paris le stylo eye shadow conquest](https://beauty.allwomenstalk.com/makeup-brushes-you-need-to-own/)
-- [best gold beauty products](https://makeup.allwomenstalk.com/great-gold-beauty-products-to-try-out/)
-- [7 Versatile Beauty Products for Your Daily Beauty ...](https://beauty.allwomenstalk.com/versatile-beauty-products-for-your-daily-beauty-routine/)
-- [paris la palette timeless spark](https://makeup.allwomenstalk.com/amazing-color-palette-makeup-pieces-for-spring/)
-- [vegan cosmetics list](https://makeup.allwomenstalk.com/vegan-makeup-products/)
-- [loreal paris color riche stylo eye bottomless](https://beauty.allwomenstalk.com/beauty-buys-too-pretty-to-use/)
 - [9 Cult Beauty Products Worth Their Hype ...](https://beauty.allwomenstalk.com/cult-beauty-products-worth-their-hype/)
-- [7 Cool Glitter Beauty Buys ...](https://beauty.allwomenstalk.com/cool-glitter-beauty-buys/)
+- [best gold beauty products](https://makeup.allwomenstalk.com/great-gold-beauty-products-to-try-out/)
+- [loreal paris le stylo eye shadow conquest](https://beauty.allwomenstalk.com/makeup-brushes-you-need-to-own/)
+- [loreal paris color riche stylo eye bottomless](https://beauty.allwomenstalk.com/beauty-buys-too-pretty-to-use/)
+- [vegan cosmetics list](https://makeup.allwomenstalk.com/vegan-makeup-products/)
 - [8 Makeup Collections of 2013 I Can't Wait for ...](https://makeup.allwomenstalk.com/makeup-collections-of-i-cant-wait-for/)
 - [11 Beauty Products I'm Thankful for ...](https://beauty.allwomenstalk.com/beauty-products-im-thankful-for/)
+- [7 Cool Glitter Beauty Buys ...](https://beauty.allwomenstalk.com/cool-glitter-beauty-buys/)
+- [paris la palette timeless spark](https://makeup.allwomenstalk.com/amazing-color-palette-makeup-pieces-for-spring/)
+- [7 Versatile Beauty Products for Your Daily Beauty ...](https://beauty.allwomenstalk.com/versatile-beauty-products-for-your-daily-beauty-routine/)
 - [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
 - [8 Amazing Makeup Must-Haves for Winter You Simply ...](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
 
