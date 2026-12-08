@@ -1,89 +1,91 @@
 ---
-title: "10 Tips and Tricks to Help Girls Who Suck at Winged Eyeliner ..."
-description: "Draw Flick towards Rather than Away; Rough Sketch First; Dark Eye Shadow First; Use a Spoon!; Scotch Tape"
+title: "Bold Winged Eyeliner Is Back: Four Chanel-Inspired Looks and Ten Practical Tips"
+description: "Rome runway makeup made a case for a bigger flick. Here’s how to try the look, including a softer version for a first attempt."
 url: "https://makeup.allwomenstalk.com/tips-for-girls-who-suck-at-winged-eye-liner/"
 category: "makeup"
-last_updated: "2026-11-10"
+last_updated: "2026-12-08"
 ---
 
-# 10 Tips and Tricks to Help Girls Who Suck at Winged Eyeliner ...
+# Bold Winged Eyeliner Is Back: Four Chanel\-Inspired Looks and Ten Practical Tips
 
-Have you tried and tried, then tried again to create perfect wings with your eyeliner? And yet you still can’t master it. If you have to apply, wipe repeat, end up with something that looks more like a leg than a wing, these tips are for you.
+Winged eyeliner took four different forms at Chanel’s Métiers d’Art show in Rome. Some wings spread almost all the way across the eyelid. Others split into two points or ended in a few fine marks near the outer lashes. [Allure’s runway report](https://www.allure.com/story/chanel-metiers-dart-2027-winged-eyeliner) identified Lucia Pieroni as the makeup lead and named Chanel’s Noir eyeliner pen among the products used.
 
-## 1. Draw Flick towards Rather than Away
+The difference between a thick wing and a hard-to-wear one comes down to how the shape sits with your eye open. Choose [one of the runway variations](#looks), then use [the practical drawing tips](#tips) to make it fit the lid you have. Keep a pencil version in reserve if you’d rather give yourself time to adjust the shape.
 
-![Draw Flick towards Rather than Away](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/o0/pd/x2dcy1me573d099baaf27542025174_500x500.jpg)
+## Four ways to draw the wing
 
-One of the best tips for how to do winged eyeliner is to get in the habit of drawing the flick towards your eye rather than away from it. While most choose to do it by working from the inner crease of the eye going out, many makeup artists actually say that it’s much easier to do it in the opposite way because you have much more control when you begin from the outside and work your way in. It creates a kind of blueprint that you can work with and have much more control.
+![Four eyeliner details with a bold wing, metallic double wing, fine wing and smoky finish](https://img.allw.mn/uploads/tips-for-girls-who-suck-at-winged-eye-liner-outfit-guide-1796749212775.webp)
 
-## 2. Rough Sketch First
+_Four runway-inspired approaches. AI-generated illustrations, separate from the actual runway looks._
 
-![Rough Sketch First](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/tt/eb/ddqspbws573d064f13632429336162_499x499.jpg)
+### The fully graphic wing
 
-If you use both an eye pencil and a liquid eyeliner to achieve your wings, then it’s always a good idea to draw a rough outline of how you want your wings to look with the pencil before you commit to applying the liquid liner. This will give you a template to work with and you can easily use a damp cotton tip to get rid of any marks that are left behind after you have applied the perfect flick!
+[Kate on Beauty’s backstage breakdown](https://www.kateonbeauty.com/chanel-metiers-dart-2027-a-roma-dietro-le-quinte-del-beauty-look-firmato-lucia-pieroni/) describes layering stronger black liner over a black pencil base. Draw the outside edge first and fill just enough of the outer lid to see the shape when you open your eye. Then see whether you want more. The high-contrast edges make even a smaller version read clearly.
 
-## 3. Dark Eye Shadow First
+### A blue lid with two points
 
-![Dark Eye Shadow First](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/j5/kh/n8gjgd85573d070e0d857416751321_500x500.jpg)
+The second runway idea paired a silvery blue lid with diverging black wings. Think of the blue as the visible space between the lines. Use a modest upper wing and one shorter outer-lower point if you want to translate it for a party. When both wings reach exactly the same distance, it can be hard to tell them apart from a normal distance.
 
-Liquid eyeliner is probably the hardest product in the entire process to remove and start again if you happen to mess up, so to make it easier for you, try sketching the shape you desire with dark eye shadow first, then once you have it where you want it you can easily trace over this with the liquid liner that will seal the deal and solidify that wing in its rightful place!
+### A clean sixties flick with tiny strokes
 
-## 4. Use a Spoon!
+For this version, a clean outer flick is followed by a few fine, separate marks under the outer corner. [Vogue Adria’s Rome coverage](https://vogueadria.com/chanel-metiers-d-art-beauty-look-rome-60s/) describes deliberately visible lower strokes. Try two or three and leave a little space between them. A very sharp wing can hold the look together without having to fill the lid.
 
-![Use a Spoon!](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/ve/ho/ig3hh4sb573d5d5e0ab6e093737897_500x500.jpg)
+### A soft smoky wing
 
-Believe it or not, a simple spoon can make applying winged eyeliner so much easier than you would have thought! All you have to do is hold the handle of the spoon up to and against the corner of your eye and draw a simple straight line. After the straight line, you then trace around the edge of the spoon to create the all-important curve. Make sure not to go too far with the spoon curve though, you don’t a wing tip that almost reaches your ears!
+The backstage approach combined black pencil with deeper shadow before defining the wing with liquid. Blend at the outer corner and use the strongest black in the last part of the wing. This is the easiest place to begin if a fully graphic line leaves you making corrections for too long. For a softer daytime effect, the [ghost wing guide](https://makeup.allwomenstalk.com/this-easy-eyeliner-trend-is-about-to-be-huge-this-year/) has another way to make the flick visible through shadow.
 
-## 5. Scotch Tape
+## Ten small things that make a wing easier
 
-![Scotch Tape](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/m2/ht/tssl5ouy573d06fb4f9d0511262421_500x500.jpg)
+- **Mark the end first.** Choose a dot at the outer corner. Then draw toward the eye so you have a clear end point.
 
-Treat your eye area like a wall plug when you’re painting a room by sticking some protective scotch tape over it to achieve a nice clean line! You want to use the clear variety that isn’t super sticky, and you want to tape in an upward slant against your eye. You can trace along the edges of the tape and it will give a clean, crisp, satisfying flick.
+- **Sketch lightly with pencil.** You can see the angle before committing to the firmer edge of liquid.
 
-## 6. Business Card
+- **Try shadow as a guide.** A short line of dark shadow lets you see the general shape from a distance.
 
-![Business Card](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/ci/ps/ecmktsnb573d0c2164c9f605304422_556x556.jpg)
+- **Use a straight edge if that helps.** A clean card held outside the eye can give you a line to follow.
 
-If you don’t fancy the idea of sticking tape so close to your eyes, then you can always improvise the same sort of shape using a business card. Simply hold the edge of the card against the corner of your eye in the exact spot that you want the flick to be and just proceed to trace along the edge.
+- **Start on the eye you find harder.** It’s easier to match the second wing to the first than to keep correcting the first.
 
-## 7. No Squinting
+- **Open your eyes between passes.** Check the shape looking straight ahead instead of judging it only with one lid closed.
 
-![No Squinting](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/tm/d8/f5o3htzj573d0b4dd93d9084077885_600x600.jpg)
+- **Take the line in short sections.** Draw the tail and connect it to the lash line a little at a time.
 
-It can be really hard not to squint when you are putting something pointy close to your eye, but to achieve the very best possible results you need to try not to squint your eyes. A good way of doing this is by holding a mirror downwards; it will really help to relax your gaze.
+- **Pick the tool you can control.** A pencil lets you soften an edge. A pen makes a sharper mark where you place it.
 
-## 8. Use the Right Type of LIner
+- **Look at the shade in the light you’ll be in.** Brown-black can already give a strong outline in daylight. Deeper black makes the edge easier to see from across a dim room.
 
-![eyebrow, face, color, hair, cheek,](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/kx/hj/iqhvd17r58f7cea9797b7494711830_600x600.jpg)
+- **Rest your drawing hand.** Set an elbow on a flat surface and keep the mirror high enough that you can see the whole lid.
 
-Probably one of the first and most crucial rule of doing eyeliner is using the right one. If you're a beginner I recommend using a gel or even a liquid liner. Just be aware that liquid liner takes a bit longer to dry than gel. Your other choice would be a pencil liner, however this doesn't go on as smooth as the other two options.
+Keep the rest of your face as simple as you want. At the show, Vogue Adria emphasized luminous skin, tidy brows and lightly glossed lips. A quiet face gives the wing a lot of space. If you’re after a full December look, our [holiday party makeup guide](https://makeup.allwomenstalk.com/super-glamorous-makeup-looks-to-rock-this-holiday-season/) has other ways to balance frosty lids, lips and liner.
 
-## 9. Check Your Color
+## Choose a version for your eye shape and the evening
 
-![face, hair, eyebrow, nose, person,](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/n4/an/exql51n858f7ced01abf2939762868_600x600.jpg)
+If the edge of the wing vanishes into a fold when your eyes are open, take a step back from the mirror and mark the point that actually stays visible. Check the outer shape before adding color across the lid. You can move the visible tip or stop the line sooner and still get most of the effect. A smoky pencil version gives you more time to see what works.
 
-Different colors give different effects. If you like your lower waterline with white you'll look like you have bigger eyes whereas lining the bottom with nude makes you look more awake. Lining the top with black is a bold look, grey is soft, and navy is trendy. Check your color before using to see if it fits your look.
+For a party, begin with the finish you want. A matte black wing does a lot of work beside a glossy lip. Blue shadow with its own shine can take the focus when you keep the wing short. If you have ten minutes to get ready, pick a simple shape and one tool you know. The most recognizable part of the look is the direction of the outer line.
 
-## 10. Stop ShakY Hands
+_Cover image: AI-generated editorial illustration._
 
-![hair, face, eyebrow, nose, black hair,](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/v3/tc/uglhaswh58f7cedfc17db613274930_600x600.jpg)
+## References
 
-The struggle of shaky hands is real! To avoid this all together, plant your elbow on a firm and steady surface, and rest your pinky on your cheek to stabilize your hand even more. Using dots or dashes along the line you want your liner and then connecting them will also help your shaky hands from jerking and moving while applying.
+- [Winged eyeliner at Chanel’s Métiers d’Art show](https://www.allure.com/story/chanel-metiers-dart-2027-winged-eyeliner), Marci Robin, Allure, December 2, 2026.
 
-Now you can rock winged eyeliner with the best of them. Go girl!
+- [Lucia Pieroni’s four looks backstage in Rome](https://www.kateonbeauty.com/chanel-metiers-dart-2027-a-roma-dietro-le-quinte-del-beauty-look-firmato-lucia-pieroni/), Katia Sabato, Kate on Beauty, December 3, 2026.
+
+- [Chanel’s sixties-inspired Rome makeup](https://vogueadria.com/chanel-metiers-d-art-beauty-look-rome-60s/), Kristina Mikulić Gazdović, Vogue Adria, December 4, 2026.
 
 ## Related Posts
 
-- [jeffree star insta](https://makeup.allwomenstalk.com/men-on-instagram-who-know-a-thing-or-two-about-makeup/)
-- [daytime makeup](https://makeup.allwomenstalk.com/dazzling-daytime-makeup-looks-for-ladies-with-fair-skin/)
-- [eyeshadow tutorials for blue eyes](https://makeup.allwomenstalk.com/these-makeup-tutorials-will-make-your-blue-eyes-stand-out/)
-- [old money makeup tutorial](https://makeup.allwomenstalk.com/makeup-tutorials-for-women-with-a-face-full-of-acne/)
-- [little makeup lovers](https://makeup.allwomenstalk.com/only-makeup-lovers-will-understand-these-things/)
-- [too faced mascara melt off](https://makeup.allwomenstalk.com/removers-for-women-who-wear-heavy-makeup/)
 - [maquillage matte](https://makeup.allwomenstalk.com/these-matte-makeuplooks-are-perfect-for-oily-skinned-girls/)
+- [old money makeup tutorial](https://makeup.allwomenstalk.com/makeup-tutorials-for-women-with-a-face-full-of-acne/)
+- [eyeshadow tutorials for blue eyes](https://makeup.allwomenstalk.com/these-makeup-tutorials-will-make-your-blue-eyes-stand-out/)
+- [too faced mascara melt off](https://makeup.allwomenstalk.com/removers-for-women-who-wear-heavy-makeup/)
 - [corporate makeup look](https://makeup.allwomenstalk.com/magical-makeup-tricks-for-full-faced-ladies-to-try/)
 - [shani yourman](https://makeup.allwomenstalk.com/videos-for-women-who-havent-mastered-contouring-yet/)
+- [jeffree star insta](https://makeup.allwomenstalk.com/men-on-instagram-who-know-a-thing-or-two-about-makeup/)
+- [daytime makeup](https://makeup.allwomenstalk.com/dazzling-daytime-makeup-looks-for-ladies-with-fair-skin/)
 - [contouring videos](https://makeup.allwomenstalk.com/contouring-videos-for-girls-who-cant-stand-their-nose/)
+- [little makeup lovers](https://makeup.allwomenstalk.com/only-makeup-lovers-will-understand-these-things/)
 - [7 Tips to Apply Liquid Liner like a Pro ...](https://makeup.allwomenstalk.com/tips-to-apply-liquid-liner-like-a-pro/)
 - [7 Tips on How to Apply Eyeliner ...](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eyeliner/)
 
