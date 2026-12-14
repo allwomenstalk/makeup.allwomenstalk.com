@@ -16,13 +16,15 @@ _Shopping disclosure: AllWomenStalk may earn a commission from qualifying purcha
 
 ## Seven products
 
-Each pick includes a product photo, the shade to look for and an easy way to wear it.
+Choose a powder for a soft blend, a cream stick for a quick wash or a pencil for definition at the lashes. For each pick, here’s what the finish looks like and where to place it.
 
 ## 1. MAC Frost Eyeshadow in Amber Lights
 
 ![MAC Amber Lights copper-gold eyeshadow in an open round compact](https://img.allw.mn/uploads/blue-eyes-mac-1797268957207_800x800.jpg)
 
-A copper-gold powder for a one-shadow look. Press it onto the lid with a flat brush and use a clean brush to soften the edge.
+Amber Lights is a pressed powder with a warm peach-brown base and a golden frost. It gives blue eyes a clear warm contrast with one shade, which makes it a good pick if you prefer a single compact to a palette. The sheen stands out most at the center of the lid, where it catches the light when you blink.
+
+Press a little onto the moving lid with a flat brush, then soften the edge with a clean fluffy brush. For daytime, place it from the lash line to just below the crease and finish with brown mascara. For a smoky eye, keep the brightest part on the center of the lid and add matte chocolate at the outer corner.
 
 [See it at Ulta](https://www.ulta.com/p/frost-eyeshadow-pimprod2014828?sku=2519140)
 
@@ -30,7 +32,9 @@ A copper-gold powder for a one-shadow look. Press it onto the lid with a flat br
 
 ![Laura Mercier Burnished Bronze Caviar Stick uncapped](https://img.allw.mn/uploads/blue-eyes-laura-1797268957184_800x800.jpg)
 
-A warm metallic bronze in a cream stick. Swipe it near the upper lashes, then blend upward with a fingertip.
+Burnished Bronze gives you a deeper metallic brown in a cream stick. It’s the simplest of the seven for a quick bronze eye since you can put it straight onto the lid and blend with a fingertip. The brown base gives some definition even if you skip eyeliner.
+
+Draw a short line close to the upper lashes, then tap it upward while the cream is still easy to move. Work on one eye at a time if you want a soft edge. For extra depth, add a second pass to the outer half only. Keep the inner third lighter with a touch of champagne if you want the bronze to feel less smoky.
 
 [See it at Ulta](https://www.ulta.com/p/caviar-stick-eyeshadow-pimprod2046216?sku=2626114)
 
@@ -38,7 +42,9 @@ A warm metallic bronze in a cream stick. Swipe it near the upper lashes, then bl
 
 ![Open Charlotte Tilbury Pillow Talk quad with four pink and brown eyeshadows](https://img.allw.mn/uploads/blue-eyes-charlotte-1797268957207_800x800.jpg)
 
-The rose and brown shades build a soft smoky eye. Start with the matte shades and press the sparkle onto the center last.
+The original Pillow Talk quad has a champagne pink, a matte dusty rose, a soft matte brown and a rose-gold sparkle. It gives blue eyes a softer wash of warmth than a copper single, with enough depth for a rosy smoky eye. This is the original Pillow Talk palette, the one pictured here.
+
+Sweep the matte rose over the lid and use the soft brown at the outer corner. Add the champagne pink near the inner corner for daylight, or press the rose-gold sparkle over the center for evening. If you want a little more contrast than the rosy shades give you on their own, put a thin line of warm brown pencil at the lashes.
 
 [See it at Charlotte Tilbury](https://www.charlottetilbury.com/us/product/luxury-palette-pillow-talk)
 
@@ -46,7 +52,9 @@ The rose and brown shades build a soft smoky eye. Start with the matte shades an
 
 ![e.l.f. Champagne Crystal eyeshadow stick with the cap removed](https://img.allw.mn/uploads/blue-eyes-elf-1797268958554_800x800.jpg)
 
-A champagne cream stick for a small dot of light at the inner corner or the center of the lid.
+Champagne Crystal is a pale metallic cream stick for adding light to a small area. It pairs well with an otherwise matte lid and gives a highlight to the bronze or smoky looks below. The twist-up stick has a built-in sharpener if you want a finer point.
+
+Pick up a little with a fingertip and tap it onto the center of the lid for a soft shine. For a more precise inner-corner highlight, use a small brush. If pale champagne looks too stark against your skin, blend the edge into your usual warm lid shade so the highlight fades into the rest of the look.
 
 [See it at e.l.f.](https://www.elfcosmetics.com/products/no-budge-shadow-stick?Color=Champagne+Crystal)
 
@@ -54,7 +62,9 @@ A champagne cream stick for a small dot of light at the inner corner or the cent
 
 ![Stila Kitten Karma glitter eyeshadow tube and applicator](https://img.allw.mn/uploads/blue-eyes-stila-1797268958278_800x800.jpg)
 
-Champagne with silver and copper sparkle. Tap a little over a matte base for an evening look.
+Kitten Karma is a liquid shadow with visible silver and copper glitter suspended in a champagne base. It’s the most sparkly pick on the list. Use it as an accent for an evening look when you want the lid to catch the light as you move.
+
+For a small patch of sparkle, take a little from the wand with a flat brush and dot it over matte caramel at the center of the lid. Let the first layer dry before adding more. A thin brown line at the upper lashes and a matte shadow in the crease keep the rest of the look soft.
 
 [See it at Stila](https://www.stilacosmetics.com/products/glitter-glow-liquid-eye-shadow?variant=33132328878183)
 
@@ -62,7 +72,9 @@ Champagne with silver and copper sparkle. Tap a little over a matte base for an 
 
 ![Urban Decay Whiskey matte-brown eyeliner pencil](https://img.allw.mn/uploads/blue-eyes-urban-1797268958146_800x800.jpg)
 
-A matte brown for a soft upper lash line. Smudge the outer third with a small brush before the pencil sets.
+Whiskey is a rich matte-brown waterproof pencil. Its job is to give definition at the lash roots without pulling attention away from a peach or champagne lid. It also works on a bare lid when you want a little more depth than mascara alone gives you.
+
+Use short strokes between the upper lashes, starting at the outer third. Soften the edge right away with a small smudge brush, leaving the color strongest at the roots. For a tiny wing, pull the end of that line outward with an angled brush before it sets. A little matte taupe on the brush can soften the edge further.
 
 [See it at Ulta](https://www.ulta.com/p/247-glide-on-waterproof-eyeliner-pencil-VP11242?sku=2258681)
 
@@ -70,7 +82,9 @@ A matte brown for a soft upper lash line. Smudge the outer third with a small br
 
 ![NYX Burnt Sienna Epic Wear eyeliner pencil](https://img.allw.mn/uploads/blue-eyes-nyx-1797268959070_800x800.jpg)
 
-A warm, deep brown and a lower-cost option. Keep the line thin and pair it with peach or champagne.
+Burnt Sienna is a deep, warm brown in NYX’s sharpenable waterproof liner range. It’s the more affordable of the two pencil picks and works well with matte peach or warm taupe. A thin line is enough to bring that warmth close to the iris.
+
+Sharpen the tip for a narrow line, then connect short strokes from the outer corner toward the middle of the upper lash line. To make the outer corner more pronounced, add a second stroke there and leave the inner third bare. Pair it with champagne at the inner corner if you want one bright detail.
 
 [See it at Ulta](https://www.ulta.com/p/epic-wear-liner-stick-long-lasting-eyeliner-pencil-pimprod2016400?sku=2583774)
 
