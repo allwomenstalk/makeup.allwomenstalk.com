@@ -3,7 +3,7 @@ title: "Bold Winged Eyeliner Is Back: Four Chanel-Inspired Looks and Ten Practic
 description: "Rome runway makeup made a case for a bigger flick. Here’s how to try the look, including a softer version for a first attempt."
 url: "https://makeup.allwomenstalk.com/tips-for-girls-who-suck-at-winged-eye-liner/"
 category: "makeup"
-last_updated: "2026-12-08"
+last_updated: "2026-12-14"
 ---
 
 # Bold Winged Eyeliner Is Back: Four Chanel\-Inspired Looks and Ten Practical Tips
@@ -62,7 +62,7 @@ Keep the rest of your face as simple as you want. At the show, Vogue Adria empha
 
 If the edge of the wing vanishes into a fold when your eyes are open, take a step back from the mirror and mark the point that actually stays visible. Check the outer shape before adding color across the lid. You can move the visible tip or stop the line sooner and still get most of the effect. A smoky pencil version gives you more time to see what works.
 
-For a party, begin with the finish you want. A matte black wing does a lot of work beside a glossy lip. Blue shadow with its own shine can take the focus when you keep the wing short. If you have ten minutes to get ready, pick a simple shape and one tool you know. The most recognizable part of the look is the direction of the outer line.
+For a party, begin with the finish you want. A matte black wing does a lot of work beside a glossy lip. Blue shadow with its own shine can take the focus when you keep the wing short. If you have ten minutes to get ready, pick a simple shape and one tool you know. The most recognizable part of the look is the direction of the outer line. If your eyes are green, pair the wing with one of the [best eyeliners for green eyes](https://makeup.allwomenstalk.com/best-eyeliners-for-green-eyes/).
 
 _Cover image: AI-generated editorial illustration._
 
