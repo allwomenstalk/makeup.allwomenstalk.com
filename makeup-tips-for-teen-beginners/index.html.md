@@ -1,5 +1,5 @@
 ---
-title: "17 Must-Know Makeup Tips for True ‍ ‍ ‍ Beginners ..."
+title: "17 Must-Know Makeup Tips for True Beginners ..."
 description: "Experiment when You Don’t Have to Go Anywhere; Choose Colors That Complement Your Coloring; Stock Your Cosmetics Bag with All the Tools You Need"
 url: "https://makeup.allwomenstalk.com/makeup-tips-for-teen-beginners/"
 category: "makeup"

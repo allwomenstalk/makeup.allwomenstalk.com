@@ -1,5 +1,5 @@
 ---
-title: "Best \"on-the-Go\" Lip Glosses for Busy Women ‍ ‍ ..."
+title: "Best \"on-the-Go\" Lip Glosses for Busy Women ..."
 description: "NYX Intense Butter Gloss; CoverGirl Colorlicious Gloss; Jordana Gloss Sensations; Bath and Body Works Mentha Lip Shine"
 url: "https://makeup.allwomenstalk.com/best-on-the-go-lip-glosses/"
 category: "makeup"

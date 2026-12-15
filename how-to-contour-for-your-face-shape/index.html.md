@@ -1,12 +1,12 @@
 ---
-title: "Expert Advice on Contouring for Your Face Shape 🧡 ..."
+title: "Expert Advice on Contouring for Your Face Shape ..."
 description: "HEART SHAPED FACE; OVAL SHAPED FACE; Round FACE SHAPE; SQUARE SHAPED FACE"
 url: "https://makeup.allwomenstalk.com/how-to-contour-for-your-face-shape/"
 category: "makeup"
 last_updated: "2026-12-15"
 ---
 
-# Expert Advice on Contouring for Your Face Shape 🧡 ...
+# Expert Advice on Contouring for Your Face Shape ...
 
 Wondering **how to contour for your face shape**? Since summer is almost here it's time to learn everything about contouring and bronzing. You need only a blender brush, contour brush, contour palette and bronzer.
 
