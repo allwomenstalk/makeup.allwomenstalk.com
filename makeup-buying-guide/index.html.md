@@ -3,7 +3,7 @@ title: "The Makeup Buying Guide: Every Best-Of List in One Place"
 description: "Find the best eyeliners, mascaras, foundations, lipsticks, brushes and drugstore dupes. Every AllWomenStalk makeup list, sorted by what you need."
 url: "https://makeup.allwomenstalk.com/makeup-buying-guide/"
 category: "makeup"
-last_updated: "2026-12-14"
+last_updated: "2026-12-15"
 ---
 
 # The Makeup Buying Guide: Every Best\-Of List in One Place
