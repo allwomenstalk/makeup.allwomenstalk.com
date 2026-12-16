@@ -70,16 +70,16 @@ Finding the ideal blush colors for dark skin comes down to choosing rich, pigmen
 
 ## Related Posts
 
+- [smokey makeup with red lipstick](https://makeup.allwomenstalk.com/tips-on-how-to-pull-of-bold-lips/)
 - [stiletto mascara](https://makeup.allwomenstalk.com/worst-mascaras-to-steer-clear-of/)
-- [best natural shade lipstick](https://makeup.allwomenstalk.com/best-nearly-nude-lipsticks-for-fall/)
-- [smacker](https://makeup.allwomenstalk.com/best-lip-smackers-to-try/)
-- [lip plumping methods](https://beauty.allwomenstalk.com/ways-to-plump-up-thin-lips/)
 - [jewel tone eyes](https://makeup.allwomenstalk.com/gorgeous-jewel-tone-lipsticks-for-winter/)
+- [best natural shade lipstick](https://makeup.allwomenstalk.com/best-nearly-nude-lipsticks-for-fall/)
+- [girl long lipstick](https://makeup.allwomenstalk.com/top-long-lasting-lip-colors/)
 - [natural lip scrubs](https://skincare.allwomenstalk.com/luscious-all-natural-lip-scrubs/)
 - [pink lip palette](https://makeup.allwomenstalk.com/best-lipstick-palettes-that-i-love/)
-- [girl long lipstick](https://makeup.allwomenstalk.com/top-long-lasting-lip-colors/)
-- [smokey makeup with red lipstick](https://makeup.allwomenstalk.com/tips-on-how-to-pull-of-bold-lips/)
+- [lip plumping methods](https://beauty.allwomenstalk.com/ways-to-plump-up-thin-lips/)
 - [best fibre lash mascara](https://beauty.allwomenstalk.com/best-fiber-mascaras-for-flirty-lashes/)
+- [smacker](https://makeup.allwomenstalk.com/best-lip-smackers-to-try/)
 - [7 of My Favorite Lipstick Shades ...](https://makeup.allwomenstalk.com/7-of-my-favorite-lipstick-shades/)
 - [My Top 5 Blushes ...](https://allwomenstalk.com/my-top-5-blushes/)
 

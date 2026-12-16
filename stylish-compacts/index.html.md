@@ -70,16 +70,16 @@ There are a variety of different compacts out there. Designs range from sleek an
 
 ## Related Posts
 
-- [what i bought today](https://lifestyle.allwomenstalk.com/things-i-bought-today/)
-- [Giveaway Contest Winner: the Spotted Olive Station...](https://lifestyle.allwomenstalk.com/giveaway-contest-winner-the-spotted-olive-stationery-set/)
-- [marc jacobs laptop sleeve](https://lifestyle.allwomenstalk.com/nifty-neoprene-laptop-cases/)
-- [sport wind](https://lifestyle.allwomenstalk.com/wind-powered-sports/)
-- [Getting to Know ETSY Shop: Vint Design ...](https://lifestyle.allwomenstalk.com/getting-to-know-etsy-shop-vint-design/)
-- [nordstrom coasters](https://lifestyle.allwomenstalk.com/eye-catching-coasters/)
-- [bumper stickers for bad drivers](https://lifestyle.allwomenstalk.com/car-bumper-stickers-i-wish-i-had/)
 - [7 Great 2 in 1 Products to Try ...](https://beauty.allwomenstalk.com/great-in-1-products-to-try/)
+- [Getting to Know ETSY Shop: Vint Design ...](https://lifestyle.allwomenstalk.com/getting-to-know-etsy-shop-vint-design/)
 - [docking stations for ipods](https://lifestyle.allwomenstalk.com/fun-ipod-docks/)
+- [what i bought today](https://lifestyle.allwomenstalk.com/things-i-bought-today/)
+- [marc jacobs laptop sleeve](https://lifestyle.allwomenstalk.com/nifty-neoprene-laptop-cases/)
+- [nordstrom coasters](https://lifestyle.allwomenstalk.com/eye-catching-coasters/)
+- [Giveaway Contest Winner: the Spotted Olive Station...](https://lifestyle.allwomenstalk.com/giveaway-contest-winner-the-spotted-olive-stationery-set/)
 - [8 Wacky Things You Can Rent These Days ...](https://lifestyle.allwomenstalk.com/unusual-things-you-can-rent-these-days/)
+- [bumper stickers for bad drivers](https://lifestyle.allwomenstalk.com/car-bumper-stickers-i-wish-i-had/)
+- [sport wind](https://lifestyle.allwomenstalk.com/wind-powered-sports/)
 - [8 Super Glamorous Sequined Essentials ...](https://fashion.allwomenstalk.com/super-glamorous-sequined-essentials/)
 - [8 Stylish Suede Shoes ...](https://shoes.allwomenstalk.com/8-stylish-suede-shoes/)
 

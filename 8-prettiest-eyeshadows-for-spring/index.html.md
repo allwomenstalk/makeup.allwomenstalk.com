@@ -70,16 +70,16 @@ Well, I’m certainly inspired to get out there and try out some of these gorgeo
 
 ## Related Posts
 
-- [highlight kits with cap](https://hair.allwomenstalk.com/stunning-at-home-highlight-products/)
-- [ELF Cosmetics . Special Offer ...](https://allwomenstalk.com/elf-cosmetics-special-offer/)
-- [WEBSITE FIND: Beauty Exclusive ...](https://allwomenstalk.com/website-find-beauty-exclusive/)
-- [neutrogena mineral sheers](https://allwomenstalk.com/product-review-neutrogena-mineral-sheers-for-eyes/)
 - [maybelline pure makeup](https://allwomenstalk.com/review-maybelline-pure-makeup/)
 - [Supermarket Beauty](https://allwomenstalk.com/supermarket-beauty/)
-- [estee lauder self tanners](https://allwomenstalk.com/product-review-estee-lauder-go-tan-airbrush-spray/)
+- [highlight kits with cap](https://hair.allwomenstalk.com/stunning-at-home-highlight-products/)
+- [ELF Cosmetics . Special Offer ...](https://allwomenstalk.com/elf-cosmetics-special-offer/)
 - [almay smart shade review](https://allwomenstalk.com/review-almay-smart-shade-makeup/)
-- [New Beauty Products to Play with ...](https://allwomenstalk.com/new-beauty-products-to-play-with/)
 - [almay intense i-color for blue eyes](https://allwomenstalk.com/almays-intense-i-color-collection/)
+- [New Beauty Products to Play with ...](https://allwomenstalk.com/new-beauty-products-to-play-with/)
+- [WEBSITE FIND: Beauty Exclusive ...](https://allwomenstalk.com/website-find-beauty-exclusive/)
+- [neutrogena mineral sheers](https://allwomenstalk.com/product-review-neutrogena-mineral-sheers-for-eyes/)
+- [estee lauder self tanners](https://allwomenstalk.com/product-review-estee-lauder-go-tan-airbrush-spray/)
 - [8 Prettiest Spring Eyeshadows ...](https://allwomenstalk.com/8-prettiest-spring-eyeshadows/)
 - [10 Prettiest Spring Lip Glosses ...](https://allwomenstalk.com/10-prettiest-spring-lip-glosses/)
 

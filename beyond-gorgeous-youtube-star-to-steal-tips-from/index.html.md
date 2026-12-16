@@ -118,16 +118,16 @@ If you love watching beauty and lifestyle videos on YouTube, you MUST check out 
 
 ## Related Posts
 
-- [lady gaga at starbucks](https://food.allwomenstalk.com/limited-time-offer-starbucks-and-lady-gaga-collaborate-on-cups-of-kindness-to-support-born-this-way-foundation/)
-- [happy birthday allison](https://lifestyle.allwomenstalk.com/happy-birthday-allison-swann-02132017/)
-- [paige degrassi actress](https://funny.allwomenstalk.com/who-is-your-drunk-alter-ego/)
-- [madonna pop icon](https://music.allwomenstalk.com/in-celebration-of-a-pop-icon-madonna-at/)
-- [most paid actress in the world](https://movies.allwomenstalk.com/emilia-clarke-is-the-highest-paid-actress-in-the-world/)
 - [hadid sisters](https://fashion.allwomenstalk.com/killer-looks-rocked-by-the-hadid-sisters/)
-- [mean girl 2 trailer](https://music.allwomenstalk.com/mean-girls-musical-trailer/)
-- [naomi campbell ponytail](https://hair.allwomenstalk.com/naomi-campbells-hair-loss-problem/)
-- [ariana grande famous looks](https://fashion.allwomenstalk.com/iconic-ariana-grande-looks-that-we-adore/)
 - [world most highest paid model](https://fashion.allwomenstalk.com/who-is-the-worlds-highest-paid-model/)
+- [most paid actress in the world](https://movies.allwomenstalk.com/emilia-clarke-is-the-highest-paid-actress-in-the-world/)
+- [naomi campbell ponytail](https://hair.allwomenstalk.com/naomi-campbells-hair-loss-problem/)
+- [paige degrassi actress](https://funny.allwomenstalk.com/who-is-your-drunk-alter-ego/)
+- [ariana grande famous looks](https://fashion.allwomenstalk.com/iconic-ariana-grande-looks-that-we-adore/)
+- [lady gaga at starbucks](https://food.allwomenstalk.com/limited-time-offer-starbucks-and-lady-gaga-collaborate-on-cups-of-kindness-to-support-born-this-way-foundation/)
+- [madonna pop icon](https://music.allwomenstalk.com/in-celebration-of-a-pop-icon-madonna-at/)
+- [mean girl 2 trailer](https://music.allwomenstalk.com/mean-girls-musical-trailer/)
+- [happy birthday allison](https://lifestyle.allwomenstalk.com/happy-birthday-allison-swann-02132017/)
 - [4 Interesting Celebrity Videos to Check ...](https://allwomenstalk.com/4-interesting-celebrity-videos-to-check/)
 - [9 Fabulous Style and Beauty Gurus on YouTube ...](https://makeup.allwomenstalk.com/fabulous-style-and-beauty-gurus-on-youtube/)
 

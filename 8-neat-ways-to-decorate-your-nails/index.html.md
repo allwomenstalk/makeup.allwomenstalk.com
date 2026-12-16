@@ -48,15 +48,15 @@ Top Photo Credit: [cremefilled](https://www.flickr.com/photos/cremefilled/368154
 
 ## Related Posts
 
+- [8 Nail Trends for 2011 ...](https://fashion.allwomenstalk.com/nail-trends-for/)
+- [French Manicure](https://allwomenstalk.com/french-manicure/)
+- [opi pink to envy reviews](https://allwomenstalk.com/review-opi-nail-envy/)
 - [bright nail colours](https://makeup.allwomenstalk.com/acid-bright-nail-polish-colors-to-try/)
 - [summer nails pastels](https://allwomenstalk.com/9-fab-summer-nail-polishes-pastels-need-not-apply/)
-- [8 Nail Trends for 2011 ...](https://fashion.allwomenstalk.com/nail-trends-for/)
-- [trending spring nail colors](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
-- [hottest nail trends](https://beauty.allwomenstalk.com/hottest-nail-trends-for-fall/)
-- [French Manicure](https://allwomenstalk.com/french-manicure/)
-- [instant manicure](https://allwomenstalk.com/avons-instant-manicure/)
 - [bare minerals nail polish](https://allwomenstalk.com/bare-escentuals-introduces-mineral-nail-polish-nail-tech-secrets/)
-- [opi pink to envy reviews](https://allwomenstalk.com/review-opi-nail-envy/)
+- [instant manicure](https://allwomenstalk.com/avons-instant-manicure/)
+- [hottest nail trends](https://beauty.allwomenstalk.com/hottest-nail-trends-for-fall/)
+- [trending spring nail colors](https://makeup.allwomenstalk.com/on-trend-spring-nail-colors/)
 - [celebrity nail trends](https://allwomenstalk.com/10-nail-trends-celebs-are-following-this-spring/)
 - [10 Tips for Spring Nails ...](https://allwomenstalk.com/10-tips-for-spring-nails/)
 - [8 Ways to Dress up Your Walls ...](https://allwomenstalk.com/8-ways-to-dress-up-your-walls/)

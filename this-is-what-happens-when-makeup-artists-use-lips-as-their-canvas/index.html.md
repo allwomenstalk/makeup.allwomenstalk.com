@@ -240,16 +240,16 @@ What do you think?
 
 ## Related Posts
 
-- [sephora smashbox matte lipstick](https://makeup.allwomenstalk.com/get-your-pucker-on-with-these-matte-lipstick-shades-for-summer/)
-- [thin lips girl personality](https://beauty.allwomenstalk.com/why-having-thin-lips-is-actually-hot/)
 - [glossiest lips](https://makeup.allwomenstalk.com/these-are-the-glossiest-lip-glosses-for-summer/)
-- [homemade lip balm with vaseline](https://diy.allwomenstalk.com/diy-lip-balms-that-you-can-make-yourself/)
+- [thin lips girl personality](https://beauty.allwomenstalk.com/why-having-thin-lips-is-actually-hot/)
 - [bright pink lipstick](https://makeup.allwomenstalk.com/pop-one-of-these-is-your-new-favorite-bubble-gum-pink-lipstick/)
 - [loreal paris color riche smoky eye spark](https://makeup.allwomenstalk.com/how-to-look-sexy-in-sheer-lipstick/)
 - [lipstick hacks](https://makeup.allwomenstalk.com/ladies-youll-look-flawless-when-you-try-these-lipstick-hacks/)
-- [loreal riche le eye always pearly pink](https://makeup.allwomenstalk.com/pink-lip-looks-from-date-nights-to-school-days/)
-- [how to make lip scub](https://diy.allwomenstalk.com/incredible-lips-scrubs-that-you-can-make/)
 - [what shade of lipstick should i wear](https://makeup.allwomenstalk.com/which-lipstick-shade-should-you-use/)
+- [how to make lip scub](https://diy.allwomenstalk.com/incredible-lips-scrubs-that-you-can-make/)
+- [homemade lip balm with vaseline](https://diy.allwomenstalk.com/diy-lip-balms-that-you-can-make-yourself/)
+- [sephora smashbox matte lipstick](https://makeup.allwomenstalk.com/get-your-pucker-on-with-these-matte-lipstick-shades-for-summer/)
+- [loreal riche le eye always pearly pink](https://makeup.allwomenstalk.com/pink-lip-looks-from-date-nights-to-school-days/)
 - [The Makeup Show ...](https://allwomenstalk.com/the-makeup-show/)
 - [The Hunt for Natural Looking Lips ...](https://allwomenstalk.com/the-hunt-for-natural-looking-lips/)
 

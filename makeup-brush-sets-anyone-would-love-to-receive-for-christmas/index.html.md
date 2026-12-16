@@ -285,14 +285,14 @@ I'm sure you're now tempted to buy one of these makeup brush sets for yourself, 
 
 ## Related Posts
 
-- [needed makeup products](https://makeup.allwomenstalk.com/common-makeup-items-you-dont-actually-need/)
 - [organizer for girls](https://makeup.allwomenstalk.com/makeup-organizers-to-bring-order-to-your-stash/)
-- [shaina and kathy had a fight and haven't talked fo...](https://fashion.allwomenstalk.com/products-all-makeup-and-fashion-junkies-need-to-have/)
 - [loreal paris le stylo pearly](https://beauty.allwomenstalk.com/beauty-products-to-keep-at-work/)
-- [discontinue lipstick](https://beauty.allwomenstalk.com/things-you-can-do-if-your-favorite-beauty-product-is-discontinued/)
-- [thermasilk hair spray](https://beauty.allwomenstalk.com/discontinued-beauty-products-we-wish-would-come-back/)
-- [frugalhacks](https://nails.allwomenstalk.com/nail-beauty-hacks-that-will-make-life-so-much-easier/)
+- [needed makeup products](https://makeup.allwomenstalk.com/common-makeup-items-you-dont-actually-need/)
 - [eye shadow palette face one color](https://makeup.allwomenstalk.com/eyeshadow-palettes-for-cool-skin-tones/)
+- [frugalhacks](https://nails.allwomenstalk.com/nail-beauty-hacks-that-will-make-life-so-much-easier/)
+- [thermasilk hair spray](https://beauty.allwomenstalk.com/discontinued-beauty-products-we-wish-would-come-back/)
+- [discontinue lipstick](https://beauty.allwomenstalk.com/things-you-can-do-if-your-favorite-beauty-product-is-discontinued/)
+- [shaina and kathy had a fight and haven't talked fo...](https://fashion.allwomenstalk.com/products-all-makeup-and-fashion-junkies-need-to-have/)
 - [best things to splurge on](https://money.allwomenstalk.com/indispensable-products-women-splurge-on-and-you-should-too/)
 - [mascara primer drugstore](https://makeup.allwomenstalk.com/drugstore-mascaras-that-you-should-try/)
 - [7 Makeup Brush Sets under $50 ...](https://makeup.allwomenstalk.com/makeup-brush-sets-under-50/)

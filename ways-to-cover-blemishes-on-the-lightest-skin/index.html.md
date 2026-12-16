@@ -49,15 +49,15 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/34506985/via/sinsa
 ## Related Posts
 
 - [witch hazel benefits for the face](https://skincare.allwomenstalk.com/reasons-to-add-witch-hazel-in-your-skin-care-routine/)
-- [correct order to do skincare](https://skincare.allwomenstalk.com/tips-on-how-to-apply-your-skincare-products-in-the-correct-order/)
-- [dcolletage](https://skincare.allwomenstalk.com/super-tips-on-caring-for-your-decolletage/)
-- [how to shrink pores instantly](https://skincare.allwomenstalk.com/ways-to-minimize-pores-instantly/)
-- [best ways to exfoliate skin](https://skincare.allwomenstalk.com/inventive-ways-to-exfoliate-your-skin/)
 - [bad food for skin](https://skincare.allwomenstalk.com/common-foods-that-wreak-havoc-on-your-skin/)
+- [foundation to cover pigmentation](https://skincare.allwomenstalk.com/foolproof-ways-to-cover-up-pigmentation/)
+- [how to shrink pores instantly](https://skincare.allwomenstalk.com/ways-to-minimize-pores-instantly/)
+- [dcolletage](https://skincare.allwomenstalk.com/super-tips-on-caring-for-your-decolletage/)
+- [dry skin in knees](https://skincare.allwomenstalk.com/tips-to-take-care-of-dry-skin-on-your-knees-and-elbows/)
 - [primer for acne scars](https://skincare.allwomenstalk.com/effective-tips-for-conealing-acne-scars/)
 - [how to get good skin in a week](https://beauty.allwomenstalk.com/ways-to-improve-the-look-of-your-skin-in-a-week/)
-- [foundation to cover pigmentation](https://skincare.allwomenstalk.com/foolproof-ways-to-cover-up-pigmentation/)
-- [dry skin in knees](https://skincare.allwomenstalk.com/tips-to-take-care-of-dry-skin-on-your-knees-and-elbows/)
+- [correct order to do skincare](https://skincare.allwomenstalk.com/tips-on-how-to-apply-your-skincare-products-in-the-correct-order/)
+- [best ways to exfoliate skin](https://skincare.allwomenstalk.com/inventive-ways-to-exfoliate-your-skin/)
 - [7 Ways to Get Perfect Skin ...](https://skincare.allwomenstalk.com/7-ways-to-get-perfect-skin/)
 - [7 Tips for an Even Complexion ...](https://skincare.allwomenstalk.com/tips-for-an-even-complexion/)
 

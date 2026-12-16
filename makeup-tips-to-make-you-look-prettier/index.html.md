@@ -46,16 +46,16 @@ Makeup was never meant to be caked and plastered on, girls, it's supposed to enh
 
 ## Related Posts
 
-- [how to contour double chin for beginners](https://makeup.allwomenstalk.com/clever-makeup-tricks-for-women-with-a-double-chin/)
-- [brown outfit makeup](https://makeup.allwomenstalk.com/non-drab-ways-to-wear-brown-makeup-this-fall/)
 - [color le stylo eye blinged and brilliant](https://makeup.allwomenstalk.com/fab-ways-to-apply-colored-eyeliner/)
 - [best makeup remover towelettes for sensitive skin](https://beauty.allwomenstalk.com/best-makeup-removal-wipes-for-stubborn-makeup/)
-- [too much eyeshadow](https://makeup.allwomenstalk.com/fab-ways-to-tell-if-youre-wearing-too-much-makeup/)
 - [color stylo eye java](https://makeup.allwomenstalk.com/trendy-eyeliner-colors-you-need-to-try/)
-- [brows and beauty room](https://beauty.allwomenstalk.com/steps-to-perfectly-manicured-brows/)
-- [best bb cream for freckles](https://makeup.allwomenstalk.com/clever-makeup-tricks-to-enhance-your-freckles/)
 - [awesome makeup](https://makeup.allwomenstalk.com/awesome-makeup-tips-for-thin-lips/)
 - [paris riche le stylo timeless blue](https://makeup.allwomenstalk.com/helpful-tips-on-how-to-wear-metallic-makeup/)
+- [how to contour double chin for beginners](https://makeup.allwomenstalk.com/clever-makeup-tricks-for-women-with-a-double-chin/)
+- [brows and beauty room](https://beauty.allwomenstalk.com/steps-to-perfectly-manicured-brows/)
+- [too much eyeshadow](https://makeup.allwomenstalk.com/fab-ways-to-tell-if-youre-wearing-too-much-makeup/)
+- [brown outfit makeup](https://makeup.allwomenstalk.com/non-drab-ways-to-wear-brown-makeup-this-fall/)
+- [best bb cream for freckles](https://makeup.allwomenstalk.com/clever-makeup-tricks-to-enhance-your-freckles/)
 - [15 Fast Makeup Tips ...](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
 - [10 Prom Make up Tips ...](https://allwomenstalk.com/10-prom-make-up-tips/)
 

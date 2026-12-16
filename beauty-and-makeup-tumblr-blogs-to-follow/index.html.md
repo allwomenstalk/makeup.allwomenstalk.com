@@ -49,16 +49,16 @@ Makeup and beauty is just so much fun, isn’t it? Tumblr happens to be my inspi
 
 ## Related Posts
 
-- [wedding blogger](https://wedding.allwomenstalk.com/wedding-blogs-to-follow-on-social-media-networks/)
-- [the fit blog](https://fitness.allwomenstalk.com/fabulous-fitness-blogs-to-follow-right-now/)
-- [butch style clothing](https://fashion.allwomenstalk.com/fabulous-fashion-blogs-for-lesbians/)
-- [tumblr blogs to follow](https://lifestyle.allwomenstalk.com/tumblr-blogs-to-follow-to-brighten-your-day/)
-- [miss budget beauty](https://beauty.allwomenstalk.com/fantastic-budget-beauty-blogs-to-follow/)
 - [kandee johnson house](https://beauty.allwomenstalk.com/fabulous-beauty-bloggers-to-get-inspired-by/)
-- [lisa lam bag patterns](https://diy.allwomenstalk.com/great-bag-making-blogs-you-must-read/)
-- [affordable fashion blogs](https://fashion.allwomenstalk.com/best-bargain-fashion-blogs-to-check-out/)
-- [decorating bloggers](https://lifestyle.allwomenstalk.com/great-interior-decorating-blogs/)
+- [miss budget beauty](https://beauty.allwomenstalk.com/fantastic-budget-beauty-blogs-to-follow/)
+- [wedding blogger](https://wedding.allwomenstalk.com/wedding-blogs-to-follow-on-social-media-networks/)
 - [models blogs](https://fashion.allwomenstalk.com/cool-model-blogs/)
+- [tumblr blogs to follow](https://lifestyle.allwomenstalk.com/tumblr-blogs-to-follow-to-brighten-your-day/)
+- [butch style clothing](https://fashion.allwomenstalk.com/fabulous-fashion-blogs-for-lesbians/)
+- [affordable fashion blogs](https://fashion.allwomenstalk.com/best-bargain-fashion-blogs-to-check-out/)
+- [the fit blog](https://fitness.allwomenstalk.com/fabulous-fitness-blogs-to-follow-right-now/)
+- [lisa lam bag patterns](https://diy.allwomenstalk.com/great-bag-making-blogs-you-must-read/)
+- [decorating bloggers](https://lifestyle.allwomenstalk.com/great-interior-decorating-blogs/)
 - [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
 - [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
 

@@ -56,16 +56,16 @@ These are 7 spring makeup trends you can enjoy now. Which ones are you most anxi
 
 ## Related Posts
 
-- [sexiest hair color](https://hair.allwomenstalk.com/the-sexiest-instagram-hair-trends-of/)
 - [bringing back the 90s](https://fashion.allwomenstalk.com/bringing-sexy-back-these-90s-trends-are-quickly-making-a-comeback/)
-- [men hairstyle with clean shave](https://hair.allwomenstalk.com/the-craziest-beauty-trends-men-rocked-in/)
-- [food and beverage trendspet food trends](https://food.allwomenstalk.com/these-food-trends-will-be-big-in/)
-- [coachella 2015 outfits](https://fashion.allwomenstalk.com/outfit-ideas-for-coachella/)
-- [sunday brunch outfits](https://fashion.allwomenstalk.com/conservative-trends-to-wear-to-your-sunday-brunch/)
-- [sexy face makeup](https://makeup.allwomenstalk.com/sexy-makeup-trends-that-will-be-blowing-up-soon/)
-- [2015 hair trends](https://hair.allwomenstalk.com/hot-hair-trends-for-fall/)
 - [christmas dcor](https://lifestyle.allwomenstalk.com/the-top-christmas-decor-trends-for/)
+- [coachella 2015 outfits](https://fashion.allwomenstalk.com/outfit-ideas-for-coachella/)
+- [2015 hair trends](https://hair.allwomenstalk.com/hot-hair-trends-for-fall/)
 - [every decade fashion](https://fashion.allwomenstalk.com/the-best-styles-to-steal-from-every-decade/)
+- [sexiest hair color](https://hair.allwomenstalk.com/the-sexiest-instagram-hair-trends-of/)
+- [sunday brunch outfits](https://fashion.allwomenstalk.com/conservative-trends-to-wear-to-your-sunday-brunch/)
+- [food and beverage trendspet food trends](https://food.allwomenstalk.com/these-food-trends-will-be-big-in/)
+- [sexy face makeup](https://makeup.allwomenstalk.com/sexy-makeup-trends-that-will-be-blowing-up-soon/)
+- [men hairstyle with clean shave](https://hair.allwomenstalk.com/the-craziest-beauty-trends-men-rocked-in/)
 - [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
 - [7 New Makeup Products of This Season ...](https://makeup.allwomenstalk.com/new-makeup-products-of-this-season/)
 

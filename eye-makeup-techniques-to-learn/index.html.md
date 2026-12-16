@@ -42,16 +42,16 @@ When you try an eyeliner flick, does it look more like a dog´s dinner than a ca
 
 ## Related Posts
 
-- [how to wear bronzer](https://makeup.allwomenstalk.com/essential-tips-on-how-to-wear-bronzer/)
-- [paris color smoky eye primped and](https://beauty.allwomenstalk.com/steps-for-creating-the-perfect-smoky-eye-look/)
-- [light eyeshadow makeup](https://makeup.allwomenstalk.com/makeup-tricks-for-brown-eyes/)
-- [2012 makeup look](https://makeup.allwomenstalk.com/must-know-makeup-tricks-for/)
 - [makeup tips for diamond shaped face](https://makeup.allwomenstalk.com/clever-makeup-tips-for-oval-faces/)
-- [eyeliner smears](https://makeup.allwomenstalk.com/ways-to-make-your-eyeliner-stay-longer/)
-- [does baby oil remove makeup](https://makeup.allwomenstalk.com/best-ways-to-remove-your-makeup-easily/)
+- [paris color smoky eye primped and](https://beauty.allwomenstalk.com/steps-for-creating-the-perfect-smoky-eye-look/)
 - [how to fix creased concealer](https://makeup.allwomenstalk.com/ways-to-avoid-getting-creases-in-eyeshadow/)
-- [blueeyedbeauty00](https://makeup.allwomenstalk.com/makeup-tricks-for-gorgeous-blue-eyes/)
+- [eyeliner smears](https://makeup.allwomenstalk.com/ways-to-make-your-eyeliner-stay-longer/)
+- [2012 makeup look](https://makeup.allwomenstalk.com/must-know-makeup-tricks-for/)
 - [up face](https://makeup.allwomenstalk.com/make-up-tricks-for-a-picture-perfect-face/)
+- [how to wear bronzer](https://makeup.allwomenstalk.com/essential-tips-on-how-to-wear-bronzer/)
+- [blueeyedbeauty00](https://makeup.allwomenstalk.com/makeup-tricks-for-gorgeous-blue-eyes/)
+- [does baby oil remove makeup](https://makeup.allwomenstalk.com/best-ways-to-remove-your-makeup-easily/)
+- [light eyeshadow makeup](https://makeup.allwomenstalk.com/makeup-tricks-for-brown-eyes/)
 - [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
 - [Eye Makeup Tips: 7 Ways to Play up Your Eyes ...](https://makeup.allwomenstalk.com/eye-makeup-tips-7-ways-to-play-up-your-eyes/)
 

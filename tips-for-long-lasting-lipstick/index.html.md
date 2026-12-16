@@ -56,16 +56,16 @@ Do you have any tricks for making sure your lipstick stays on? You’re welcome 
 
 ## Related Posts
 
-- [indian eye kajal](https://makeup.allwomenstalk.com/things-to-know-about-kajal-liner/)
-- [dare riche lipstick](https://makeup.allwomenstalk.com/wear-if-you-dare-matte-lipstick-shades-we-love/)
-- [is it rude to put lipstick on at the table](https://makeup.allwomenstalk.com/rules-of-lipstick-for-irresistibly-kissable-lips/)
-- [pucker lip balm](https://beauty.allwomenstalk.com/pucker-up-easy-lip-balm-recipes-to-make-at-home/)
-- [pretty lips](https://skincare.allwomenstalk.com/tips-for-lovely-lips/)
-- [how to buy mascara](https://makeup.allwomenstalk.com/tips-for-buying-the-ultimate-mascara/)
-- [color le stylo smoky emerald conquest](https://makeup.allwomenstalk.com/reasons-to-love-matte-lipsticks/)
 - [bold eyes and bold lips](https://makeup.allwomenstalk.com/reasons-why-life-is-better-when-you-rock-a-bold-lip/)
 - [best vampy lipstick](https://makeup.allwomenstalk.com/new-tips-for-2015s-vampy-lip-trend/)
+- [is it rude to put lipstick on at the table](https://makeup.allwomenstalk.com/rules-of-lipstick-for-irresistibly-kissable-lips/)
+- [dare riche lipstick](https://makeup.allwomenstalk.com/wear-if-you-dare-matte-lipstick-shades-we-love/)
 - [softlips cube lip balm](https://beauty.allwomenstalk.com/lip-balms-to-keep-your-lips-soft-and-kissable/)
+- [pretty lips](https://skincare.allwomenstalk.com/tips-for-lovely-lips/)
+- [indian eye kajal](https://makeup.allwomenstalk.com/things-to-know-about-kajal-liner/)
+- [color le stylo smoky emerald conquest](https://makeup.allwomenstalk.com/reasons-to-love-matte-lipsticks/)
+- [how to buy mascara](https://makeup.allwomenstalk.com/tips-for-buying-the-ultimate-mascara/)
+- [pucker lip balm](https://beauty.allwomenstalk.com/pucker-up-easy-lip-balm-recipes-to-make-at-home/)
 - [7 Tips to Pulling off Red Lipstick ...](https://makeup.allwomenstalk.com/7-tips-to-pulling-off-red-lipstick/)
 - [7 Tips for a Great Lip Stain ...](https://makeup.allwomenstalk.com/tips-for-a-great-lip-stain/)
 

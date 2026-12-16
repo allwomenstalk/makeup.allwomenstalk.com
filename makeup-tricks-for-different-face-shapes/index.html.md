@@ -56,14 +56,14 @@ Whatever face shape you have, embrace it. No face shape is better than another, 
 
 ## Related Posts
 
-- [can expired lipstick cause cold sores](https://makeup.allwomenstalk.com/signs-its-time-to-replace-your-make-up/)
-- [sea inspired makeup](https://makeup.allwomenstalk.com/unbelievably-pretty-mermaid-makeup-tutorials/)
-- [brigitte bardot eyebrows](https://beauty.allwomenstalk.com/absolutely-flawless-eyebrows/)
-- [how to wear eyeliner on bottom lid](https://makeup.allwomenstalk.com/wickedly-beautiful-ways-to-wear-eyeliner/)
-- [cute summer makeup](https://makeup.allwomenstalk.com/incredible-ideas-for-summer-makeup/)
-- [eye makeup male](https://makeup.allwomenstalk.com/male-makeup-artists-to-follow-on-instagram/)
-- [how to hide sunburn](https://makeup.allwomenstalk.com/marvelous-makeup-tips-to-cover-up-a-sunburn/)
 - [mature womens makeup](https://makeup.allwomenstalk.com/makeup-mistakes-mature-women-make/)
+- [cute summer makeup](https://makeup.allwomenstalk.com/incredible-ideas-for-summer-makeup/)
+- [sea inspired makeup](https://makeup.allwomenstalk.com/unbelievably-pretty-mermaid-makeup-tutorials/)
+- [how to wear eyeliner on bottom lid](https://makeup.allwomenstalk.com/wickedly-beautiful-ways-to-wear-eyeliner/)
+- [how to hide sunburn](https://makeup.allwomenstalk.com/marvelous-makeup-tips-to-cover-up-a-sunburn/)
+- [can expired lipstick cause cold sores](https://makeup.allwomenstalk.com/signs-its-time-to-replace-your-make-up/)
+- [eye makeup male](https://makeup.allwomenstalk.com/male-makeup-artists-to-follow-on-instagram/)
+- [brigitte bardot eyebrows](https://beauty.allwomenstalk.com/absolutely-flawless-eyebrows/)
 - [celebrity cheat list](https://makeup.allwomenstalk.com/makeup-cheats-to-make-you-look-like-an-a-list-celebrity/)
 - [brown blue makeup](https://makeup.allwomenstalk.com/different-ways-to-create-gorgeous-smokey-eyes/)
 - [7 Makeup Tricks for Larger Eyes ...](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)

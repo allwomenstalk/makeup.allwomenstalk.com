@@ -56,16 +56,16 @@ There you have it; my 7 must-have summer makeup palettes. I'm a massive eyeshado
 
 ## Related Posts
 
-- [iron oxide in mascara](https://makeup.allwomenstalk.com/harmful-ingredients-in-mascara-that-you-should-avoid/)
-- [loreal paris riche stylo smoky eye primped and](https://makeup.allwomenstalk.com/premium-makeup-products-from-loreal-paris/)
-- [best face highlighters](https://makeup.allwomenstalk.com/awesome-face-highlighters-to-help-give-you-a-beautiful-glow/)
-- [revlon best sellers](https://makeup.allwomenstalk.com/revlon-makeup-products-that-are-worth-owning/)
-- [paris palette primped and previous](https://makeup.allwomenstalk.com/super-affordable-eye-shadow-palettes-youll-love/)
-- [coral lipstick makeup look](https://makeup.allwomenstalk.com/coral-makeup-products-you-need-this-summer/)
-- [branded toiletries](https://beauty.allwomenstalk.com/uniquely-american-toiletry-brands/)
 - [best beauty products splurge](https://beauty.allwomenstalk.com/beauty-products-to-splurge-and-to-save-on/)
+- [iron oxide in mascara](https://makeup.allwomenstalk.com/harmful-ingredients-in-mascara-that-you-should-avoid/)
+- [best face highlighters](https://makeup.allwomenstalk.com/awesome-face-highlighters-to-help-give-you-a-beautiful-glow/)
 - [riche le stylo smoky eye avant garde azure](https://makeup.allwomenstalk.com/makeup-brands-worth-trying-out/)
+- [loreal paris riche stylo smoky eye primped and](https://makeup.allwomenstalk.com/premium-makeup-products-from-loreal-paris/)
+- [paris palette primped and previous](https://makeup.allwomenstalk.com/super-affordable-eye-shadow-palettes-youll-love/)
+- [branded toiletries](https://beauty.allwomenstalk.com/uniquely-american-toiletry-brands/)
 - [nyc bronzer sunny](https://makeup.allwomenstalk.com/amazing-bronzers-for-people-who-hate-bronzers/)
+- [coral lipstick makeup look](https://makeup.allwomenstalk.com/coral-makeup-products-you-need-this-summer/)
+- [revlon best sellers](https://makeup.allwomenstalk.com/revlon-makeup-products-that-are-worth-owning/)
 - [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
 - [5 Fabulous Makeup Trends for Spring-Summer ...](https://allwomenstalk.com/fabulous-makeup-trends-for-spring-summer/)
 

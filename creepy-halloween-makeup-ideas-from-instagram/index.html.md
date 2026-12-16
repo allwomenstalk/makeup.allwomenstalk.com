@@ -90,16 +90,16 @@ It's October and long before you know it Halloween will be right around the corn
 
 ## Related Posts
 
-- [most blood in a horror movie](https://movies.allwomenstalk.com/bloodcurdling-horror-movies-for-halloween/)
-- [why is halloween celebrated](https://lifestyle.allwomenstalk.com/couples-costumes-inspired-by-classic-halloween-movies/)
-- [female celebrities costumes](https://lifestyle.allwomenstalk.com/halloween-costume-ideas-to-steal-from-celebrites/)
-- [halloween food tricks](https://food.allwomenstalk.com/spookily-easy-halloween-treats/)
-- [dark hair female costumes](https://lifestyle.allwomenstalk.com/sexiest-halloween-costumes-for-women/)
-- [bender eye care](https://lifestyle.allwomenstalk.com/gender-bending-halloween-costume-ideas/)
 - [halloween costume blond hair](https://lifestyle.allwomenstalk.com/halloween-costume-ideas-for-girls-who-cant-decide/)
 - [horror muffins](https://food.allwomenstalk.com/halloween-cupcake-ideas/)
-- [recipes using leftover halloween candy](https://food.allwomenstalk.com/things-to-do-with-leftover-candy/)
+- [most blood in a horror movie](https://movies.allwomenstalk.com/bloodcurdling-horror-movies-for-halloween/)
 - [top 10 halloween costumes](https://lifestyle.allwomenstalk.com/best-celebrity-halloween-costumes/)
+- [bender eye care](https://lifestyle.allwomenstalk.com/gender-bending-halloween-costume-ideas/)
+- [halloween food tricks](https://food.allwomenstalk.com/spookily-easy-halloween-treats/)
+- [recipes using leftover halloween candy](https://food.allwomenstalk.com/things-to-do-with-leftover-candy/)
+- [why is halloween celebrated](https://lifestyle.allwomenstalk.com/couples-costumes-inspired-by-classic-halloween-movies/)
+- [female celebrities costumes](https://lifestyle.allwomenstalk.com/halloween-costume-ideas-to-steal-from-celebrites/)
+- [dark hair female costumes](https://lifestyle.allwomenstalk.com/sexiest-halloween-costumes-for-women/)
 - [13 Classic Makeup Looks to Rock ...](https://beauty.allwomenstalk.com/classic-makeup-looks-to-rock/)
 - [7 Cool Halloween Masks ...](https://allwomenstalk.com/7-cool-halloween-masks/)
 

@@ -43,15 +43,15 @@ Do you use lash primer? Go ahead and rave about it!
 ## Related Posts
 
 - [best makeup primer for beginners](https://makeup.allwomenstalk.com/makeup-primers-for-beginners/)
-- [long nose contour](https://makeup.allwomenstalk.com/makeup-tips-for-women-with-larger-noses/)
-- [eyedrows](https://beauty.allwomenstalk.com/sets-of-eyebrows-that-are-very-much-not-on-fleek/)
-- [chanel makeup tips](https://makeup.allwomenstalk.com/makeup-tips-that-work-as-well-as-plastic-surgery/)
-- [le stylo smoky eye eternal sunshine](https://makeup.allwomenstalk.com/these-fab-fall-makeup-tutorials-will-change-your-life/)
-- [basic makeup images](https://makeup.allwomenstalk.com/basic-makeup-tips-for-girls-who-hate-makeup/)
-- [how many shades darker for contouring](https://makeup.allwomenstalk.com/how-clown-contouring-is-done/)
-- [farida makeup tutorial](https://makeup.allwomenstalk.com/the-best-makeup-tutorials-for-beginners/)
-- [best age defying makeup](https://makeup.allwomenstalk.com/the-step-by-step-guide-to-age-defying-makeup/)
 - [best blush for no foundation](https://makeup.allwomenstalk.com/blush-for-beginners/)
+- [le stylo smoky eye eternal sunshine](https://makeup.allwomenstalk.com/these-fab-fall-makeup-tutorials-will-change-your-life/)
+- [chanel makeup tips](https://makeup.allwomenstalk.com/makeup-tips-that-work-as-well-as-plastic-surgery/)
+- [long nose contour](https://makeup.allwomenstalk.com/makeup-tips-for-women-with-larger-noses/)
+- [basic makeup images](https://makeup.allwomenstalk.com/basic-makeup-tips-for-girls-who-hate-makeup/)
+- [farida makeup tutorial](https://makeup.allwomenstalk.com/the-best-makeup-tutorials-for-beginners/)
+- [how many shades darker for contouring](https://makeup.allwomenstalk.com/how-clown-contouring-is-done/)
+- [best age defying makeup](https://makeup.allwomenstalk.com/the-step-by-step-guide-to-age-defying-makeup/)
+- [eyedrows](https://beauty.allwomenstalk.com/sets-of-eyebrows-that-are-very-much-not-on-fleek/)
 - [False Eyelashes - "How to Apply" Video Lesson from...](https://allwomenstalk.com/false-eyelashes-how-to-apply-video/)
 - [How do You Organize Your Makeup?](https://allwomenstalk.com/how-do-you-organize-your-makeup/)
 

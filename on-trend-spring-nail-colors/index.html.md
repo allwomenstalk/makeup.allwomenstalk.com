@@ -73,16 +73,16 @@ Top photo: [weheartit.com](https://weheartit.com/entry/10263203)
 
 ## Related Posts
 
+- [urban outfitters nail polish](https://allwomenstalk.com/8-marvelous-anna-sui-nail-polishes/)
 - [celebrity nail trends](https://allwomenstalk.com/10-nail-trends-celebs-are-following-this-spring/)
-- [8 Nail Trends for 2011 ...](https://fashion.allwomenstalk.com/nail-trends-for/)
-- [summer nails pastels](https://allwomenstalk.com/9-fab-summer-nail-polishes-pastels-need-not-apply/)
-- [instant manicure](https://allwomenstalk.com/avons-instant-manicure/)
-- [opi pink to envy reviews](https://allwomenstalk.com/review-opi-nail-envy/)
+- [sexiest nail polish colors](https://allwomenstalk.com/8-sexiest-nail-polish/)
 - [bare minerals nail polish](https://allwomenstalk.com/bare-escentuals-introduces-mineral-nail-polish-nail-tech-secrets/)
 - [sephora glass nail file](https://allwomenstalk.com/8-great-products-for-nails/)
-- [urban outfitters nail polish](https://allwomenstalk.com/8-marvelous-anna-sui-nail-polishes/)
+- [8 Nail Trends for 2011 ...](https://fashion.allwomenstalk.com/nail-trends-for/)
+- [instant manicure](https://allwomenstalk.com/avons-instant-manicure/)
+- [opi pink to envy reviews](https://allwomenstalk.com/review-opi-nail-envy/)
 - [nailsuperstore](https://allwomenstalk.com/opi-hong-kong-collection-meet-me-on-the-star-ferry-nail-lacquer-review/)
-- [sexiest nail polish colors](https://allwomenstalk.com/8-sexiest-nail-polish/)
+- [summer nails pastels](https://allwomenstalk.com/9-fab-summer-nail-polishes-pastels-need-not-apply/)
 - [8 Totally Chic Nail Colors to Try for Winter ...](https://makeup.allwomenstalk.com/totally-chic-nail-colors-to-try-for-winter/)
 - [10 Prettiest Spring Nail Polishes ...](https://allwomenstalk.com/10-prettiest-spring-nail-polishes/)
 

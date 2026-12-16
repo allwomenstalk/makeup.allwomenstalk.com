@@ -54,16 +54,16 @@ Since makeup is an investment, we want it to last long and look good! Keep in mi
 
 ## Related Posts
 
-- [tutorial how to apply mascara](https://makeup.allwomenstalk.com/tutorials-for-applying-mascara-for-girls-tired-of-fake-eyelashes/)
-- [makeup girl](https://makeup.allwomenstalk.com/easy-makeup-tutorials-for-green-eyed-girls/)
-- [make up on fleek](https://makeup.allwomenstalk.com/summery-eye-makeup-ideas-that-are-so-on-fleek/)
-- [jaw dropping beautiful](https://makeup.allwomenstalk.com/gorgeous-makeup-looks-youll-want-to-copy-right-now/)
-- [nolay nose](https://makeup.allwomenstalk.com/beautiful-makeup-looks-for-girls-who-want-to-shake-up-their-beauty-routine/)
-- [can crying ruin lash extensions](https://beauty.allwomenstalk.com/habits-that-can-ruin-your-eyelashes/)
 - [chic makeup](https://fashion.allwomenstalk.com/beautiful-fashion-and-makeup-ideas-for-chic-girls/)
+- [how to feel pretty without makeup](https://beauty.allwomenstalk.com/hacks-for-girls-who-want-to-look-good-without-makeup/)
+- [can crying ruin lash extensions](https://beauty.allwomenstalk.com/habits-that-can-ruin-your-eyelashes/)
+- [tutorial how to apply mascara](https://makeup.allwomenstalk.com/tutorials-for-applying-mascara-for-girls-tired-of-fake-eyelashes/)
+- [nolay nose](https://makeup.allwomenstalk.com/beautiful-makeup-looks-for-girls-who-want-to-shake-up-their-beauty-routine/)
+- [makeup girl](https://makeup.allwomenstalk.com/easy-makeup-tutorials-for-green-eyed-girls/)
+- [jaw dropping beautiful](https://makeup.allwomenstalk.com/gorgeous-makeup-looks-youll-want-to-copy-right-now/)
+- [make up on fleek](https://makeup.allwomenstalk.com/summery-eye-makeup-ideas-that-are-so-on-fleek/)
 - [how to do eyeshadow on hooded eyes](https://makeup.allwomenstalk.com/makeup-tutorials-for-girls-with-hooded-lids/)
 - [riche stylo avant azure](https://makeup.allwomenstalk.com/video-tutorials-for-girls-who-want-to-enhance-their-cheekbones/)
-- [how to feel pretty without makeup](https://beauty.allwomenstalk.com/hacks-for-girls-who-want-to-look-good-without-makeup/)
 - [Summerproof Your Makeup Look ...](https://allwomenstalk.com/summerproof-your-makeup-look/)
 - [Beauty Tips from a Regular Girls Makeup Bag ...](https://allwomenstalk.com/beauty-tips-from-a-regular-girls-makeup-bag/)
 

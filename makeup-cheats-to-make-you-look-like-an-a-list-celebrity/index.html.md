@@ -74,16 +74,16 @@ Celebrities have personal trainers, a hair and makeup team, and millions of doll
 
 ## Related Posts
 
-- [how to wear eyeliner on bottom lid](https://makeup.allwomenstalk.com/wickedly-beautiful-ways-to-wear-eyeliner/)
+- [sea inspired makeup](https://makeup.allwomenstalk.com/unbelievably-pretty-mermaid-makeup-tutorials/)
 - [eye makeup male](https://makeup.allwomenstalk.com/male-makeup-artists-to-follow-on-instagram/)
+- [loreal color stylo eye shadow blue spark](https://makeup.allwomenstalk.com/ways-to-wear-glitter-eye-makeup/)
+- [eyeshadow sealing gel](https://makeup.allwomenstalk.com/super-useful-things-you-should-know-about-eyeshadows/)
+- [eye makeup products name list](https://makeup.allwomenstalk.com/awesome-eye-makeup-products-for-beginners/)
 - [can i do my own makeup for wedding](https://wedding.allwomenstalk.com/points-in-favor-of-doing-your-own-wedding-makeup/)
+- [tips to look beautiful](https://beauty.allwomenstalk.com/tips-for-looking-beautiful-without-makeup/)
 - [brigitte bardot eyebrows](https://beauty.allwomenstalk.com/absolutely-flawless-eyebrows/)
 - [loreal la maximalist eyeshadow blinged and](https://makeup.allwomenstalk.com/tips-on-where-to-apply-concealer/)
-- [sea inspired makeup](https://makeup.allwomenstalk.com/unbelievably-pretty-mermaid-makeup-tutorials/)
-- [tips to look beautiful](https://beauty.allwomenstalk.com/tips-for-looking-beautiful-without-makeup/)
-- [eye makeup products name list](https://makeup.allwomenstalk.com/awesome-eye-makeup-products-for-beginners/)
-- [eyeshadow sealing gel](https://makeup.allwomenstalk.com/super-useful-things-you-should-know-about-eyeshadows/)
-- [loreal color stylo eye shadow blue spark](https://makeup.allwomenstalk.com/ways-to-wear-glitter-eye-makeup/)
+- [how to wear eyeliner on bottom lid](https://makeup.allwomenstalk.com/wickedly-beautiful-ways-to-wear-eyeliner/)
 - [15 Fast Makeup Tips ...](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
 - [10 Make-up Tips from Celebrities ...](https://fashion.allwomenstalk.com/10-make-up-tips-from-celebrities/)
 

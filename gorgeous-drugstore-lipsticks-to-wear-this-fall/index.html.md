@@ -56,16 +56,16 @@ I hope you’ll love these gorgeous drugstore lipsticks as much as I do. It’s 
 
 ## Related Posts
 
-- [mac best red lipstick](https://makeup.allwomenstalk.com/best-red-lipsticks-you-simply-must-have/)
-- [best rated lip stain](https://makeup.allwomenstalk.com/best-lip-stains-for-the-most-kissable-lips/)
-- [chanel stylo yeux waterproof long-lasting eyeliner](https://makeup.allwomenstalk.com/best-waterproof-eyeliners-that-never-fail/)
-- [violet red lipstick](https://makeup.allwomenstalk.com/tips-on-how-to-wear-purple-lipstick-like-a-pro/)
 - [mac 567 lipstick name](https://makeup.allwomenstalk.com/best-mac-lipsticks-youve-got-to-own/)
-- [best long wearing lip gloss](https://beauty.allwomenstalk.com/best-lip-glosses/)
 - [fall lipstick colors 2023](https://makeup.allwomenstalk.com/fall-lipstick-colors-to-try/)
+- [best rated lip stain](https://makeup.allwomenstalk.com/best-lip-stains-for-the-most-kissable-lips/)
+- [mac best red lipstick](https://makeup.allwomenstalk.com/best-red-lipsticks-you-simply-must-have/)
+- [best long wearing lip gloss](https://beauty.allwomenstalk.com/best-lip-glosses/)
 - [paris stylo eye amour](https://makeup.allwomenstalk.com/best-black-mascaras-for-killer-eyes/)
-- [best volumizing waterproof mascara](https://beauty.allwomenstalk.com/best-waterproof-mascaras/)
 - [moisturizing lipsticks](https://makeup.allwomenstalk.com/best-moisturizing-lipsticks-for-hydrated-and-beautiful-lips/)
+- [violet red lipstick](https://makeup.allwomenstalk.com/tips-on-how-to-wear-purple-lipstick-like-a-pro/)
+- [best volumizing waterproof mascara](https://beauty.allwomenstalk.com/best-waterproof-mascaras/)
+- [chanel stylo yeux waterproof long-lasting eyeliner](https://makeup.allwomenstalk.com/best-waterproof-eyeliners-that-never-fail/)
 - [10 Best Lipsticks for This Summer ...](https://allwomenstalk.com/10-best-lipsticks-for-this-summer/)
 - [8 Sexy Lipsticks for Summer ...](https://allwomenstalk.com/8-sexy-lipsticks-for-summer/)
 

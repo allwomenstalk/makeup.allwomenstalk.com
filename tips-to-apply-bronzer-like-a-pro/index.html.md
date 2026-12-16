@@ -46,16 +46,16 @@ Bronzer is fabulous stuff, but it’s not as easy to get right as you would imag
 
 ## Related Posts
 
+- [70s eye makeup](https://makeup.allwomenstalk.com/7-70s-makeup-looks/)
+- [fast makeup](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
+- [loreal paris color stylo eye rush](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
 - [tips to make makeup last longer](https://makeup.allwomenstalk.com/7-tips-to-make-your-makeup-last-all-day/)
+- [too much makeup girl](https://makeup.allwomenstalk.com/ways-to-tell-if-you-have-too-much-makeup-on/)
 - [false eyelashes tips](https://makeup.allwomenstalk.com/tips-for-success-with-false-eyelashes/)
+- [7 Tips for Streamlining Your Makeup Collection ...](https://makeup.allwomenstalk.com/7-tips-for-streamlining-your-makeup-collection/)
 - [loreal color riche stylo bottomless](https://makeup.allwomenstalk.com/summer-makeup-looks/)
 - [make up test](https://makeup.allwomenstalk.com/ways-to-test-makeup/)
-- [fast makeup](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
 - [how to apply liquid eyeliner](https://makeup.allwomenstalk.com/liquid-eyeliner-application-tips/)
-- [loreal paris color stylo eye rush](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
-- [too much makeup girl](https://makeup.allwomenstalk.com/ways-to-tell-if-you-have-too-much-makeup-on/)
-- [70s eye makeup](https://makeup.allwomenstalk.com/7-70s-makeup-looks/)
-- [7 Tips for Streamlining Your Makeup Collection ...](https://makeup.allwomenstalk.com/7-tips-for-streamlining-your-makeup-collection/)
 - [8 Summer Beauty Tips ...](https://skincare.allwomenstalk.com/summer-beauty-tips/)
 - [8 Tricks Make up Artists Use ...](https://makeup.allwomenstalk.com/8-tricks-make-up-artists-use/)
 

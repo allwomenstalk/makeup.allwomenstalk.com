@@ -14,16 +14,16 @@ This is meant to make your neck look slimmer on those days when you wear an updo
 
 ## Related Posts
 
-- [best ted-ed riddles](https://lifestyle.allwomenstalk.com/can-you-solve-this-tough-bridge-riddle/)
-- [i'm the crazy one](https://love.allwomenstalk.com/are-you-actually-the-crazy-one-in-your-relationship/)
-- [shaggy it wasnt me meme](https://lifestyle.allwomenstalk.com/are-you-guilty-of-these-white-and-not-so-white-lies/)
-- [best friend jealous of my relationship](https://love.allwomenstalk.com/is-your-best-friend-secretly-jealous-of-your-engagement/)
-- [are freckles pretty](https://makeup.allwomenstalk.com/would-you-wear-fake-freckles-on-your-face/)
-- [Is Masturbation Good for You?](https://love.allwomenstalk.com/is-masturbation-good-for-you/)
-- [einstiens riddle](https://lifestyle.allwomenstalk.com/are-you-smart-enough-to-solve-einsteins-riddle/)
-- [hairsay](https://hair.allwomenstalk.com/porosity-test-what-does-your-hair-say-about-you/)
 - [color riche stylo smoky infinite sky](https://apps.allwomenstalk.com/would-you-play-kendall-and-kylies-new-game/)
+- [Is Masturbation Good for You?](https://love.allwomenstalk.com/is-masturbation-good-for-you/)
+- [best friend jealous of my relationship](https://love.allwomenstalk.com/is-your-best-friend-secretly-jealous-of-your-engagement/)
+- [hairsay](https://hair.allwomenstalk.com/porosity-test-what-does-your-hair-say-about-you/)
+- [einstiens riddle](https://lifestyle.allwomenstalk.com/are-you-smart-enough-to-solve-einsteins-riddle/)
 - [don't weaken tattoo](https://makeup.allwomenstalk.com/should-you-actually-try-using-eyebrow-tattoos/)
+- [best ted-ed riddles](https://lifestyle.allwomenstalk.com/can-you-solve-this-tough-bridge-riddle/)
+- [shaggy it wasnt me meme](https://lifestyle.allwomenstalk.com/are-you-guilty-of-these-white-and-not-so-white-lies/)
+- [i'm the crazy one](https://love.allwomenstalk.com/are-you-actually-the-crazy-one-in-your-relationship/)
+- [are freckles pretty](https://makeup.allwomenstalk.com/would-you-wear-fake-freckles-on-your-face/)
 - [Is There Really a Solution for Stretch Marks?](https://allwomenstalk.com/is-there-really-a-solution-for-stretch-marks/)
 - [Tricks to Define Your Cheekbones ...](https://makeup.allwomenstalk.com/excellent-ways-to-define-your-cheekbones/)
 

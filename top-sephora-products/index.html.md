@@ -78,16 +78,16 @@ Sephora is one of those brands that I didn't think about until I really started 
 
 ## Related Posts
 
+- [bare essentials faux tan](https://makeup.allwomenstalk.com/best-bare-escentuals-products-youve-got-to-try/)
+- [makeup with cool packaging](https://beauty.allwomenstalk.com/worst-makeup-packaging-ever/)
+- [le smoky endless](https://makeup.allwomenstalk.com/great-eyeshadow-palettes/)
 - [functioning beauty](https://beauty.allwomenstalk.com/incredibly-multi-functioning-beauty-products/)
+- [blush ideas makeup](https://makeup.allwomenstalk.com/different-unique-uses-for-blush/)
+- [paris riche smoky eye shadow twist](https://makeup.allwomenstalk.com/incredible-eyeshadow-must-haves-for-fall/)
 - [glow up checklist](https://beauty.allwomenstalk.com/top-beauty-products-you-need-on-your-fall-beauty-checklist/)
 - [oscillating mascara](https://beauty.allwomenstalk.com/most-gimmicky-beauty-products-ever/)
-- [blush ideas makeup](https://makeup.allwomenstalk.com/different-unique-uses-for-blush/)
-- [makeup with cool packaging](https://beauty.allwomenstalk.com/worst-makeup-packaging-ever/)
-- [necessary beauty products](https://beauty.allwomenstalk.com/unnecessary-beauty-products-you-actually-dont-need/)
-- [paris riche smoky eye shadow twist](https://makeup.allwomenstalk.com/incredible-eyeshadow-must-haves-for-fall/)
 - [pink eyeshadow on brown eyes](https://makeup.allwomenstalk.com/beautiful-eyeshadows-for-dark-brown-eyes/)
-- [le smoky endless](https://makeup.allwomenstalk.com/great-eyeshadow-palettes/)
-- [bare essentials faux tan](https://makeup.allwomenstalk.com/best-bare-escentuals-products-youve-got-to-try/)
+- [necessary beauty products](https://beauty.allwomenstalk.com/unnecessary-beauty-products-you-actually-dont-need/)
 - [8 Best Skincare Products ...](https://skincare.allwomenstalk.com/best-skincare-products/)
 - [8 Best Skin Care Products Ever ...](https://skincare.allwomenstalk.com/best-skin-care-products-ever/)
 

@@ -42,16 +42,16 @@ Okay, ladies, so now that you have the scoop, ‘fess up -- have you ever made a
 
 ## Related Posts
 
-- [famous person failed then succeeded](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
-- [jenna marbles bra](https://lifestyle.allwomenstalk.com/life-lessons-jenna-marbles-taught-me/)
-- [my family has made me...](https://parenting.allwomenstalk.com/things-my-parents-did-that-made-me-who-i-am/)
-- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
-- [secrets of happy people](https://lifestyle.allwomenstalk.com/new-secrets-of-happy-people/)
-- [penguins facts about love](https://love.allwomenstalk.com/love-lessons-from-penguins/)
-- [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
 - [social issues teens](https://lifestyle.allwomenstalk.com/issues-teens-face-today/)
-- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
 - [victorian etiquette for gentlemen](https://lifestyle.allwomenstalk.com/rules-of-victorian-etiquette-we-should-still-observe/)
+- [jenna marbles bra](https://lifestyle.allwomenstalk.com/life-lessons-jenna-marbles-taught-me/)
+- [penguins facts about love](https://love.allwomenstalk.com/love-lessons-from-penguins/)
+- [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
+- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
+- [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
+- [famous person failed then succeeded](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
+- [my family has made me...](https://parenting.allwomenstalk.com/things-my-parents-did-that-made-me-who-i-am/)
+- [secrets of happy people](https://lifestyle.allwomenstalk.com/new-secrets-of-happy-people/)
 - [7 Shopping Mistakes ...](https://lifestyle.allwomenstalk.com/7-shopping-mistakes/)
 - [7 Verbal Mistakes You Make ...](https://lifestyle.allwomenstalk.com/verbal-mistakes-you-make/)
 

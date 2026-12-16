@@ -76,16 +76,16 @@ This article was written in collaboration with editor Sabrina Yates.
 
 ## Related Posts
 
-- [shiny make up](https://makeup.allwomenstalk.com/tips-for-wearing-glitter-makeup/)
 - [ways to do makeup](https://makeup.allwomenstalk.com/ways-to-go-barely-there-with-your-makeup/)
-- [how to make your eyelashes look long](https://makeup.allwomenstalk.com/ways-to-make-your-eyelashes-appear-longer/)
-- [loreal paris smoky eye shadow hollywood](https://makeup.allwomenstalk.com/tips-for-removing-make-up/)
-- [makeup term](https://makeup.allwomenstalk.com/makeup-terms-to-watch-out-for/)
 - [makeup for skin tone](https://makeup.allwomenstalk.com/marvelous-makeup-tricks-for-uneven-skin-tone/)
-- [la maximalist eyeshadow blinged and brilliant](https://makeup.allwomenstalk.com/clever-makeup-tips-for-college-girls/)
-- [paris stylo smoky eye endless pearl](https://makeup.allwomenstalk.com/daring-ways-to-rock-the-cat-eye-look/)
-- [diy lash glue](https://beauty.allwomenstalk.com/must-know-tips-on-how-to-care-for-eyelashes-2/)
+- [shiny make up](https://makeup.allwomenstalk.com/tips-for-wearing-glitter-makeup/)
 - [natural makeup celebrity](https://makeup.allwomenstalk.com/incredible-celebrity-makeup-looks-to-try/)
+- [how to make your eyelashes look long](https://makeup.allwomenstalk.com/ways-to-make-your-eyelashes-appear-longer/)
+- [paris stylo smoky eye endless pearl](https://makeup.allwomenstalk.com/daring-ways-to-rock-the-cat-eye-look/)
+- [loreal paris smoky eye shadow hollywood](https://makeup.allwomenstalk.com/tips-for-removing-make-up/)
+- [la maximalist eyeshadow blinged and brilliant](https://makeup.allwomenstalk.com/clever-makeup-tips-for-college-girls/)
+- [diy lash glue](https://beauty.allwomenstalk.com/must-know-tips-on-how-to-care-for-eyelashes-2/)
+- [makeup term](https://makeup.allwomenstalk.com/makeup-terms-to-watch-out-for/)
 - [7 Makeup Tricks for Larger Eyes ...](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
 - [10 Great Beauty Tricks to Transform Your Look ...](https://allwomenstalk.com/10-great-beauty-tricks-to-transform-your-look/)
 

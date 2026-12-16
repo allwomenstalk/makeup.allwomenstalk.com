@@ -56,16 +56,16 @@ Eyeshadow palettes are the heart and soul of any makeup collection. With the rig
 
 ## Related Posts
 
-- [date night for him](https://beauty.allwomenstalk.com/date-night-beauty-essentials-that-will-blow-him-away/)
-- [paris le stylo eye bottomless java](https://makeup.allwomenstalk.com/stunning-colored-mascaras/)
-- [teen makeup book](https://makeup.allwomenstalk.com/great-makeup-books/)
-- [lipstick queen black tie optional](https://makeup.allwomenstalk.com/jet-black-makeup-products-to-add-drama-to-your-look/)
-- [while analyzing sonia's features, you noticed that...](https://beauty.allwomenstalk.com/travel-friendly-beauty-products-to-pack/)
 - [makeup collabs with movies](https://makeup.allwomenstalk.com/arty-makeup-collaborations/)
+- [while analyzing sonia's features, you noticed that...](https://beauty.allwomenstalk.com/travel-friendly-beauty-products-to-pack/)
+- [date night for him](https://beauty.allwomenstalk.com/date-night-beauty-essentials-that-will-blow-him-away/)
 - [stores that sell beauty products](https://beauty.allwomenstalk.com/unexpected-places-to-find-beauty-products/)
-- [chanel foundatiom](https://makeup.allwomenstalk.com/great-coverage-foundations-to-try/)
 - [most popular false eyelashes](https://makeup.allwomenstalk.com/outrageous-pairs-of-false-lashes-to-try-for-fun/)
 - [best rated makeup organizers](https://bags.allwomenstalk.com/adorable-cosmetics-bags/)
+- [teen makeup book](https://makeup.allwomenstalk.com/great-makeup-books/)
+- [lipstick queen black tie optional](https://makeup.allwomenstalk.com/jet-black-makeup-products-to-add-drama-to-your-look/)
+- [paris le stylo eye bottomless java](https://makeup.allwomenstalk.com/stunning-colored-mascaras/)
+- [chanel foundatiom](https://makeup.allwomenstalk.com/great-coverage-foundations-to-try/)
 - [5 New Eyeshadow Palettes to Try ...](https://allwomenstalk.com/5-new-eyeshadow-palettes-to-try/)
 - [10 Very Useful Eye-shadow Palettes ...](https://allwomenstalk.com/10-very-useful-eye-shadow-palettes/)
 

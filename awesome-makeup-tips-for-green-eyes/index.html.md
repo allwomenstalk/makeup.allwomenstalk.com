@@ -94,15 +94,15 @@ This article was written in collaboration with editor Sabrina Yates.
 
 ## Related Posts
 
+- [redhead makeup looks](https://makeup.allwomenstalk.com/little-known-makeup-tips-for-redheads/)
 - [how to hide high cheekbones with makeup](https://makeup.allwomenstalk.com/excellent-ways-to-define-your-cheekbones/)
-- [makeup for 30s](https://makeup.allwomenstalk.com/awesome-makeup-tips-for-your-30s/)
-- [how to make your eyes blue](https://makeup.allwomenstalk.com/tips-to-make-your-eyes-stand-out/)
-- [make up for long face](https://makeup.allwomenstalk.com/makeup-tips-for-a-heart-shaped-face/)
 - [eyeliner round face](https://makeup.allwomenstalk.com/makeup-tips-for-a-round-face/)
 - [latina makeup eyebrows](https://makeup.allwomenstalk.com/makeup-tips-for-latina-women/)
-- [redhead makeup looks](https://makeup.allwomenstalk.com/little-known-makeup-tips-for-redheads/)
-- [best eyeliner techniques](https://makeup.allwomenstalk.com/top-easy-eyeliner-tricks-you-should-know/)
 - [big round eyes drawing](https://makeup.allwomenstalk.com/makeup-tips-for-big-eyes-2/)
+- [how to make your eyes blue](https://makeup.allwomenstalk.com/tips-to-make-your-eyes-stand-out/)
+- [best eyeliner techniques](https://makeup.allwomenstalk.com/top-easy-eyeliner-tricks-you-should-know/)
+- [make up for long face](https://makeup.allwomenstalk.com/makeup-tips-for-a-heart-shaped-face/)
+- [makeup for 30s](https://makeup.allwomenstalk.com/awesome-makeup-tips-for-your-30s/)
 - [orange eye makeup](https://makeup.allwomenstalk.com/wonderful-tips-for-dramatic-eye-makeup/)
 - [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
 - [10 Tips on How to Apply Eye Makeup ...](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)

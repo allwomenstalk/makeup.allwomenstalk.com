@@ -56,16 +56,16 @@ Now, it’s your turn to spill. What lipsticks are your favorites for fall? We p
 
 ## Related Posts
 
-- [how to keep your lipstick from bleeding](https://makeup.allwomenstalk.com/tips-for-long-lasting-lipstick/)
-- [bold eyes and bold lips](https://makeup.allwomenstalk.com/reasons-why-life-is-better-when-you-rock-a-bold-lip/)
-- [color le stylo smoky emerald conquest](https://makeup.allwomenstalk.com/reasons-to-love-matte-lipsticks/)
 - [gorgeous lipstick](https://makeup.allwomenstalk.com/gorgeous-lipstick-colors-for-fall/)
+- [softlips cube lip balm](https://beauty.allwomenstalk.com/lip-balms-to-keep-your-lips-soft-and-kissable/)
+- [pretty lips](https://skincare.allwomenstalk.com/tips-for-lovely-lips/)
+- [how to keep your lipstick from bleeding](https://makeup.allwomenstalk.com/tips-for-long-lasting-lipstick/)
+- [how to buy mascara](https://makeup.allwomenstalk.com/tips-for-buying-the-ultimate-mascara/)
+- [color le stylo smoky emerald conquest](https://makeup.allwomenstalk.com/reasons-to-love-matte-lipsticks/)
+- [bold eyes and bold lips](https://makeup.allwomenstalk.com/reasons-why-life-is-better-when-you-rock-a-bold-lip/)
+- [indian eye kajal](https://makeup.allwomenstalk.com/things-to-know-about-kajal-liner/)
 - [dare riche lipstick](https://makeup.allwomenstalk.com/wear-if-you-dare-matte-lipstick-shades-we-love/)
 - [best vampy lipstick](https://makeup.allwomenstalk.com/new-tips-for-2015s-vampy-lip-trend/)
-- [softlips cube lip balm](https://beauty.allwomenstalk.com/lip-balms-to-keep-your-lips-soft-and-kissable/)
-- [how to buy mascara](https://makeup.allwomenstalk.com/tips-for-buying-the-ultimate-mascara/)
-- [pretty lips](https://skincare.allwomenstalk.com/tips-for-lovely-lips/)
-- [indian eye kajal](https://makeup.allwomenstalk.com/things-to-know-about-kajal-liner/)
 - [7 of My Favorite Lipstick Shades ...](https://makeup.allwomenstalk.com/7-of-my-favorite-lipstick-shades/)
 - [7 of the Best Shades of Red Lipstick ...](https://allwomenstalk.com/of-the-best-shades-of-red-lipstick/)
 

@@ -42,16 +42,16 @@ While I personally love my freckles now, I know that learning how to cover freck
 
 ## Related Posts
 
-- [60s eye makeup tutorial](https://makeup.allwomenstalk.com/eyeliner-tutorials-you-need-to-see/)
-- [how to make your skin look flawless](https://makeup.allwomenstalk.com/concealer-tricks-to-make-your-skin-look-flawless/)
-- [how to use an eyebrow stamp](https://makeup.allwomenstalk.com/eyebrow-pencil-tips-youve-got-to-know/)
-- [loreal riche le stylo shadow always pink](https://makeup.allwomenstalk.com/weird-makeup-trends-to-avoid/)
 - [how to get makeup to stay on oily skin](https://makeup.allwomenstalk.com/ways-to-make-makeup-last-on-oily-skin/)
+- [loreal riche le stylo shadow always pink](https://makeup.allwomenstalk.com/weird-makeup-trends-to-avoid/)
 - [matt blue eyeshadow](https://makeup.allwomenstalk.com/tips-for-mastering-matte-eyeshadow/)
+- [makeup tips bronzer](https://makeup.allwomenstalk.com/fabulous-bronzer-application-tips-to-make-you-look-beautiful/)
+- [60s eye makeup tutorial](https://makeup.allwomenstalk.com/eyeliner-tutorials-you-need-to-see/)
+- [simple fall makeup](https://makeup.allwomenstalk.com/gorgeous-fall-makeup-trends-to-follow/)
 - [pink metallic eyeliner](https://makeup.allwomenstalk.com/trendy-metallic-eyeliners-to-accentuate-your-eyes/)
 - [spine tattoos scoliosis](https://beauty.allwomenstalk.com/mindblowing-make-up-art-images/)
-- [simple fall makeup](https://makeup.allwomenstalk.com/gorgeous-fall-makeup-trends-to-follow/)
-- [makeup tips bronzer](https://makeup.allwomenstalk.com/fabulous-bronzer-application-tips-to-make-you-look-beautiful/)
+- [how to make your skin look flawless](https://makeup.allwomenstalk.com/concealer-tricks-to-make-your-skin-look-flawless/)
+- [how to use an eyebrow stamp](https://makeup.allwomenstalk.com/eyebrow-pencil-tips-youve-got-to-know/)
 - [7 Foods to Protect from Sun Damage ...](https://skincare.allwomenstalk.com/foods-to-protect-from-sun-damage/)
 - [7 Tips on Self Tanning ...](https://skincare.allwomenstalk.com/tips-on-self-tanning/)
 

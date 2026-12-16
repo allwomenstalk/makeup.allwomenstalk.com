@@ -42,16 +42,16 @@ You don't need to spend hundreds of dollars in order to look beautiful. Your mak
 
 ## Related Posts
 
-- [natural makeup for eyes](https://makeup.allwomenstalk.com/these-natural-makeup-looks-actually-look-natural/)
 - [what cancels purple](https://makeup.allwomenstalk.com/what-should-you-know-about-color-correcting-makeup/)
 - [eyebrow tint definition](https://beauty.allwomenstalk.com/what-exactly-is-eyebrow-tinting/)
-- [paris color stylo spark](https://makeup.allwomenstalk.com/you-can-put-a-spin-on-the-traditional-smoky-eye-with-these-tips/)
+- [natural makeup for eyes](https://makeup.allwomenstalk.com/these-natural-makeup-looks-actually-look-natural/)
 - [pretty grunge makeup](https://makeup.allwomenstalk.com/grunge-makeup-looks-that-any-girl-can-pull-off/)
 - [correcting makeup](https://makeup.allwomenstalk.com/color-correcting-makeup-thatll-hide-your-skin-sins/)
-- [sparkle make up](https://makeup.allwomenstalk.com/glittery-makeup-ideas-to-help-you-sparkle-at-a-party/)
 - [le stylo smoky shadow and brilliant](https://beauty.allwomenstalk.com/how-to-make-your-eyes-look-big-and-beautiful/)
-- [glamor makeup looks](https://makeup.allwomenstalk.com/these-glamorous-makeup-tutorials-will-make-you-look-like-adele/)
+- [paris color stylo spark](https://makeup.allwomenstalk.com/you-can-put-a-spin-on-the-traditional-smoky-eye-with-these-tips/)
 - [alien eyebrow neglect](https://makeup.allwomenstalk.com/never-make-these-makeup-mistakes-if-you-wear-glasses/)
+- [sparkle make up](https://makeup.allwomenstalk.com/glittery-makeup-ideas-to-help-you-sparkle-at-a-party/)
+- [glamor makeup looks](https://makeup.allwomenstalk.com/these-glamorous-makeup-tutorials-will-make-you-look-like-adele/)
 - [7 Best YouTube Make-up Tutorials ...](https://allwomenstalk.com/7-best-youtube-make-up-tutorials/)
 - [7 Makeup Tips for Girls ...](https://allwomenstalk.com/7-makeup-tips-for-girls/)
 

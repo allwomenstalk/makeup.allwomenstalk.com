@@ -68,16 +68,16 @@ I’ve also found that less makeup overall is better for creating a more youthfu
 
 ## Related Posts
 
-- [what keeps makeup on all day](https://makeup.allwomenstalk.com/ways-to-make-your-makeup-last-all-day-long/)
-- [makeup model with gap in teeth](https://makeup.allwomenstalk.com/new-ideas-for-black-eyeliner-to-try-out-this-year/)
-- [minerals in cosmetics](https://makeup.allwomenstalk.com/things-you-should-know-about-mineral-makeup/)
-- [makeup bible](https://beauty.allwomenstalk.com/illuminating-face-and-makeup-commandments-from-the-beauty-bible/)
-- [pale olive skin season](https://beauty.allwomenstalk.com/most-flattering-colors-for-olive-toned-skin/)
 - [makeup 99 cent store](https://makeup.allwomenstalk.com/stellar-tips-for-buying-makeup-at-the-dollar-store/)
-- [face dots makeup](https://makeup.allwomenstalk.com/wonderful-eye-makeup-tricks-from-the-experts/)
 - [eye flick makeup](https://makeup.allwomenstalk.com/hints-for-creating-the-perfect-eyeliner-flick/)
+- [what keeps makeup on all day](https://makeup.allwomenstalk.com/ways-to-make-your-makeup-last-all-day-long/)
+- [minerals in cosmetics](https://makeup.allwomenstalk.com/things-you-should-know-about-mineral-makeup/)
+- [makeup model with gap in teeth](https://makeup.allwomenstalk.com/new-ideas-for-black-eyeliner-to-try-out-this-year/)
 - [makeup dates](https://makeup.allwomenstalk.com/first-date-makeup-dos-and-donts-to-remember/)
+- [makeup bible](https://beauty.allwomenstalk.com/illuminating-face-and-makeup-commandments-from-the-beauty-bible/)
 - [how to make face thinner](https://makeup.allwomenstalk.com/ways-to-make-your-face-look-thinner-using-make-up/)
+- [pale olive skin season](https://beauty.allwomenstalk.com/most-flattering-colors-for-olive-toned-skin/)
+- [face dots makeup](https://makeup.allwomenstalk.com/wonderful-eye-makeup-tricks-from-the-experts/)
 - [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
 - [Eye Makeup Tips: 7 Ways to Play up Your Eyes ...](https://makeup.allwomenstalk.com/eye-makeup-tips-7-ways-to-play-up-your-eyes/)
 

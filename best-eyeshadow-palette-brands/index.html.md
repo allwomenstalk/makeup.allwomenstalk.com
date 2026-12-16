@@ -54,16 +54,16 @@ The light shades in this unexpected palette brighten up the eye while the darker
 
 ## Related Posts
 
-- [lilly pulitzer travel cosmetic bag](https://bags.allwomenstalk.com/best-travel-makeup-bags-for-all-your-exursions/)
-- [kylie jenner skincare products](https://skincare.allwomenstalk.com/beauty-products-kylie-jenner-uses/)
-- [chola makeup](https://makeup.allwomenstalk.com/the-history-of-cosmetics/)
-- [fun makeup products](https://makeup.allwomenstalk.com/best-natural-makeup-products/)
-- [best target makeup products](https://makeup.allwomenstalk.com/best-affordable-drugstore-makeup-products-every-girl-needs-to-have/)
-- [must haves for festivals](https://beauty.allwomenstalk.com/beauty-must-haves-for-music-festivals/)
-- [new makeup look](https://makeup.allwomenstalk.com/fab-new-makeup-trends-every-girl-must-try-this-summmer/)
 - [best affordable highlighters](https://makeup.allwomenstalk.com/affordable-highlighters-under-30/)
 - [herbivore skin](https://beauty.allwomenstalk.com/amazing-all-natural-beauty-brands-to-try-today/)
+- [fun makeup products](https://makeup.allwomenstalk.com/best-natural-makeup-products/)
+- [new makeup look](https://makeup.allwomenstalk.com/fab-new-makeup-trends-every-girl-must-try-this-summmer/)
 - [skincare for gym-goers](https://beauty.allwomenstalk.com/sweat-proof-beauty-products-to-take-to-the-gym/)
+- [best target makeup products](https://makeup.allwomenstalk.com/best-affordable-drugstore-makeup-products-every-girl-needs-to-have/)
+- [kylie jenner skincare products](https://skincare.allwomenstalk.com/beauty-products-kylie-jenner-uses/)
+- [lilly pulitzer travel cosmetic bag](https://bags.allwomenstalk.com/best-travel-makeup-bags-for-all-your-exursions/)
+- [chola makeup](https://makeup.allwomenstalk.com/the-history-of-cosmetics/)
+- [must haves for festivals](https://beauty.allwomenstalk.com/beauty-must-haves-for-music-festivals/)
 - [5 New Eyeshadow Palettes to Try ...](https://allwomenstalk.com/5-new-eyeshadow-palettes-to-try/)
 - [7 of My Favorite Eyeshadow Palettes ...](https://makeup.allwomenstalk.com/of-my-favorite-eyeshadow-palettes/)
 

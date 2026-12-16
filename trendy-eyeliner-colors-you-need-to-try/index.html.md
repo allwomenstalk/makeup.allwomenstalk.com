@@ -76,16 +76,16 @@ Wearing trendy color eyeliners can be a little intimidating at first if you norm
 
 ## Related Posts
 
-- [pale blue eyeshadow](https://makeup.allwomenstalk.com/tips-for-wearing-blue-eyeshadow/)
-- [too much eyeshadow](https://makeup.allwomenstalk.com/fab-ways-to-tell-if-youre-wearing-too-much-makeup/)
-- [awesome makeup](https://makeup.allwomenstalk.com/awesome-makeup-tips-for-thin-lips/)
-- [how do i make my eyes less puffy](https://makeup.allwomenstalk.com/fab-eye-makeup-tricks-to-hide-puffiness/)
-- [makeup looks natural indian](https://makeup.allwomenstalk.com/wonderful-makeup-tips-for-indian-skin-tones/)
 - [brows and beauty room](https://beauty.allwomenstalk.com/steps-to-perfectly-manicured-brows/)
+- [how do i make my eyes less puffy](https://makeup.allwomenstalk.com/fab-eye-makeup-tricks-to-hide-puffiness/)
 - [color le stylo eye blinged and brilliant](https://makeup.allwomenstalk.com/fab-ways-to-apply-colored-eyeliner/)
+- [too much eyeshadow](https://makeup.allwomenstalk.com/fab-ways-to-tell-if-youre-wearing-too-much-makeup/)
+- [pale blue eyeshadow](https://makeup.allwomenstalk.com/tips-for-wearing-blue-eyeshadow/)
 - [goingmake](https://makeup.allwomenstalk.com/liberating-reasons-for-going-make-up-free/)
-- [best makeup remover towelettes for sensitive skin](https://beauty.allwomenstalk.com/best-makeup-removal-wipes-for-stubborn-makeup/)
+- [awesome makeup](https://makeup.allwomenstalk.com/awesome-makeup-tips-for-thin-lips/)
 - [paris riche le stylo timeless blue](https://makeup.allwomenstalk.com/helpful-tips-on-how-to-wear-metallic-makeup/)
+- [best makeup remover towelettes for sensitive skin](https://beauty.allwomenstalk.com/best-makeup-removal-wipes-for-stubborn-makeup/)
+- [makeup looks natural indian](https://makeup.allwomenstalk.com/wonderful-makeup-tips-for-indian-skin-tones/)
 - [13 Best Eyeliners You Won't Want to Miss ...](https://allwomenstalk.com/best-eyeliners-expert-reviews/)
 - [7 Knockout Coloured Eyeliners ...](https://allwomenstalk.com/7-knockout-coloured-eyeliners/)
 

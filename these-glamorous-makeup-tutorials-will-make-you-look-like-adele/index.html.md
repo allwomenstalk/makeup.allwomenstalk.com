@@ -42,16 +42,16 @@ Now you have a bunch of new looks you can try, inspired by the one and only Adel
 
 ## Related Posts
 
-- [which country wears the least makeup](https://makeup.allwomenstalk.com/here-are-the-real-reasons-why-women-wear-makeup/)
-- [eye makeup mistakes](https://makeup.allwomenstalk.com/embarrassing-eyeshadow-mistakes-youre-making/)
-- [alien eyebrow neglect](https://makeup.allwomenstalk.com/never-make-these-makeup-mistakes-if-you-wear-glasses/)
-- [what cancels purple](https://makeup.allwomenstalk.com/what-should-you-know-about-color-correcting-makeup/)
-- [eyebrow tint definition](https://beauty.allwomenstalk.com/what-exactly-is-eyebrow-tinting/)
 - [sparkle make up](https://makeup.allwomenstalk.com/glittery-makeup-ideas-to-help-you-sparkle-at-a-party/)
+- [what cancels purple](https://makeup.allwomenstalk.com/what-should-you-know-about-color-correcting-makeup/)
+- [eye makeup mistakes](https://makeup.allwomenstalk.com/embarrassing-eyeshadow-mistakes-youre-making/)
+- [eyebrow tint definition](https://beauty.allwomenstalk.com/what-exactly-is-eyebrow-tinting/)
+- [alien eyebrow neglect](https://makeup.allwomenstalk.com/never-make-these-makeup-mistakes-if-you-wear-glasses/)
 - [sexy eyeliner](https://makeup.allwomenstalk.com/ladies-here-are-different-eyeliner-looks-for-you-to-try/)
 - [eyelash game](https://makeup.allwomenstalk.com/how-to-take-your-eyelash-game-to-the-next-level/)
-- [body makeuo](https://makeup.allwomenstalk.com/body-makeup-thatll-hide-all-of-your-skin-sins/)
 - [color stylo smoky rush](https://makeup.allwomenstalk.com/how-to-create-a-perfect-navy-blue-smoky-eye/)
+- [body makeuo](https://makeup.allwomenstalk.com/body-makeup-thatll-hide-all-of-your-skin-sins/)
+- [which country wears the least makeup](https://makeup.allwomenstalk.com/here-are-the-real-reasons-why-women-wear-makeup/)
 - [7 Lovely Ways to Achieve a Glamorous Makeup Look ....](https://makeup.allwomenstalk.com/lovely-ways-to-achieve-a-glamorous-makeup-look/)
 - [The Cheat-Sheet of Makeup Tips for Looking like a ...](https://makeup.allwomenstalk.com/makeup-cheats-to-make-you-look-like-an-a-list-celebrity/)
 

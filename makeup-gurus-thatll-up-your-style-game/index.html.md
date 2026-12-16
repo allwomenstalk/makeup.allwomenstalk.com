@@ -46,16 +46,16 @@ I don't know about you guys, but sometimes my makeup game isn't always on-point.
 
 ## Related Posts
 
-- [flapper eye makeup](https://makeup.allwomenstalk.com/flapper-inspired-makeup-tutorials/)
-- [sofia vergara età](https://makeup.allwomenstalk.com/makeup-tips-to-steal-from-sofia-vergara/)
-- [midnight blue eyes](https://makeup.allwomenstalk.com/the-best-eyeliner-shade-for-your-eye-color/)
-- [loreal la maximalist eyeshadow blinged brilliant](https://makeup.allwomenstalk.com/ways-to-pull-off-blue-eyeliner/)
-- [seventeen selfies](https://makeup.allwomenstalk.com/selfie-makeup-tips-from-seventeen/)
 - [woman applying makeup](https://makeup.allwomenstalk.com/struggles-of-women-who-suck-at-applying-makeup/)
-- [hooded eyes makeup tutorial](https://makeup.allwomenstalk.com/how-to-look-good-without-mascara/)
-- [how to keep makeup on all day](https://makeup.allwomenstalk.com/how-to-keep-your-eye-liner-in-place-all-day/)
+- [sofia vergara età](https://makeup.allwomenstalk.com/makeup-tips-to-steal-from-sofia-vergara/)
+- [loreal la maximalist eyeshadow blinged brilliant](https://makeup.allwomenstalk.com/ways-to-pull-off-blue-eyeliner/)
+- [midnight blue eyes](https://makeup.allwomenstalk.com/the-best-eyeliner-shade-for-your-eye-color/)
+- [flapper eye makeup](https://makeup.allwomenstalk.com/flapper-inspired-makeup-tutorials/)
+- [seventeen selfies](https://makeup.allwomenstalk.com/selfie-makeup-tips-from-seventeen/)
 - [adele's makeup](https://makeup.allwomenstalk.com/how-to-get-adeles-signature-makeup-look/)
+- [how to keep makeup on all day](https://makeup.allwomenstalk.com/how-to-keep-your-eye-liner-in-place-all-day/)
 - [make up tips for beginners](https://makeup.allwomenstalk.com/makeup-tips-for-teen-beginners/)
+- [hooded eyes makeup tutorial](https://makeup.allwomenstalk.com/how-to-look-good-without-mascara/)
 - [7 Ways to Perfect Your Makeup Skills ...](https://allwomenstalk.com/7-ways-to-perfect-your-makeup-skills/)
 - [7 Makeup Tools You Must Have to do Your Makeup lik...](https://allwomenstalk.com/7-makeup-tools-you-must-have-to-do-your-makeup-like-a-pro/)
 

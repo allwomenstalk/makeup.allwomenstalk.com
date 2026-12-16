@@ -30,16 +30,16 @@ Would you try this trend?
 
 ## Related Posts
 
+- [sexy natural makeup](https://makeup.allwomenstalk.com/natural-nude-lippies-thatll-look-sexy-in-spring/)
 - [big pretty lips](https://makeup.allwomenstalk.com/this-video-will-show-you-how-to-fake-big-lips/)
+- [lipstick gum](https://makeup.allwomenstalk.com/how-to-make-diy-lipstick-out-of-bubble-gum/)
+- [how to wear matte lipstick](https://makeup.allwomenstalk.com/the-right-way-to-wear-sexy-matte-lips/)
+- [stand out lipstick](https://makeup.allwomenstalk.com/bold-lip-colors-thatll-make-you-stand-out-in-a-crowd/)
 - [long-lasting lip stain](https://makeup.allwomenstalk.com/lip-stains-thatll-keep-your-color-on-all-day-long/)
+- [kylie jenner eyes before and after](https://makeup.allwomenstalk.com/these-kylie-jenner-makeup-tutorials-will-make-your-lips-look-amazing/)
+- [color riche smoky avant](https://makeup.allwomenstalk.com/how-lucy-hale-creates-custom-lip-colors/)
 - [kylie jenner lip kits](https://makeup.allwomenstalk.com/alternatives-to-kylies-lip-kits-that-are-even-more-adorable/)
 - [90s grunge hairstyles female](https://makeup.allwomenstalk.com/heres-how-you-can-pull-off-the-grunge-lipstick-trend/)
-- [how to wear matte lipstick](https://makeup.allwomenstalk.com/the-right-way-to-wear-sexy-matte-lips/)
-- [lipstick gum](https://makeup.allwomenstalk.com/how-to-make-diy-lipstick-out-of-bubble-gum/)
-- [color riche smoky avant](https://makeup.allwomenstalk.com/how-lucy-hale-creates-custom-lip-colors/)
-- [kylie jenner eyes before and after](https://makeup.allwomenstalk.com/these-kylie-jenner-makeup-tutorials-will-make-your-lips-look-amazing/)
-- [stand out lipstick](https://makeup.allwomenstalk.com/bold-lip-colors-thatll-make-you-stand-out-in-a-crowd/)
-- [sexy natural makeup](https://makeup.allwomenstalk.com/natural-nude-lippies-thatll-look-sexy-in-spring/)
 - [9 Charmingly Sweet & Pleasantly Fabulous Flavored ...](https://makeup.allwomenstalk.com/charmingly-sweet-pleasantly-fabulous-flavored-lip-glosses/)
 - [8 Exquisitely Lovely Must-Have Lip-Colors ...](https://beauty.allwomenstalk.com/exquisitely-lovely-must-have-lip-colors/)
 

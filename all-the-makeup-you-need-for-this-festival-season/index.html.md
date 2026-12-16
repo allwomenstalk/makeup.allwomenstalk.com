@@ -65,16 +65,16 @@ So which summer festivals are you going to this year? And what's in your makeup 
 
 ## Related Posts
 
-- [crystals for beauty](https://beauty.allwomenstalk.com/crystal-infused-beauty-products-for-the-new-age-girls/)
 - [mermaid makeup products](https://beauty.allwomenstalk.com/hottest-unicorn-and-mermaid-makeup-products-for-all-girls-who-love-beauty-trends/)
-- [coachella color palette](https://beauty.allwomenstalk.com/drool-worthy-coachella-beauty-must-haves-for-this-year/)
-- [urban decay unicorn](https://beauty.allwomenstalk.com/unicorn-coachella-beauty-products/)
-- [best beauty products on a budget](https://beauty.allwomenstalk.com/best-beauty-products-under-20-for-girls-on-a-budget/)
-- [best makeup brands](https://makeup.allwomenstalk.com/best-makeup-products-everyone-is-buying-right-now/)
 - [vib rouge perks](https://beauty.allwomenstalk.com/perks-to-shopping-sephora-you-never-knew-you-needed-in-life/)
+- [best beauty products on a budget](https://beauty.allwomenstalk.com/best-beauty-products-under-20-for-girls-on-a-budget/)
+- [crystals for beauty](https://beauty.allwomenstalk.com/crystal-infused-beauty-products-for-the-new-age-girls/)
 - [highlighters sephora](https://makeup.allwomenstalk.com/illuminating-highlighters-for-girls-who-want-a-radiant-complexion/)
-- [yuni jasmine real face](https://beauty.allwomenstalk.com/absolute-best-bath-body-products-under-50-for-girls-on-all-budgets/)
+- [urban decay unicorn](https://beauty.allwomenstalk.com/unicorn-coachella-beauty-products/)
 - [makeup accessories amazon](https://makeup.allwomenstalk.com/best-selling-makeup-products-on-amazon-for-girls-who-like-quality-and-price/)
+- [yuni jasmine real face](https://beauty.allwomenstalk.com/absolute-best-bath-body-products-under-50-for-girls-on-all-budgets/)
+- [coachella color palette](https://beauty.allwomenstalk.com/drool-worthy-coachella-beauty-must-haves-for-this-year/)
+- [best makeup brands](https://makeup.allwomenstalk.com/best-makeup-products-everyone-is-buying-right-now/)
 - [7 New Makeup Products of This Season ...](https://makeup.allwomenstalk.com/new-makeup-products-of-this-season/)
 - [The Makeup Show ...](https://allwomenstalk.com/the-makeup-show/)
 

@@ -56,16 +56,16 @@ I think this look is very pretty and it’s not reserved for certain eye shapes,
 
 ## Related Posts
 
-- [holiday glam makeup](https://makeup.allwomenstalk.com/tips-for-glamorous-holiday-makeup-that-are-perfect-for-any-party/)
-- [find the perfect mascara](https://makeup.allwomenstalk.com/tips-to-finding-the-right-mascara-for-you/)
-- [eyes makeup style](https://makeup.allwomenstalk.com/eye-makeup-tips-to-make-your-eyes-look-prettier/)
 - [overdo makeup](https://makeup.allwomenstalk.com/tips-to-make-your-makeup-look-better/)
-- [loreal riche stylo eye shadow eternal blue](https://makeup.allwomenstalk.com/extravagant-winter-makeup-looks-that-will-make-you-gasp/)
-- [maquillaje 7](https://makeup.allwomenstalk.com/secrets-to-long-lasting-makeup/)
-- [why primer before makeup](https://makeup.allwomenstalk.com/benefits-of-using-makeup-primer-before-you-apply-your-makeup/)
+- [eyes makeup style](https://makeup.allwomenstalk.com/eye-makeup-tips-to-make-your-eyes-look-prettier/)
 - [makeup for enlarged pores](https://makeup.allwomenstalk.com/kinds-of-makeup-to-avoid-if-you-have-large-pores/)
-- [why am i so bad at makeup](https://makeup.allwomenstalk.com/bad-makeup-tips-that-dont-work-for-anyone/)
+- [maquillaje 7](https://makeup.allwomenstalk.com/secrets-to-long-lasting-makeup/)
+- [loreal riche stylo eye shadow eternal blue](https://makeup.allwomenstalk.com/extravagant-winter-makeup-looks-that-will-make-you-gasp/)
+- [find the perfect mascara](https://makeup.allwomenstalk.com/tips-to-finding-the-right-mascara-for-you/)
 - [beauty gurus](https://beauty.allwomenstalk.com/beauty-gurus-to-help-you-with-your-make-up-dilemmas/)
+- [holiday glam makeup](https://makeup.allwomenstalk.com/tips-for-glamorous-holiday-makeup-that-are-perfect-for-any-party/)
+- [why primer before makeup](https://makeup.allwomenstalk.com/benefits-of-using-makeup-primer-before-you-apply-your-makeup/)
+- [why am i so bad at makeup](https://makeup.allwomenstalk.com/bad-makeup-tips-that-dont-work-for-anyone/)
 - [7 Tips to Pulling off Red Lipstick ...](https://makeup.allwomenstalk.com/7-tips-to-pulling-off-red-lipstick/)
 - [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
 
