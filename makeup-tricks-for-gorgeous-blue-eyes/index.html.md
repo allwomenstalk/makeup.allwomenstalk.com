@@ -42,19 +42,33 @@ That is also why a bright blue eyeshadow that matches your eyes tends to fall fl
 
 ### Seven products we'd buy for blue eyes
 
-- **MAC Small Eye Shadow in Amber Lights ($26):** a shimmery copper-gold single from a classic range. One sweep across the lid is enough for most of the looks below.
+-
 
-- **Laura Mercier Caviar Stick Eye Shadow in Burnished Bronze ($34):** a creamy stick in a metallic warm bronze. Laura Mercier says it lasts up to 24 hours. Rosegold and Sugarfrost are good lighter shades in the same line.
+**MAC Small Eye Shadow in Amber Lights ($26):** a shimmery copper-gold single from a classic range. One sweep across the lid is enough for most of the looks below.
 
-- **Charlotte Tilbury Luxury Eyeshadow Palette in Pillow Talk ($58 at Ulta):** a four-shade quad in pinky nudes, with a base, a main lid shade, a deeper shade for the crease and a shimmer.
+-
 
-- **e.l.f. Glitzshow Eyeshadow Stick in Glimmercore ($8):** a champagne shimmer stick for the inner corners and the center of the lid, at a drugstore price.
+**Laura Mercier Caviar Stick Eye Shadow in Burnished Bronze ($34):** a creamy stick in a metallic warm bronze. Laura Mercier says it lasts up to 24 hours. Rosegold and Sugarfrost are good lighter shades in the same line.
 
-- **Stila Glitter & Glow Liquid Eye Shadow in Kitten Karma:** a champagne shimmer with flecks of silver and copper, for evening or a party look.
+-
 
-- **Urban Decay 24/7 Glide-On Waterproof Eyeliner Pencil in Whiskey ($23 at Ulta):** a rich brown matte pencil that softens into a smudged line before it sets.
+**Charlotte Tilbury Luxury Eyeshadow Palette in Pillow Talk ($58 at Ulta):** a four-shade quad in pinky nudes, with a base, a main lid shade, a deeper shade for the crease and a shimmer.
 
-- **NYX Professional Makeup Epic Wear Waterproof Eyeliner Stick in Burnt Sienna ($9):** a warm, reddish-brown liner. NYX says the formula lasts up to 36 hours.
+-
+
+**e.l.f. Glitzshow Eyeshadow Stick in Glimmercore ($8):** a champagne shimmer stick for the inner corners and the center of the lid, at a drugstore price.
+
+-
+
+**Stila Glitter & Glow Liquid Eye Shadow in Kitten Karma:** a champagne shimmer with flecks of silver and copper, for evening or a party look.
+
+-
+
+**Urban Decay 24/7 Glide-On Waterproof Eyeliner Pencil in Whiskey ($23 at Ulta):** a rich brown matte pencil that softens into a smudged line before it sets.
+
+-
+
+**NYX Professional Makeup Epic Wear Waterproof Eyeliner Stick in Burnt Sienna ($9):** a warm, reddish-brown liner. NYX says the formula lasts up to 36 hours.
 
 ### Three easy looks for blue eyes
 
@@ -126,16 +140,16 @@ That is also why a bright blue eyeshadow that matches your eyes tends to fall fl
 
 ## Related Posts
 
-- [does baby oil remove makeup](https://makeup.allwomenstalk.com/best-ways-to-remove-your-makeup-easily/)
-- [up face](https://makeup.allwomenstalk.com/make-up-tricks-for-a-picture-perfect-face/)
-- [shape your eyebrows](https://makeup.allwomenstalk.com/ways-to-perfectly-shape-your-eyebrows/)
-- [makeup tips for diamond shaped face](https://makeup.allwomenstalk.com/clever-makeup-tips-for-oval-faces/)
-- [light eyeshadow makeup](https://makeup.allwomenstalk.com/makeup-tricks-for-brown-eyes/)
-- [makeup for young girls](https://makeup.allwomenstalk.com/makeup-tricks-for-teenage-girls/)
-- [how to wear bronzer](https://makeup.allwomenstalk.com/essential-tips-on-how-to-wear-bronzer/)
 - [eyeliner smears](https://makeup.allwomenstalk.com/ways-to-make-your-eyeliner-stay-longer/)
+- [makeup tips for diamond shaped face](https://makeup.allwomenstalk.com/clever-makeup-tips-for-oval-faces/)
+- [up face](https://makeup.allwomenstalk.com/make-up-tricks-for-a-picture-perfect-face/)
+- [does baby oil remove makeup](https://makeup.allwomenstalk.com/best-ways-to-remove-your-makeup-easily/)
+- [light eyeshadow makeup](https://makeup.allwomenstalk.com/makeup-tricks-for-brown-eyes/)
 - [how to fix creased concealer](https://makeup.allwomenstalk.com/ways-to-avoid-getting-creases-in-eyeshadow/)
+- [how to wear bronzer](https://makeup.allwomenstalk.com/essential-tips-on-how-to-wear-bronzer/)
+- [makeup for young girls](https://makeup.allwomenstalk.com/makeup-tricks-for-teenage-girls/)
 - [color riche le stylo eye unforgettable](https://makeup.allwomenstalk.com/clever-makeup-tips-on-how-to-make-your-eyes-look-bigger-instantly/)
+- [shape your eyebrows](https://makeup.allwomenstalk.com/ways-to-perfectly-shape-your-eyebrows/)
 - [7 Makeup Tricks for Larger Eyes ...](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
 - [10 Amazing Blue Eye Makeup Tips ...](https://makeup.allwomenstalk.com/amazing-blue-eye-makeup-tips/)
 
