@@ -3,7 +3,7 @@ title: "The History of Cosmetics and Creating a New Norm ..."
 description: "The history of cosmetics is pretty fascinating if you take the time to look into it. I had no idea the cosmetics industry is 6,000 years old. I guess the…"
 url: "https://makeup.allwomenstalk.com/the-history-of-cosmetics/"
 category: "makeup"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # The History of Cosmetics and Creating a New Norm ...
@@ -42,14 +42,14 @@ It's up to you - should we change the course of cosmetic history?
 
 - [color riche stylo smoky timeless spark](https://beauty.allwomenstalk.com/best-budget-beauty-brands/)
 - [kylie jenner funny picture](https://makeup.allwomenstalk.com/facts-about-kylie-jenners-cosmetic-business/)
-- [dessert palette](https://makeup.allwomenstalk.com/dessert-inspired-eyeshadow-palettes/)
 - [how much do you spend on makeup](https://makeup.allwomenstalk.com/how-much-is-your-makeup-collection-worth/)
-- [what all do you need for makeup](https://makeup.allwomenstalk.com/basic-makeup-essentials-for-beginners/)
-- [sephora volcanic sand scrub](https://skincare.allwomenstalk.com/best-skincare-products-at-sephora/)
 - [bobbi brown cosmetics black friday](https://beauty.allwomenstalk.com/best-black-friday-deals-on-beauty/)
 - [most pigmented highlighter](https://makeup.allwomenstalk.com/worlds-most-blinding-highlighters/)
-- [best dollar tree makeup](https://makeup.allwomenstalk.com/1-makeup-products-at-dollar-tree/)
 - [56 chubby the foundation stick](https://makeup.allwomenstalk.com/the-best-makeup-products-for-your-new-years-eve-look/)
+- [dessert palette](https://makeup.allwomenstalk.com/dessert-inspired-eyeshadow-palettes/)
+- [sephora volcanic sand scrub](https://skincare.allwomenstalk.com/best-skincare-products-at-sephora/)
+- [what all do you need for makeup](https://makeup.allwomenstalk.com/basic-makeup-essentials-for-beginners/)
+- [best dollar tree makeup](https://makeup.allwomenstalk.com/1-makeup-products-at-dollar-tree/)
 - [The Makeup Show: Product Finds ...](https://allwomenstalk.com/the-makeup-show-product-finds/)
 - [BEAUTY NEWS: Loreal, Almay, Coty, Kiehl's ...](https://allwomenstalk.com/beauty-news-loreal-almay-coty-kiehls/)
 

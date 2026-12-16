@@ -3,7 +3,7 @@ title: "TILT Beauty - Introducing TILT Clean Makeup with Accessible Design ..."
 description: "The Inspiration Behind TILT; Innovative Packaging Design; Arthritis Foundation’s Ease of Use Certification; National Psoriasis Foundation Seal of Recognition"
 url: "https://makeup.allwomenstalk.com/tilt-beauty-clean-makeup/"
 category: "makeup"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # TILT Beauty \- Introducing TILT Clean Makeup with Accessible Design ...

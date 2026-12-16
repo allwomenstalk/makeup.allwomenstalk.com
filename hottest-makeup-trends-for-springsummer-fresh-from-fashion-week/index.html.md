@@ -3,7 +3,7 @@ title: "11 Hottest Makeup Trends for Spring/Summer 2017 Fresh from Fashion Week 
 description: "Beautiful Monochromatic Peach Makeup Look; Let Your Face Shimmer with Glitter Frosted Eyebrows at 1.30; Au Naturel Makeup Look for Skin That Breathes"
 url: "https://makeup.allwomenstalk.com/hottest-makeup-trends-for-springsummer-fresh-from-fashion-week/"
 category: "makeup"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 11 Hottest Makeup Trends for Spring/Summer 2017 Fresh from Fashion Week ...
@@ -73,14 +73,14 @@ What was your favourite look and will you be wearing any of these?
 
 - [fashion trend 2017](https://fashion.allwomenstalk.com/hottest-fashion-trends-of-according-to-fashion-influencers/)
 - [fall 2017 fashion trends](https://fashion.allwomenstalk.com/fashion-trends-fall-2017/)
+- [gothic trend](https://fashion.allwomenstalk.com/gothic-fashion-trends-making-a-comeback/)
 - [2017 hair trends](https://hair.allwomenstalk.com/top-hairstyle-trends-summer-london/)
+- [anthony starr lip](https://beauty.allwomenstalk.com/the-rise-of-the-unicorn-trend-in-beauty-and-why-we-all-love-it/)
 - [coachella boho style](https://fashion.allwomenstalk.com/best-boho-fashion-looks-at-coachella/)
+- [fashion trends for 2017](https://fashion.allwomenstalk.com/worst-fashion-trends/)
+- [mahogany salon](https://hair.allwomenstalk.com/trending-hair-colors-summer/)
 - [2017 makeup trends](https://makeup.allwomenstalk.com/hot-makeup-trends-for-fall/)
 - [hair color magenta-red](https://hair.allwomenstalk.com/sangria-is-the-falls-hottest-hair-color/)
-- [fashion trends for 2017](https://fashion.allwomenstalk.com/worst-fashion-trends/)
-- [anthony starr lip](https://beauty.allwomenstalk.com/the-rise-of-the-unicorn-trend-in-beauty-and-why-we-all-love-it/)
-- [gothic trend](https://fashion.allwomenstalk.com/gothic-fashion-trends-making-a-comeback/)
-- [mahogany salon](https://hair.allwomenstalk.com/trending-hair-colors-summer/)
 - [5 Fabulous Makeup Trends for Spring-Summer ...](https://allwomenstalk.com/fabulous-makeup-trends-for-spring-summer/)
 - [7 Make up Looks from New York Fashion Week ...](https://allwomenstalk.com/7-make-up-looks-from-new-york-fashion-week/)
 

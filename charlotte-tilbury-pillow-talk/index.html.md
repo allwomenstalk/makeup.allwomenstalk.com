@@ -3,7 +3,7 @@ title: "Charlotte Tilbury's Pillow Talk: More Than Just a Shade, It's..."
 description: "Discovering the Iconic Pillow Talk Shade; Behind the Scenes at Beauty Wonderland; Experiences from the Pillow Talk Community"
 url: "https://makeup.allwomenstalk.com/charlotte-tilbury-pillow-talk/"
 category: "makeup"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Charlotte Tilbury's Pillow Talk: More Than Just a Shade, It's...

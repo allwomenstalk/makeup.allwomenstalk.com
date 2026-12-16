@@ -3,7 +3,7 @@ title: "10 Non-Smoky Eye Looks That Are Hot AF ..."
 description: "Wash of Color; Wild Eyes; Hot Lips; Colorful Cat Eye; Electric Eyes"
 url: "https://makeup.allwomenstalk.com/makeup-looks-to-look-hot-without-a-smoky-eye/"
 category: "makeup"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 10 Non\-Smoky Eye Looks That Are Hot AF ...
@@ -57,15 +57,15 @@ Top Image Source: [elizabethfawn.com](https://goo.gl/5nse05)
 ## Related Posts
 
 - [how to make your freckles darker naturally](https://makeup.allwomenstalk.com/foundation-tips-to-cover-your-freckles/)
-- [how to have thicker eyebrows](https://makeup.allwomenstalk.com/awesome-tips-for-getting-thicker-eyebrows/)
-- [60s eye makeup tutorial](https://makeup.allwomenstalk.com/eyeliner-tutorials-you-need-to-see/)
-- [eye gem makeup](https://makeup.allwomenstalk.com/eye-gem-makeup-tricks-to-try/)
-- [pink metallic eyeliner](https://makeup.allwomenstalk.com/trendy-metallic-eyeliners-to-accentuate-your-eyes/)
 - [simple fall makeup](https://makeup.allwomenstalk.com/gorgeous-fall-makeup-trends-to-follow/)
-- [teenagers makeup](https://makeup.allwomenstalk.com/classic-makeup-tutorials-for-teenagers/)
-- [makeup looks for 7 year olds](https://makeup.allwomenstalk.com/makeup-tricks-to-slim-your-face/)
-- [makeup to cover blemishes](https://makeup.allwomenstalk.com/must-try-makeup-tricks-to-cover-blemishes/)
+- [how to have thicker eyebrows](https://makeup.allwomenstalk.com/awesome-tips-for-getting-thicker-eyebrows/)
+- [eye gem makeup](https://makeup.allwomenstalk.com/eye-gem-makeup-tricks-to-try/)
 - [reasons for makeup](https://beauty.allwomenstalk.com/convincing-reasons-to-wear-makeup/)
+- [pink metallic eyeliner](https://makeup.allwomenstalk.com/trendy-metallic-eyeliners-to-accentuate-your-eyes/)
+- [teenagers makeup](https://makeup.allwomenstalk.com/classic-makeup-tutorials-for-teenagers/)
+- [60s eye makeup tutorial](https://makeup.allwomenstalk.com/eyeliner-tutorials-you-need-to-see/)
+- [makeup to cover blemishes](https://makeup.allwomenstalk.com/must-try-makeup-tricks-to-cover-blemishes/)
+- [makeup looks for 7 year olds](https://makeup.allwomenstalk.com/makeup-tricks-to-slim-your-face/)
 - [7 Things Needed to Make Smoky Eyes ...](https://makeup.allwomenstalk.com/things-needed-to-make-smoky-eyes/)
 - [Top 10 Smoky Eyes on Celebrities ...](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
 

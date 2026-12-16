@@ -3,7 +3,7 @@ title: "20 Perfect Makeup Primers for Acne Prone Skin ..."
 description: "Anti-Acne Treatment and Matte Foundation Primer; Color Correcting Makeup Primer; Acne Fighting Foundation Primer; Spackle under-Makeup Primer"
 url: "https://makeup.allwomenstalk.com/perfect-makeup-primers-for-acne-prone-skin/"
 category: "makeup"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 20 Perfect Makeup Primers for Acne Prone Skin ...
@@ -138,14 +138,14 @@ This article was written in collaboration with editor Lydia Sheehan.
 
 ## Related Posts
 
-- [best drugstore body wash for dry skin](https://skincare.allwomenstalk.com/top-notch-drugstore-body-washes/)
 - [essential oil beauty](https://skincare.allwomenstalk.com/excellent-essential-oils-for-beautiful-skin/)
+- [best drugstore body wash for dry skin](https://skincare.allwomenstalk.com/top-notch-drugstore-body-washes/)
 - [angels on bare skin](https://skincare.allwomenstalk.com/best-lush-products-for-acne/)
-- [what is the best soap for your skin](https://skincare.allwomenstalk.com/best-soaps-for-beautiful-skin/)
-- [best moisture cream for face in winter](https://skincare.allwomenstalk.com/best-moisturizers-for-winter/)
-- [oil absorbing sheets clean and clear](https://skincare.allwomenstalk.com/best-oil-blotting-sheets-to-combat-shiny-skin/)
 - [cc cream v bb cream](https://makeup.allwomenstalk.com/top-bb-and-cc-creams/)
 - [how to make hand mask](https://skincare.allwomenstalk.com/great-diy-masks-for-pampered-hands-and-feet/)
+- [best moisture cream for face in winter](https://skincare.allwomenstalk.com/best-moisturizers-for-winter/)
+- [oil absorbing sheets clean and clear](https://skincare.allwomenstalk.com/best-oil-blotting-sheets-to-combat-shiny-skin/)
+- [what is the best soap for your skin](https://skincare.allwomenstalk.com/best-soaps-for-beautiful-skin/)
 - [best shaving cream to prevent razor bumps](https://beauty.allwomenstalk.com/best-shaving-creams-to-try/)
 - [is baby oil safe for eye makeup remover](https://makeup.allwomenstalk.com/great-alternatives-to-makeup-remover/)
 - [7 Best Makeup Primers ...](https://allwomenstalk.com/7-best-makeup-primers/)
