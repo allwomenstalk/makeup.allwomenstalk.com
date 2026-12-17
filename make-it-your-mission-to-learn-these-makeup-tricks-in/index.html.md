@@ -3,7 +3,7 @@ title: "Make It Your Mission to Learn These Makeup Tricks in 2016 ..."
 description: "Dark Lipstick; Winged Liner or Graphic Liner; Braids; Nail Art; Smoky Eye"
 url: "https://makeup.allwomenstalk.com/make-it-your-mission-to-learn-these-makeup-tricks-in/"
 category: "makeup"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Make It Your Mission to Learn These Makeup Tricks in 2016 ...

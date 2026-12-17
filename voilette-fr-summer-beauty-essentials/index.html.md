@@ -3,7 +3,7 @@ title: "The French Glow Edit - 4 VIOLETTE_FR Summer Essentials to Elevate Your B
 description: "VIOLETTE_FR: French Minimalism, Redefined; Lip Nectar: The Summer Lip, Perfected; Bisou Jelly: The Juicy French Kiss Reimagined"
 url: "https://makeup.allwomenstalk.com/voilette-fr-summer-beauty-essentials/"
 category: "makeup"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # The French Glow Edit \- 4 VIOLETTE\_FR Summer Essentials to Elevate Your Beauty Routine …

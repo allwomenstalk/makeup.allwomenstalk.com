@@ -3,7 +3,7 @@ title: "7 Incredible Celebrity Makeup Looks to Try ..."
 description: "Sienna Miller as Edie Sedgwick in Factory Girl; Leighton Meester as Blair Waldorf on Gossip Girl; Beyonce Knowles as Foxxy Cleopatra in Austin Powers"
 url: "https://makeup.allwomenstalk.com/incredible-celebrity-makeup-looks-to-try/"
 category: "makeup"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Incredible Celebrity Makeup Looks to Try ...
@@ -56,13 +56,13 @@ Channel your favorite [movie characters](https://movies.allwomenstalk.com/the-gr
 
 ## Related Posts
 
-- [how to make your eyelashes look long](https://makeup.allwomenstalk.com/ways-to-make-your-eyelashes-appear-longer/)
-- [la maximalist eyeshadow blinged and brilliant](https://makeup.allwomenstalk.com/clever-makeup-tips-for-college-girls/)
+- [ombre hair tutorial](https://hair.allwomenstalk.com/fab-pro-looking-diy-ombre-tutorials/)
 - [makeup transformation celebrity](https://celebs.allwomenstalk.com/celebrity-makeup-transformations-that-will-make-you-gasp/)
+- [loreal paris smoky eye shadow hollywood](https://makeup.allwomenstalk.com/tips-for-removing-make-up/)
 - [why women love makeup](https://makeup.allwomenstalk.com/splendid-reasons-to-love-makeup/)
 - [shiny make up](https://makeup.allwomenstalk.com/tips-for-wearing-glitter-makeup/)
-- [loreal paris smoky eye shadow hollywood](https://makeup.allwomenstalk.com/tips-for-removing-make-up/)
-- [ombre hair tutorial](https://hair.allwomenstalk.com/fab-pro-looking-diy-ombre-tutorials/)
+- [how to make your eyelashes look long](https://makeup.allwomenstalk.com/ways-to-make-your-eyelashes-appear-longer/)
+- [la maximalist eyeshadow blinged and brilliant](https://makeup.allwomenstalk.com/clever-makeup-tips-for-college-girls/)
 - [sensible eyes](https://makeup.allwomenstalk.com/makeup-tips-for-sensitive-eyes/)
 - [makeup term](https://makeup.allwomenstalk.com/makeup-terms-to-watch-out-for/)
 - [diy lash glue](https://beauty.allwomenstalk.com/must-know-tips-on-how-to-care-for-eyelashes-2/)

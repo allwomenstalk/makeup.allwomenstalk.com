@@ -3,7 +3,7 @@ title: "7 Tricks for Keeping Your Eyeliner Perfectly in Place ..."
 description: "Start with a Primer All over Your Eyelids; Start at the Outer Corner and Work Your Way to Your Inner Corner"
 url: "https://makeup.allwomenstalk.com/tricks-for-keeping-your-eyeliner-perfectly-in-place/"
 category: "makeup"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Tricks for Keeping Your Eyeliner Perfectly in Place ...

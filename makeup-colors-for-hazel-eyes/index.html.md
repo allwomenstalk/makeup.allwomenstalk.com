@@ -3,7 +3,7 @@ title: "7 Makeup Colors for Hazel Eyes ..."
 description: "Gold; Mauve Pink; Plum; Olive Green; Violet"
 url: "https://makeup.allwomenstalk.com/makeup-colors-for-hazel-eyes/"
 category: "makeup"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Makeup Colors for Hazel Eyes ...
@@ -44,16 +44,16 @@ Top Image Source: [TopTenz](http://www.toptenz.net/top-ten-most-beautiful-eyes.p
 
 ## Related Posts
 
-- [blue makeup looks](https://makeup.allwomenstalk.com/amazing-blue-eye-makeup-tips/)
-- [eyeliner round face](https://makeup.allwomenstalk.com/makeup-tips-for-a-round-face/)
 - [square-shaped face](https://makeup.allwomenstalk.com/splendid-makeup-tips-for-square-shaped-faces/)
 - [paris color stylo eye shadow garnet](https://makeup.allwomenstalk.com/makeup-tricks-for-brunettes/)
 - [tips makeup](https://makeup.allwomenstalk.com/awesome-makeup-tips-for-green-eyes/)
-- [how to hide high cheekbones with makeup](https://makeup.allwomenstalk.com/excellent-ways-to-define-your-cheekbones/)
-- [redhead makeup looks](https://makeup.allwomenstalk.com/little-known-makeup-tips-for-redheads/)
-- [latina makeup eyebrows](https://makeup.allwomenstalk.com/makeup-tips-for-latina-women/)
-- [ginger spice eye makeup](https://makeup.allwomenstalk.com/top-makeup-tips-for-redheads/)
 - [sheer makeup look](https://makeup.allwomenstalk.com/ways-to-get-the-perfect-summer-makeup-look/)
+- [ginger spice eye makeup](https://makeup.allwomenstalk.com/top-makeup-tips-for-redheads/)
+- [blue makeup looks](https://makeup.allwomenstalk.com/amazing-blue-eye-makeup-tips/)
+- [eyeliner round face](https://makeup.allwomenstalk.com/makeup-tips-for-a-round-face/)
+- [how to hide high cheekbones with makeup](https://makeup.allwomenstalk.com/excellent-ways-to-define-your-cheekbones/)
+- [latina makeup eyebrows](https://makeup.allwomenstalk.com/makeup-tips-for-latina-women/)
+- [redhead makeup looks](https://makeup.allwomenstalk.com/little-known-makeup-tips-for-redheads/)
 - [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
 - [7 Makeup Tips for Neutral Eyes ...](https://allwomenstalk.com/7-makeup-tips-for-neutral-eyes/)
 
