@@ -3,7 +3,7 @@ title: "13 Best Waterproof Eyeliners That Never Fail ..."
 description: "Make up for Ever Aqua Eyeliner; Nars Larger than Life Long-Wear Eyeliner; Bobbi Brown Long-Wear Gel Eyeliner; Dior Crayon Eyeliner - Waterproof"
 url: "https://makeup.allwomenstalk.com/best-waterproof-eyeliners-that-never-fail/"
 category: "makeup"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 13 Best Waterproof Eyeliners That Never Fail ...
@@ -120,14 +120,14 @@ Have you tried any of these top 13 waterproof eyeliners? I’m always on the loo
 
 - [best rated lip stain](https://makeup.allwomenstalk.com/best-lip-stains-for-the-most-kissable-lips/)
 - [paris stylo eye amour](https://makeup.allwomenstalk.com/best-black-mascaras-for-killer-eyes/)
-- [best volumizing waterproof mascara](https://beauty.allwomenstalk.com/best-waterproof-mascaras/)
-- [best long wearing lip gloss](https://beauty.allwomenstalk.com/best-lip-glosses/)
-- [lipstick colours for tan skin](https://makeup.allwomenstalk.com/of-the-best-lipsticks-for-blondes/)
-- [loreal paris color riche le stylo smoldering plum](https://makeup.allwomenstalk.com/luscious-lip-enhancers-thatll-transform-your-lips/)
-- [bigelow rose salve](https://beauty.allwomenstalk.com/top-best-lip-balms/)
 - [bold lip colors](https://makeup.allwomenstalk.com/bold-lip-colors-that-arent-for-the-faint-of-heart/)
+- [best long wearing lip gloss](https://beauty.allwomenstalk.com/best-lip-glosses/)
 - [fall lipstick colors 2023](https://makeup.allwomenstalk.com/fall-lipstick-colors-to-try/)
+- [best volumizing waterproof mascara](https://beauty.allwomenstalk.com/best-waterproof-mascaras/)
+- [bigelow rose salve](https://beauty.allwomenstalk.com/top-best-lip-balms/)
 - [best felt tip eyeliner](https://makeup.allwomenstalk.com/best-liquid-eyeliners/)
+- [loreal paris color riche le stylo smoldering plum](https://makeup.allwomenstalk.com/luscious-lip-enhancers-thatll-transform-your-lips/)
+- [lipstick colours for tan skin](https://makeup.allwomenstalk.com/of-the-best-lipsticks-for-blondes/)
 - [13 Best Eyeliners You Won't Want to Miss ...](https://allwomenstalk.com/best-eyeliners-expert-reviews/)
 - [13 Best Lip Glosses ...](https://allwomenstalk.com/13-best-lip-glosses/)
 

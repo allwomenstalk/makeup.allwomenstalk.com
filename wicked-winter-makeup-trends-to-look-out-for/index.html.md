@@ -3,7 +3,7 @@ title: "7 Wicked Winter Makeup Trends to Look out for ..."
 description: "Big, Beautiful Brows; Go Blush-free; Stained Lips; Barely-there Black Eyeliner; Dramatic Eyes"
 url: "https://makeup.allwomenstalk.com/wicked-winter-makeup-trends-to-look-out-for/"
 category: "makeup"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Wicked Winter Makeup Trends to Look out for ...
@@ -56,14 +56,14 @@ I’ve got to give it to the designers and their makeup teams who come up with t
 
 ## Related Posts
 
-- [seventies fashion trends](https://fashion.allwomenstalk.com/fabulous-fashion-trends-from-the-70s-that-you-can-rock-today/)
-- [overall trends](https://fashion.allwomenstalk.com/overall-trends-that-you-can-rock-this-year/)
-- [we're of course trend](https://fashion.allwomenstalk.com/recurring-fashion-trends-from-my-childhood-and-yours/)
 - [lfw trends](https://fashion.allwomenstalk.com/lfw-trends-that-you-should-embrace-now/)
-- [english shoe designers](https://shoes.allwomenstalk.com/british-shoe-designers-that-are-on-trend-in/)
 - [60 fashion trends](https://fashion.allwomenstalk.com/60s-fashion-trends-you-can-still-wear-today/)
-- [spring 2014 fashion trends](https://fashion.allwomenstalk.com/spring-trends-you-can-start-wearing-now/)
+- [english shoe designers](https://shoes.allwomenstalk.com/british-shoe-designers-that-are-on-trend-in/)
+- [overall trends](https://fashion.allwomenstalk.com/overall-trends-that-you-can-rock-this-year/)
+- [seventies fashion trends](https://fashion.allwomenstalk.com/fabulous-fashion-trends-from-the-70s-that-you-can-rock-today/)
+- [we're of course trend](https://fashion.allwomenstalk.com/recurring-fashion-trends-from-my-childhood-and-yours/)
 - [food trends 2014](https://food.allwomenstalk.com/food-trends-we-cant-wait-for-in/)
+- [spring 2014 fashion trends](https://fashion.allwomenstalk.com/spring-trends-you-can-start-wearing-now/)
 - [2013 trends](https://fashion.allwomenstalk.com/best-trends-of-that-we-all-loved/)
 - [most fashionable watches](https://fashion.allwomenstalk.com/most-trendy-watches/)
 - [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)

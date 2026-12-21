@@ -3,7 +3,7 @@ title: "How to Make Your New Year’s Eve Makeup Last Past Midnight"
 description: "Make holiday makeup last with thin layers, targeted powder, a lip pencil and a small touch-up kit."
 url: "https://makeup.allwomenstalk.com/new-years-eve-makeup-that-lasts/"
 category: "makeup"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # How to Make Your New Year’s Eve Makeup Last Past Midnight

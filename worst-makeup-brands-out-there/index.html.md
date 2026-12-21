@@ -3,7 +3,7 @@ title: "11 Worst Makeup Brands to Avoid"
 description: "Which makeup brands should you avoid? 11 brands that let our writer down, what goes wrong with them, and better picks at the same price."
 url: "https://makeup.allwomenstalk.com/worst-makeup-brands-out-there/"
 category: "makeup"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 11 Worst Makeup Brands to Avoid
@@ -108,16 +108,16 @@ This article written in collaboration with editor, Eliza Martinez
 
 ## Related Posts
 
-- [loreal paris eyeshadow mega palette neon skirt](https://makeup.allwomenstalk.com/best-gifts-for-makeup-lover/)
+- [celebrities makeup looks](https://makeup.allwomenstalk.com/new-celebrity-makeup-looks-to-steal-this-season/)
+- [independent makeup](https://makeup.allwomenstalk.com/independent-makeup-brands-you-must-try/)
 - [is silicone primer good for oily skin](https://makeup.allwomenstalk.com/makeup-primers-without-silicone/)
 - [best all in one makeup palettes](https://makeup.allwomenstalk.com/pretty-multipurpose-makeup-palettes-to-try/)
-- [celebrities makeup looks](https://makeup.allwomenstalk.com/new-celebrity-makeup-looks-to-steal-this-season/)
+- [affordable eyeshadow](https://makeup.allwomenstalk.com/affordable-eyeshadow-palettes-youve-got-to-have/)
 - [chanel makeup review](https://makeup.allwomenstalk.com/top-chanel-makeup-products-i-love/)
 - [candy beauty shampoo](https://beauty.allwomenstalk.com/candy-themed-beauty-products-to-treat-yourself-to/)
-- [independent makeup](https://makeup.allwomenstalk.com/independent-makeup-brands-you-must-try/)
+- [loreal paris eyeshadow mega palette neon skirt](https://makeup.allwomenstalk.com/best-gifts-for-makeup-lover/)
 - [tarina tarantino sparklicity shimmer dust](https://makeup.allwomenstalk.com/glittery-makeup-products/)
 - [luxury eyeshadow](https://makeup.allwomenstalk.com/best-luxury-eye-shadows/)
-- [affordable eyeshadow](https://makeup.allwomenstalk.com/affordable-eyeshadow-palettes-youve-got-to-have/)
 - [10 Best Beauty Websites out There ...](https://allwomenstalk.com/top-10-best-beauty-websites-out-there/)
 - [11 Best Fake Eyelashes ...](https://allwomenstalk.com/6-best-fake-eyelashes/)
 
