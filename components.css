@@ -680,14 +680,6 @@ article.post img {
     --tw-bg-opacity: 1 !important;
     background-color: rgb(241 245 249 / var(--tw-bg-opacity)) !important;
 }
-/* AMP Specific */
-.amp-list-container {
-    display: flex;
-    justify-content: center;
-    overflow: hidden;
-    font-size: 0.75rem;
-    line-height: 1rem;
-}
 /* Essential Utility overrides */
 [x-cloak] {
     display: none !important;
@@ -840,6 +832,64 @@ article.post img {
 #aws-pip-viral[inert],
 #aws-pip-viral.aws-pip-done {
     pointer-events: none;
+}
+/* PiP card: dark fade, then a bottom stack of title (max 3 lines, ellipsis)
+   and a CTA pill. The whole card is the link; the pill is its visible cue. */
+#aws-pip-viral .aws-pip-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, .55) 60%, rgba(0, 0, 0, .88));
+}
+#aws-pip-viral .aws-pip-body {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+#aws-pip-viral .aws-pip-title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+    max-height: 3.6em;
+    width: 100%;
+    font-size: 13px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    text-align: left;
+    color: #fff;
+    text-shadow: 0 2px 8px rgba(2, 6, 23, .7);
+    overflow-wrap: anywhere;
+}
+#aws-pip-viral .aws-pip-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 24px;
+    padding: 0 10px;
+    border-radius: 999px;
+    background: #C2185B;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    line-height: 1;
+    transition: background-color .15s ease;
+}
+#aws-pip-viral a:hover .aws-pip-cta,
+#aws-pip-viral a:focus-visible .aws-pip-cta {
+    background: #E6337A;
+}
+@media (min-width: 640px) {
+    #aws-pip-viral .aws-pip-title {
+        font-size: 14px;
+    }
 }
 .aws-pip-seq-image,
 .aws-pip-seq-word {
@@ -1482,5 +1532,7 @@ article.post img {
         width: var(--awt-video-w);
         margin: 2.5rem calc((100% - var(--awt-video-w)) / 2);
     }
-    .post .awt-video amp-youtube { border-radius: 0.5rem; overflow: hidden; }
+    .post .awt-video iframe { border-radius: 0.5rem; overflow: hidden; }
 }
+.post iframe { max-width: 100%; }
+.post .awt-video iframe { width: 100%; height: auto; aspect-ratio: 16 / 9; }
