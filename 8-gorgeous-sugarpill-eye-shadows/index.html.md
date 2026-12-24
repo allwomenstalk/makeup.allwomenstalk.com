@@ -1,12 +1,12 @@
 ---
-title: "8 Gorgeous Sugarpill Eye Shadows ..."
-description: "Sugarpill Birthday Girl Eye Shadow; Sugarpill Darling Eye Shadow; Sugarpill Tipsy Eye Shadow; Sugarpill Paper Doll Eye Shadow; Sugarpill Absinthe Eye Shadow"
+title: "8 Gorgeous Sugarpill Eye Shadows"
+description: "There are few things in life I love more than experimenting with eye shadows, especially the vivid, brilliant hues offered by Sugarpill."
 url: "https://makeup.allwomenstalk.com/8-gorgeous-sugarpill-eye-shadows/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Gorgeous Sugarpill Eye Shadows ...
+# 8 Gorgeous Sugarpill Eye Shadows
 
 There are few things in life I love more than experimenting with eye shadows, especially the vivid, brilliant hues offered by Sugarpill. They’re vegan-friendly, sparkly, rich, and I adore the rainbow of hues to choose from! Here are 8 gorgeous Sugarpill eye shadows… take a peek!
 
@@ -61,27 +61,27 @@ The name might lead you to believe this shadow is black, but it’s not. It’s 
 
 ## 8. Sugarpill Tiara Eye Shadow
 
-_ **Price:** $12.00 at [sugarpillshop.com](https://goo.gl/AFxm74)
+![Sugarpill Tiara Eye Shadow](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/kv/wb/xzr48vfg54c938294b2b9542577888_270x270.jpg)
+
+**Price:** $12.00 at [sugarpillshop.com](https://goo.gl/AFxm74)
 This super-fine high-shine shadow is the color of the Ice Queen’s crown, snowy white but with endless glimmer. Use it to highlight a smoky eye look, or to brighten your eyes by itself. I’d layer this over a blue or green liner and add lush false lashes for a dramatic look… icy!
 
 These are just a few of the gorgeous, ultra-shimmery eye shadows in the Sugarpill rainbow… I adore them all! Which of these colors do you like best, and how would you use it? Do tell!
 
-Top image source: misskika.com_
-
 ## Related Posts
 
-- [Giveaway Contest Winner: JUARA Glow on the Go Trav...](https://beauty.allwomenstalk.com/giveaway-contest-winner-juara-glow-on-the-go-travel-set/)
-- [dior kiss lip gloss](https://makeup.allwomenstalk.com/beauty-products-i-totally-hated/)
-- [newed makeup](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
-- [cosmetics and accessories](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
-- [loreal color riche stylo smoky eye shadow with a t...](https://makeup.allwomenstalk.com/8-kinds-of-purple-cosmetics/)
+- [6 Reasons to Use CDB Makeup Brushes](https://beauty.allwomenstalk.com/reasons-to-use-cdb-makeup-brushes/)
 - [all natural make up](https://makeup.allwomenstalk.com/best-organic-makeup-brands/)
+- [Giveaway Contest Winner: JUARA Glow on the Go Travel Set](https://beauty.allwomenstalk.com/giveaway-contest-winner-juara-glow-on-the-go-travel-set/)
+- [loreal color riche stylo smoky eye shadow with a twist](https://makeup.allwomenstalk.com/8-kinds-of-purple-cosmetics/)
+- [dior kiss lip gloss](https://makeup.allwomenstalk.com/beauty-products-i-totally-hated/)
+- [cosmetics and accessories](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
 - [models own bronzer](https://makeup.allwomenstalk.com/bronzers-under-20/)
-- [6 Reasons to Use CDB Makeup Brushes ...](https://beauty.allwomenstalk.com/reasons-to-use-cdb-makeup-brushes/)
-- [7 Great New Mascaras You've Got to Try ...](https://makeup.allwomenstalk.com/great-new-mascaras-youve-got-to-try/)
+- [7 Great New Mascaras You've Got to Try](https://makeup.allwomenstalk.com/great-new-mascaras-youve-got-to-try/)
 - [best oil-free foundation](https://makeup.allwomenstalk.com/light-oil-free-foundations/)
-- [8 Gorgeous Eye Dusts by Lime Crime ...](https://makeup.allwomenstalk.com/8-gorgeous-eye-dusts-by-lime-crime/)
-- [8 Prettiest Eyeshadows for Spring ...](https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/)
+- [newed makeup](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [8 Gorgeous Eye Dusts by Lime Crime](https://makeup.allwomenstalk.com/8-gorgeous-eye-dusts-by-lime-crime/)
+- [8 Prettiest Eyeshadows for Spring](https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/)
 
 ## Site Information
 
