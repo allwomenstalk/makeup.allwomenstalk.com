@@ -3,7 +3,7 @@ title: "8 Amazing Makeup Must-Haves for Winter You Simply Need to Try"
 description: "Winter Makeup is by turns vibrant and subtle."
 url: "https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/"
 category: "makeup"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 ---
 
 # 8 Amazing Makeup Must\-Haves for Winter You Simply Need to Try
