@@ -3,7 +3,7 @@ title: "8 Totally Chic Nail Colors to Try for Winter"
 description: "Chic Nail Colors For Winter this year are going strong and dark all the way!"
 url: "https://makeup.allwomenstalk.com/totally-chic-nail-colors-to-try-for-winter/"
 category: "makeup"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 ---
 
 # 8 Totally Chic Nail Colors to Try for Winter
