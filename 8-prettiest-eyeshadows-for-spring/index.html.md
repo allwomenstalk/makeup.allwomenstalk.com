@@ -1,12 +1,12 @@
 ---
-title: "8 Prettiest Eyeshadows for Spring ..."
-description: "Too Faced ‘Pink Fire’; Urban Decay Shadow Pencil; Nars Single Eyeshadow in ‘D Gorgeous’; Clinique Eyeshadow Trio in ‘Rainforest’"
+title: "8 Prettiest Eyeshadows for Spring"
+description: "Is your makeup bag full of dried-up mascara, lipstick stubs and eyeshadow spilling everywhere? Or do you just fancy some new makeup for spring?"
 url: "https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 8 Prettiest Eyeshadows for Spring ...
+# 8 Prettiest Eyeshadows for Spring
 
 Is your makeup bag full of dried-up mascara, lipstick stubs and eyeshadow spilling everywhere? Or do you just fancy some new makeup for spring? Either way, we don’t need much excuse to treat ourselves to some new makeup, and eye colours are the perfect place to start. Here are some of the prettiest eyeshadows available this spring.
 
@@ -70,18 +70,18 @@ Well, I’m certainly inspired to get out there and try out some of these gorgeo
 
 ## Related Posts
 
-- [New Beauty Products to Play with ...](https://allwomenstalk.com/new-beauty-products-to-play-with/)
-- [ELF Cosmetics . Special Offer ...](https://allwomenstalk.com/elf-cosmetics-special-offer/)
-- [WEBSITE FIND: Beauty Exclusive ...](https://allwomenstalk.com/website-find-beauty-exclusive/)
-- [almay intense i-color for blue eyes](https://allwomenstalk.com/almays-intense-i-color-collection/)
-- [almay smart shade review](https://allwomenstalk.com/review-almay-smart-shade-makeup/)
 - [highlight kits with cap](https://hair.allwomenstalk.com/stunning-at-home-highlight-products/)
-- [Supermarket Beauty](https://allwomenstalk.com/supermarket-beauty/)
 - [maybelline pure makeup](https://allwomenstalk.com/review-maybelline-pure-makeup/)
-- [neutrogena mineral sheers](https://allwomenstalk.com/product-review-neutrogena-mineral-sheers-for-eyes/)
+- [Supermarket Beauty](https://allwomenstalk.com/supermarket-beauty/)
+- [ELF Cosmetics . Special Offer](https://allwomenstalk.com/elf-cosmetics-special-offer/)
+- [New Beauty Products to Play with](https://allwomenstalk.com/new-beauty-products-to-play-with/)
 - [estee lauder self tanners](https://allwomenstalk.com/product-review-estee-lauder-go-tan-airbrush-spray/)
-- [8 Prettiest Spring Eyeshadows ...](https://allwomenstalk.com/8-prettiest-spring-eyeshadows/)
-- [10 Prettiest Spring Lip Glosses ...](https://allwomenstalk.com/10-prettiest-spring-lip-glosses/)
+- [almay intense i-color for blue eyes](https://allwomenstalk.com/almays-intense-i-color-collection/)
+- [neutrogena mineral sheers](https://allwomenstalk.com/product-review-neutrogena-mineral-sheers-for-eyes/)
+- [WEBSITE FIND: Beauty Exclusive](https://allwomenstalk.com/website-find-beauty-exclusive/)
+- [almay smart shade review](https://allwomenstalk.com/review-almay-smart-shade-makeup/)
+- [8 Prettiest Spring Eyeshadows](https://allwomenstalk.com/8-prettiest-spring-eyeshadows/)
+- [10 Prettiest Spring Lip Glosses](https://allwomenstalk.com/10-prettiest-spring-lip-glosses/)
 
 ## Site Information
 

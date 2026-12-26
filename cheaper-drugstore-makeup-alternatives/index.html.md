@@ -1,12 +1,12 @@
 ---
-title: "8 Cheaper Drugstore Makeup Alternatives ..."
-description: "Urban Decay Vs. Elf Eye Primer; Urban Decay Naked Vs Elf Eye Shadow; Urban Decay Vs. NYX Pencil Eye Liners; L'Oreal Vs. Stila Liquid Eye Liner"
+title: "8 Cheaper Drugstore Makeup Alternatives"
+description: "When it comes to makeup, something being more expensive doesn't necessarily mean it's always better than cheaper drugstore makeup alternatives!"
 url: "https://makeup.allwomenstalk.com/cheaper-drugstore-makeup-alternatives/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2013-01-17"
 ---
 
-# 8 Cheaper Drugstore Makeup Alternatives ...
+# 8 Cheaper Drugstore Makeup Alternatives
 
 When it comes to makeup, something being more expensive doesn't necessarily mean it's always better than cheaper drugstore makeup alternatives! If you switched to each of these drugstore alternatives I'm about to list instead of their name brand counterparts, you would save over $100! So save some cash and still look gorgeous by buying these 8 cheaper drugstore makeup alternatives instead of your normal name brand cosmetics.
 
@@ -46,18 +46,18 @@ If you're looking to save a little extra money, trading in your beloved name bra
 
 ## Related Posts
 
+- [beauty books](https://beauty.allwomenstalk.com/best-beauty-books-to-buy-right-now/)
 - [tarte emphaseyes](https://makeup.allwomenstalk.com/fab-eyeliners-for-blue-eyes/)
+- [best makeup for uneven skin tone](https://makeup.allwomenstalk.com/makeup-products-for-uneven-skin-tone/)
 - [what happens if you use expired face moisturizer](https://makeup.allwomenstalk.com/uses-for-expired-cosmetics/)
-- [loreal paris color le stylo emerald](https://makeup.allwomenstalk.com/gorgeous-emerald-green-makeup-products/)
 - [skin drink lush](https://beauty.allwomenstalk.com/must-have-lush-products/)
+- [loreal paris color le stylo emerald](https://makeup.allwomenstalk.com/gorgeous-emerald-green-makeup-products/)
+- [gym beauty essentials](https://beauty.allwomenstalk.com/amazing-beauty-products-for-the-gym/)
 - [best chrome eyeshadow](https://makeup.allwomenstalk.com/amazing-metallic-eye-shadows/)
 - [whimsy makeup kit](https://makeup.allwomenstalk.com/whimsical-themed-beauty-products-youve-got-to-see/)
-- [beauty books](https://beauty.allwomenstalk.com/best-beauty-books-to-buy-right-now/)
 - [good makeup bags](https://makeup.allwomenstalk.com/best-makeup-bags-to-glam-up-your-beauty-cabinet/)
-- [best makeup for uneven skin tone](https://makeup.allwomenstalk.com/makeup-products-for-uneven-skin-tone/)
-- [gym beauty essentials](https://beauty.allwomenstalk.com/amazing-beauty-products-for-the-gym/)
-- [9 Ways to save Money on Cosmetics ...](https://money.allwomenstalk.com/ways-to-save-money-on-cosmetics/)
-- [8 Essential Makeup Accessories ...](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
+- [9 Ways to save Money on Cosmetics](https://money.allwomenstalk.com/ways-to-save-money-on-cosmetics/)
+- [8 Essential Makeup Accessories](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
 
 ## Site Information
 

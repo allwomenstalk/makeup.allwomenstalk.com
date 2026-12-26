@@ -1,12 +1,12 @@
 ---
-title: "7 Trendy Metallic Eyeliners to Accentuate Your Eyes ..."
-description: "Forest Green - NARS; Jet Black - Buxom; Bronze - Stila; Hot Pink - Make up for Ever; Deep Purple - Smashbox"
+title: "7 Trendy Metallic Eyeliners to Accentuate Your Eyes"
+description: "This fall, bold, dramatic eyes are the thing and so is adding in some metallic eyeliner to your everyday routine!"
 url: "https://makeup.allwomenstalk.com/trendy-metallic-eyeliners-to-accentuate-your-eyes/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Trendy Metallic Eyeliners to Accentuate Your Eyes ...
+# 7 Trendy Metallic Eyeliners to Accentuate Your Eyes
 
 This fall, bold, dramatic eyes are the thing and so is adding in some metallic eyeliner to your everyday routine! Adding to the drama is an entire rainbow of vivid metallic eyeliners, from the hottest pinks to the inkiest blacks. If you’re looking for a metallic eyeliner, but are not sure where to look, check out these shades by these brands, all of them available at Sephora and Ulta shops. Which of these metallic eyeliners will you lust after? Let’s have a look.
 
@@ -48,22 +48,20 @@ If you have brown eyes, then this metallic liner was made to make them smolder! 
 
 With so many gorgeous, eye-catching metallic eyeliners to choose from, which hues will you use to accentuate your eyes or add a little unexpected pop of color? I love the deep purples and bright blues, but which are your favorites, and how will you wear them?
 
-Top Image Source: _napoleonperdis.com_
-
 ## Related Posts
 
 - [simple fall makeup](https://makeup.allwomenstalk.com/gorgeous-fall-makeup-trends-to-follow/)
 - [60s eye makeup tutorial](https://makeup.allwomenstalk.com/eyeliner-tutorials-you-need-to-see/)
-- [how to hide dark circles with concealer](https://makeup.allwomenstalk.com/concealer-tricks-to-hide-dark-circles/)
-- [makeup tips bronzer](https://makeup.allwomenstalk.com/fabulous-bronzer-application-tips-to-make-you-look-beautiful/)
 - [spine tattoos scoliosis](https://beauty.allwomenstalk.com/mindblowing-make-up-art-images/)
-- [how to get makeup to stay on oily skin](https://makeup.allwomenstalk.com/ways-to-make-makeup-last-on-oily-skin/)
 - [how to make your skin look flawless](https://makeup.allwomenstalk.com/concealer-tricks-to-make-your-skin-look-flawless/)
-- [how to use an eyebrow stamp](https://makeup.allwomenstalk.com/eyebrow-pencil-tips-youve-got-to-know/)
+- [how to get makeup to stay on oily skin](https://makeup.allwomenstalk.com/ways-to-make-makeup-last-on-oily-skin/)
+- [makeup tips bronzer](https://makeup.allwomenstalk.com/fabulous-bronzer-application-tips-to-make-you-look-beautiful/)
 - [matt blue eyeshadow](https://makeup.allwomenstalk.com/tips-for-mastering-matte-eyeshadow/)
+- [how to use an eyebrow stamp](https://makeup.allwomenstalk.com/eyebrow-pencil-tips-youve-got-to-know/)
 - [loreal riche le stylo shadow always pink](https://makeup.allwomenstalk.com/weird-makeup-trends-to-avoid/)
-- [13 Best Eyeliners You Won't Want to Miss ...](https://allwomenstalk.com/best-eyeliners-expert-reviews/)
-- [7 Knockout Coloured Eyeliners ...](https://allwomenstalk.com/7-knockout-coloured-eyeliners/)
+- [how to hide dark circles with concealer](https://makeup.allwomenstalk.com/concealer-tricks-to-hide-dark-circles/)
+- [13 Best Eyeliners You Won't Want to Miss](https://allwomenstalk.com/best-eyeliners-expert-reviews/)
+- [7 Knockout Coloured Eyeliners](https://allwomenstalk.com/7-knockout-coloured-eyeliners/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Freebie Lipsticks for National Lipstick Day ..."
-description: "MAC; Stila; Anastasia Beverley Hills; Bobbi Brown; Winky Lux"
+title: "Freebie Lipsticks for National Lipstick Day"
+description: "July 29th, 2018 is National Lipstick Day in the USA. But what’s so exciting about that I hear you cry!"
 url: "https://makeup.allwomenstalk.com/freebie-lipsticks-for-national-lipstick-day/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2018-07-28"
 ---
 
-# Freebie Lipsticks for National Lipstick Day ...
+# Freebie Lipsticks for National Lipstick Day
 
 July 29th, 2018 is **National Lipstick Day** in the USA. But what’s so exciting about that I hear you cry! Well what’s so fabulous is that it is like Christmas in July because many of our favorite top brands honor this special day with free lipsticks.
 
@@ -41,17 +41,17 @@ This is just a selection of the deals for National Lipstick Day. Check out your 
 ## Related Posts
 
 - [stylo smoky amber rush](https://makeup.allwomenstalk.com/the-most-popular-lipsticks-on-pinterest/)
-- [Video Tutorial for DIY Chocolate Lip Balm in 60 Se...](https://beauty.allwomenstalk.com/video-tutorial-for-diy-chocolate-lip-balm-in-seconds/)
-- [can i pull off red lipstick](https://makeup.allwomenstalk.com/7-tips-to-pulling-off-red-lipstick/)
-- [Westman Atelier's Matte Lip Is The New Lipstick Yo...](https://beauty.allwomenstalk.com/westman-atelier-matte-lip-suede-review/)
-- [sexyredd lipstick](https://makeup.allwomenstalk.com/sexy-red-lipsticks/)
-- [foundation looks grey around mouth](https://makeup.allwomenstalk.com/tips-for-perfect-nude-lips/)
-- [loreal paris riche le stylo smoky shadow blue spar...](https://beauty.allwomenstalk.com/exquisitely-lovely-must-have-lip-colors/)
-- [Augustinus Bader x Sofia Coppola Tinted Balm with ...](https://allwomenstalk.com/augustinus-bader-sofia-coppola-tinted-balm/)
+- [Video Tutorial for DIY Chocolate Lip Balm in 60 Seconds ⏳](https://beauty.allwomenstalk.com/video-tutorial-for-diy-chocolate-lip-balm-in-seconds/)
+- [Westman Atelier's Matte Lip Is The New Lipstick Your Lips Need ASAP](https://beauty.allwomenstalk.com/westman-atelier-matte-lip-suede-review/)
+- [Augustinus Bader x Sofia Coppola Tinted Balm with TFC8 Will Transform Your Lips](https://allwomenstalk.com/augustinus-bader-sofia-coppola-tinted-balm/)
 - [snow lavender and mint lip scrub exfoliator](https://beauty.allwomenstalk.com/lip-scrubs-for-luscious-lips/)
 - [backstage mascara](https://allwomenstalk.com/diorshow-backstage-mascara-expert-review/)
-- [10 Best Lipsticks for This Summer ...](https://allwomenstalk.com/10-best-lipsticks-for-this-summer/)
-- [8 Sexy Lipsticks for Summer ...](https://allwomenstalk.com/8-sexy-lipsticks-for-summer/)
+- [sexyredd lipstick](https://makeup.allwomenstalk.com/sexy-red-lipsticks/)
+- [foundation looks grey around mouth](https://makeup.allwomenstalk.com/tips-for-perfect-nude-lips/)
+- [can i pull off red lipstick](https://makeup.allwomenstalk.com/7-tips-to-pulling-off-red-lipstick/)
+- [loreal paris riche le stylo smoky shadow blue spark](https://beauty.allwomenstalk.com/exquisitely-lovely-must-have-lip-colors/)
+- [10 Best Lipsticks for This Summer](https://allwomenstalk.com/10-best-lipsticks-for-this-summer/)
+- [8 Sexy Lipsticks for Summer](https://allwomenstalk.com/8-sexy-lipsticks-for-summer/)
 
 ## Site Information
 

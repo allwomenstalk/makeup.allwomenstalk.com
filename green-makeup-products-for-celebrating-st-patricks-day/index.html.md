@@ -1,9 +1,9 @@
 ---
 title: "11 Gorgeous Green Makeup Products for Celebrating St. Patrick's Day"
-description: "Mineralized Eye Shadow; Melu Conditioner; Sea Green Nail Polish; A Little Bit of Sparkle; Green Eye Liner"
+description: "You can't get away with not wearing any green on St. Patrick's Day unless you want to get pinched by everyone all day long."
 url: "https://makeup.allwomenstalk.com/green-makeup-products-for-celebrating-st-patricks-day/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-08-03"
 ---
 
 # 11 Gorgeous Green Makeup Products for Celebrating St. Patrick's Day
@@ -114,17 +114,17 @@ This lipstick is hydrating and gives you the most glorious lip color imaginable.
 
 ## Related Posts
 
-- [riche le stylo smoky shadow bronzed](https://makeup.allwomenstalk.com/embellish-your-eyes-with-these-shimmery-spring-shadows/)
-- [makeup storage](https://diy.allwomenstalk.com/makeup-storage-you-can-make-yourself/)
-- [paris riche stylo shadow primped and previous](https://makeup.allwomenstalk.com/fabulous-benefits-of-splurging-on-high-end-eyeshadow-palettes/)
-- [best makeup dupes](https://makeup.allwomenstalk.com/perfect-drugstore-dupes-for-high-end-makeup-products/)
-- [new stylish tattoo for girl](https://beauty.allwomenstalk.com/stylish-tattoos-makeup-lovers-will-love/)
+- [confidence products](https://beauty.allwomenstalk.com/these-beauty-products-will-give-you-an-instant-confidence-boost/)
+- [best drugstore blowout cream](https://hair.allwomenstalk.com/look-like-a-bombshell-with-these-blowout-products/)
 - [milk makeup lip marker](https://makeup.allwomenstalk.com/pretty-pieces-of-makeup-you-can-have-fun-with/)
+- [best makeup dupes](https://makeup.allwomenstalk.com/perfect-drugstore-dupes-for-high-end-makeup-products/)
+- [paris riche stylo shadow primped and previous](https://makeup.allwomenstalk.com/fabulous-benefits-of-splurging-on-high-end-eyeshadow-palettes/)
+- [makeup storage](https://diy.allwomenstalk.com/makeup-storage-you-can-make-yourself/)
+- [riche le stylo smoky shadow bronzed](https://makeup.allwomenstalk.com/embellish-your-eyes-with-these-shimmery-spring-shadows/)
+- [new stylish tattoo for girl](https://beauty.allwomenstalk.com/stylish-tattoos-makeup-lovers-will-love/)
 - [nurse jamie instant uplift](https://beauty.allwomenstalk.com/buzzworthy-beauty-devices-that-are-actually-worth-the-cost/)
 - [makeup strobing](https://makeup.allwomenstalk.com/amazing-highlighters-for-girls-who-cannot-get-enough-of-their-strobing/)
-- [best drugstore blowout cream](https://hair.allwomenstalk.com/look-like-a-bombshell-with-these-blowout-products/)
-- [confidence products](https://beauty.allwomenstalk.com/these-beauty-products-will-give-you-an-instant-confidence-boost/)
-- [The Makeup Show: Product Finds ...](https://allwomenstalk.com/the-makeup-show-product-finds/)
+- [The Makeup Show: Product Finds](https://allwomenstalk.com/the-makeup-show-product-finds/)
 - [Is There Such a Thing as "Green" Make up?](https://allwomenstalk.com/is-there-such-a-thing-as-green-make-up/)
 
 ## Site Information

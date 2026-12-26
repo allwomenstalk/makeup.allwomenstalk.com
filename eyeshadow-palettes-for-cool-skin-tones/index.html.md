@@ -1,12 +1,12 @@
 ---
-title: "7 Eyeshadow Palettes for Cool Skin Tones ..."
-description: "Revlon Colorstay Eyeshadow Quad in Moonlit; Maybelline Expert Wear Eyeshadow Quad in Mocha Motion; Urban Decay Naked2 Palette; Urban Decay Naked2 Basics"
+title: "7 Eyeshadow Palettes for Cool Skin Tones"
+description: "It’s a good idea to think about your skin tone when you’re deciding on an eyeshadow palette."
 url: "https://makeup.allwomenstalk.com/eyeshadow-palettes-for-cool-skin-tones/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Eyeshadow Palettes for Cool Skin Tones ...
+# 7 Eyeshadow Palettes for Cool Skin Tones
 
 It’s a good idea to think about your skin tone when you’re deciding on an eyeshadow palette. Warm skin tones have a golden undertone while cool skin tones have a pink undertone. Also, your veins tend to look greenish if you have warm skin tones and look bluish if you have cool. These are 7 eyeshadow palettes that work well for cool skin tones.
 
@@ -56,18 +56,18 @@ These are 7 eyeshadow palettes for cool skin tones. What are your favorite eyesh
 
 ## Related Posts
 
-- [best things to splurge on](https://money.allwomenstalk.com/indispensable-products-women-splurge-on-and-you-should-too/)
-- [shaina and kathy had a fight and haven't talked fo...](https://fashion.allwomenstalk.com/products-all-makeup-and-fashion-junkies-need-to-have/)
-- [moth face makeup](https://makeup.allwomenstalk.com/beauty-or-art-stunning-avant-garde-makeup/)
-- [thermasilk hair spray](https://beauty.allwomenstalk.com/discontinued-beauty-products-we-wish-would-come-back/)
-- [where to buy sephora makeup](https://makeup.allwomenstalk.com/forget-sephora-the-most-affordable-websites-for-buying-makeup/)
 - [discontinue lipstick](https://beauty.allwomenstalk.com/things-you-can-do-if-your-favorite-beauty-product-is-discontinued/)
-- [lanzaroti](https://makeup.allwomenstalk.com/gross-products-in-your-make-up-that-you-never-knew-about/)
-- [body glitter 90s](https://beauty.allwomenstalk.com/90s-make-up-products-thatll-blow-your-mind-and-improve-your-beauty-routine/)
 - [organizer for girls](https://makeup.allwomenstalk.com/makeup-organizers-to-bring-order-to-your-stash/)
 - [mascara primer drugstore](https://makeup.allwomenstalk.com/drugstore-mascaras-that-you-should-try/)
-- [7 Dramatic Eyeshadow Looks for Winter ...](https://allwomenstalk.com/7-dramatic-eyeshadow-looks-for-winter/)
-- [7 Trendy Spring Makeup Palettes to Try ...](https://makeup.allwomenstalk.com/trendy-spring-makeup-palettes-to-try/)
+- [thermasilk hair spray](https://beauty.allwomenstalk.com/discontinued-beauty-products-we-wish-would-come-back/)
+- [best things to splurge on](https://money.allwomenstalk.com/indispensable-products-women-splurge-on-and-you-should-too/)
+- [shaina and kathy had a fight and haven't talked for weeks. they used to be best friends. how can each of them help fix their relationship?](https://fashion.allwomenstalk.com/products-all-makeup-and-fashion-junkies-need-to-have/)
+- [body glitter 90s](https://beauty.allwomenstalk.com/90s-make-up-products-thatll-blow-your-mind-and-improve-your-beauty-routine/)
+- [lanzaroti](https://makeup.allwomenstalk.com/gross-products-in-your-make-up-that-you-never-knew-about/)
+- [where to buy sephora makeup](https://makeup.allwomenstalk.com/forget-sephora-the-most-affordable-websites-for-buying-makeup/)
+- [moth face makeup](https://makeup.allwomenstalk.com/beauty-or-art-stunning-avant-garde-makeup/)
+- [7 Dramatic Eyeshadow Looks for Winter](https://allwomenstalk.com/7-dramatic-eyeshadow-looks-for-winter/)
+- [7 Trendy Spring Makeup Palettes to Try](https://makeup.allwomenstalk.com/trendy-spring-makeup-palettes-to-try/)
 
 ## Site Information
 

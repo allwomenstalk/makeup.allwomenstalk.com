@@ -1,12 +1,12 @@
 ---
-title: "7 New Celebrity Makeup Looks to Steal This Season ..."
-description: "Hayden Panettiere; Alicia Keys; Rihanna; Jessica Alba; Taylor Swift"
+title: "7 New Celebrity Makeup Looks to Steal This Season"
+description: "Celebrity makeup looks are something that I always try to copy and steal – after all, they all look amazing!"
 url: "https://makeup.allwomenstalk.com/new-celebrity-makeup-looks-to-steal-this-season/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 New Celebrity Makeup Looks to Steal This Season ...
+# 7 New Celebrity Makeup Looks to Steal This Season
 
 Celebrity [makeup looks](https://makeup.allwomenstalk.com/classic-eye-makeup-looks-that-never-fail-to-impress/) are something that I always try to copy and steal – after all, they all look amazing! If you're looking for some celebrity makeup looks to steal this winter, you've got to take a look at my list below. Not only do I have the top celebrities, but their makeup looks absolutely beautiful! So, you ready to see whose looks I'm going to steal this winter?
 
@@ -57,17 +57,17 @@ So girls! These are my celebrity makeup looks that I'm going to steal this seaso
 ## Related Posts
 
 - [chanel makeup review](https://makeup.allwomenstalk.com/top-chanel-makeup-products-i-love/)
-- [best drugstore brand eyeliner](https://makeup.allwomenstalk.com/cheaper-drugstore-makeup-alternatives/)
-- [what happens if you use expired face moisturizer](https://makeup.allwomenstalk.com/uses-for-expired-cosmetics/)
-- [skin drink lush](https://beauty.allwomenstalk.com/must-have-lush-products/)
-- [eyebrow guide tool](https://beauty.allwomenstalk.com/best-eyebrow-grooming-tools/)
 - [luxury eyeshadow](https://makeup.allwomenstalk.com/best-luxury-eye-shadows/)
 - [paris stylo eye shadow bottomless](https://makeup.allwomenstalk.com/colored-eyeliners-to-wear-this-fall/)
-- [best makeup for uneven skin tone](https://makeup.allwomenstalk.com/makeup-products-for-uneven-skin-tone/)
+- [eyebrow guide tool](https://beauty.allwomenstalk.com/best-eyebrow-grooming-tools/)
+- [best drugstore brand eyeliner](https://makeup.allwomenstalk.com/cheaper-drugstore-makeup-alternatives/)
 - [beauty books](https://beauty.allwomenstalk.com/best-beauty-books-to-buy-right-now/)
 - [tarte emphaseyes](https://makeup.allwomenstalk.com/fab-eyeliners-for-blue-eyes/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [best makeup for uneven skin tone](https://makeup.allwomenstalk.com/makeup-products-for-uneven-skin-tone/)
+- [what happens if you use expired face moisturizer](https://makeup.allwomenstalk.com/uses-for-expired-cosmetics/)
+- [skin drink lush](https://beauty.allwomenstalk.com/must-have-lush-products/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
 
 ## Site Information
 

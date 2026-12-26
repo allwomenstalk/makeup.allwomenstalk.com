@@ -1,12 +1,12 @@
 ---
-title: "7 Ingredients You Won't Believe Are in Your Makeup ..."
-description: "Fish Scales; Crushed Beetles; Sheep Grease; Rust; Pepper Spray"
+title: "7 Ingredients You Won't Believe Are in Your Makeup"
+description: "There are some ingredients you won't believe are in your makeup . Most of us wear makeup regularly, some wear it every single day."
 url: "https://makeup.allwomenstalk.com/ingredients-you-wont-believe-are-in-your-makeup/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2018-04-14"
 ---
 
-# 7 Ingredients You Won't Believe Are in Your Makeup ...
+# 7 Ingredients You Won't Believe Are in Your Makeup
 
 There are some **ingredients you won't believe are in your makeup**. Most of us wear makeup regularly, some wear it every single day. But have you ever considered what it's made of? Here are seven strange **ingredients you won't believe are in your makeup**.
 
@@ -40,18 +40,18 @@ This is used as a binding agent in things like mascara, lipstick, hairspray, sha
 
 ## Related Posts
 
-- [fresh beauty headquarters](https://lifestyle.allwomenstalk.com/beauty-brand-headquarters-with-exquisite-interior-designs/)
-- [best cbd beauty products](https://beauty.allwomenstalk.com/cbd-beauty-products-worth-your-attention/)
-- [6 Feng Shui Beauty Essentials to Keep in Your Desk...](https://beauty.allwomenstalk.com/feng-shui-beauty-essentials-to-keep-in-your-desk/)
-- [is nars cruelty free](https://beauty.allwomenstalk.com/cruelty-free-beauty-brands-to-shop/)
-- [loreal riche le stylo shadow bottomless](https://makeup.allwomenstalk.com/awesome-places-to-buy-makeup-that-arent-sephora/)
 - [getlemonhead](https://beauty.allwomenstalk.com/beauty-products-for-st-patricks-day/)
-- [dominique mandonnaud](https://allwomenstalk.com/sephora-business-model-before-and-after-transformation/)
-- [everyday look makeup](https://makeup.allwomenstalk.com/must-have-makeup-items-for-that-everyday-look/)
-- [truly beauty sets](https://beauty.allwomenstalk.com/truly-fabulous-beauty-stocking-stuffers-under-25-for-the-girl-on-your-christmas-list/)
+- [6 Feng Shui Beauty Essentials to Keep in Your Desk](https://beauty.allwomenstalk.com/feng-shui-beauty-essentials-to-keep-in-your-desk/)
+- [is nars cruelty free](https://beauty.allwomenstalk.com/cruelty-free-beauty-brands-to-shop/)
 - [can you wear makeup in middle school](https://makeup.allwomenstalk.com/makeup-products-for-middle-school-girls-to-wear/)
-- [7 Dangerous Chemicals Found in Your Makeup Bag ...](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [truly beauty sets](https://beauty.allwomenstalk.com/truly-fabulous-beauty-stocking-stuffers-under-25-for-the-girl-on-your-christmas-list/)
+- [loreal riche le stylo shadow bottomless](https://makeup.allwomenstalk.com/awesome-places-to-buy-makeup-that-arent-sephora/)
+- [best cbd beauty products](https://beauty.allwomenstalk.com/cbd-beauty-products-worth-your-attention/)
+- [fresh beauty headquarters](https://lifestyle.allwomenstalk.com/beauty-brand-headquarters-with-exquisite-interior-designs/)
+- [everyday look makeup](https://makeup.allwomenstalk.com/must-have-makeup-items-for-that-everyday-look/)
+- [dominique mandonnaud](https://allwomenstalk.com/sephora-business-model-before-and-after-transformation/)
+- [7 Dangerous Chemicals Found in Your Makeup Bag](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
 
 ## Site Information
 

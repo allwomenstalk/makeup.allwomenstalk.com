@@ -1,12 +1,12 @@
 ---
-title: "7 Things Needed to Make Smoky Eyes ..."
-description: "Beauty in a Box Smoky Eye Palette; Eyeshadow Brush; Double- Ended Smoky Eye Brush; Line Softener; Buxom Waterproof Smoky Eye Stick"
+title: "7 Things Needed to Make Smoky Eyes"
+description: "Sexy black, natural, earthy brown or cool colorful or metallic effect- playing with different smoky eye techniques can be a lot of fun!"
 url: "https://makeup.allwomenstalk.com/things-needed-to-make-smoky-eyes/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Things Needed to Make Smoky Eyes ...
+# 7 Things Needed to Make Smoky Eyes
 
 Sexy black, natural, earthy brown or cool colorful or metallic effect- playing with different smoky eye techniques can be a lot of fun! Practice makes it perfect, of course, but before you start practicing, you’ll need to get all the things needed to make smoky eyes. So, let me start by listing the tools and makeup you’ll need for the basic, grayish black, party smoky eye look:
 
@@ -63,18 +63,18 @@ So, now that I’ve covered all those things needed to make smoky eyes, the only
 
 ## Related Posts
 
-- [how to apply foundation smoothly](https://makeup.allwomenstalk.com/unbelievably-stellar-tips-on-how-to-apply-foundation/)
+- [7 Tips to Care for Your Makeup Brushes](https://makeup.allwomenstalk.com/tips-to-care-for-your-makeup-brushes/)
 - [paris color stylo smoky eye azure](https://makeup.allwomenstalk.com/eye-makeup-tips-7-ways-to-play-up-your-eyes/)
-- [10 Top Tips for Applying Quick Makeup ...](https://beauty.allwomenstalk.com/top-tips-for-applying-quick-makeup/)
+- [how to apply foundation smoothly](https://makeup.allwomenstalk.com/unbelievably-stellar-tips-on-how-to-apply-foundation/)
+- [7 Quick Make-up Fixes for a Tired Face](https://makeup.allwomenstalk.com/7-quick-make-up-fixes-for-a-tired-face/)
+- [7 Tips for Perfect Concealer](https://makeup.allwomenstalk.com/tips-for-perfect-concealer/)
 - [how to pout](https://makeup.allwomenstalk.com/steps-to-a-perfect-pout/)
-- [7 Tips to Care for Your Makeup Brushes ...](https://makeup.allwomenstalk.com/tips-to-care-for-your-makeup-brushes/)
 - [pale skin look like](https://makeup.allwomenstalk.com/makeup-tricks-for-pale-skin/)
-- [eyeliner tricks to make eyes bigger](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
-- [7 Tips for Perfect Concealer ...](https://makeup.allwomenstalk.com/tips-for-perfect-concealer/)
-- [7 Quick Make-up Fixes for a Tired Face ...](https://makeup.allwomenstalk.com/7-quick-make-up-fixes-for-a-tired-face/)
+- [10 Top Tips for Applying Quick Makeup](https://beauty.allwomenstalk.com/top-tips-for-applying-quick-makeup/)
 - [how to makeup oily skin](https://makeup.allwomenstalk.com/summer-makeup-tips-for-oily-skin/)
-- [8 Items You Need to Create Dramatic Eyes ...](https://makeup.allwomenstalk.com/8-items-you-need-to-create-dramatic-eyes/)
-- [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
+- [eyeliner tricks to make eyes bigger](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
+- [8 Items You Need to Create Dramatic Eyes](https://makeup.allwomenstalk.com/8-items-you-need-to-create-dramatic-eyes/)
+- [7 Summer Eye Makeup Tips](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
 
 ## Site Information
 

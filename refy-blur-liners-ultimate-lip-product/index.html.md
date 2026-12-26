@@ -1,9 +1,9 @@
 ---
 title: "7 Reasons Why REFY Blur Liners Are Your Ultimate Lip Product"
-description: "The Legacy of REFY; Game-Changing Innovation; Effortless Application; Advanced Formula: Blur-Gel Technology; Creamy Texture and Soft Contour"
+description: "Imagine waking up, groggy-eyed and running late, yet you still crave that perfect pout . We've all been there."
 url: "https://makeup.allwomenstalk.com/refy-blur-liners-ultimate-lip-product/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-09-23"
 ---
 
 # 7 Reasons Why REFY Blur Liners Are Your Ultimate Lip Product

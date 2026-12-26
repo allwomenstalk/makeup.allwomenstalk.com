@@ -1,12 +1,12 @@
 ---
-title: "7 Beautiful Makeup Color Trends for Spring 2012 ..."
-description: "Terra-Cotta Eyes; Coral Cheeks/Lips; Orchid Purple Shadow; Citrus Eyes; Cornflower Blue"
+title: "7 Beautiful Makeup Color Trends for Spring 2012"
+description: "Makeup color trends for spring 2012 are hard to follow right?"
 url: "https://makeup.allwomenstalk.com/beautiful-makeup-color-trends-for-spring/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Beautiful Makeup Color Trends for Spring 2012 ...
+# 7 Beautiful Makeup Color Trends for Spring 2012
 
 Makeup color trends for spring 2012 are hard to follow right? Well ladies, if you're having problems finding the right makeup color trends for spring 2012, I've got the low-down on them below! I'll let you know what colors work best and even where to put them! So – take a trip with me and let's explore the top makeup color trends for spring 2012!
 
@@ -40,22 +40,20 @@ Finally, one of the makeup color trends for spring 2012 is all about pink. Mauve
 
 Choosing the right makeup color trends for spring 2012 isn't easy. I know I have a hard time keeping up with the constantly changing trends right now! So ladies, what makeup color trends for spring 2012 are you gonna try out? Share!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/19482683)
-
 ## Related Posts
 
-- [maroon orange combination](https://fashion.allwomenstalk.com/most-fashionable-color-combinations-for-fall/)
-- [color trends 2012](https://wedding.allwomenstalk.com/wedding-color-trends-for/)
-- [fashion trends of 2012](https://fashion.allwomenstalk.com/classy-fashion-trends-for/)
-- [2012 fashion trends](https://fashion.allwomenstalk.com/top-summer-fashion-color-trends/)
 - [2012 clothes trends](https://fashion.allwomenstalk.com/exciting-fashion-color-trends-of/)
-- [jersey shore makeup](https://beauty.allwomenstalk.com/beauty-trends-inspired-by-the-jersey-shore/)
-- [old trends that should come back](https://fashion.allwomenstalk.com/good-old-trends-that-have-made-their-comeback/)
-- [old fashion trends that should come back](https://fashion.allwomenstalk.com/trends-from-childhood-that-are-making-a-comeback/)
-- [spring accessory trends](https://fashion.allwomenstalk.com/spring-accessory-trends/)
+- [fashion trends of 2012](https://fashion.allwomenstalk.com/classy-fashion-trends-for/)
 - [2012 sunglasses](https://fashion.allwomenstalk.com/sunglasses-trends-for/)
-- [8 Prettiest Eyeshadows for Spring ...](https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [spring accessory trends](https://fashion.allwomenstalk.com/spring-accessory-trends/)
+- [jersey shore makeup](https://beauty.allwomenstalk.com/beauty-trends-inspired-by-the-jersey-shore/)
+- [old fashion trends that should come back](https://fashion.allwomenstalk.com/trends-from-childhood-that-are-making-a-comeback/)
+- [2012 fashion trends](https://fashion.allwomenstalk.com/top-summer-fashion-color-trends/)
+- [color trends 2012](https://wedding.allwomenstalk.com/wedding-color-trends-for/)
+- [maroon orange combination](https://fashion.allwomenstalk.com/most-fashionable-color-combinations-for-fall/)
+- [old trends that should come back](https://fashion.allwomenstalk.com/good-old-trends-that-have-made-their-comeback/)
+- [8 Prettiest Eyeshadows for Spring](https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
 
 ## Site Information
 

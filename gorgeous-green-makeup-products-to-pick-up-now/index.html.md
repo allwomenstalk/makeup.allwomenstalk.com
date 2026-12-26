@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Green Makeup Products to Pick up Now ..."
-description: "Dolce & Gabbana Classic Cream Lipstick in Smeraldo; Make up for Ever Aqua Liner in Iridescent Emerald Green; Butter London Wink Mascara in Jaded Jack"
+title: "7 Gorgeous Green Makeup Products to Pick up Now"
+description: "You might think green makeup products are limited to the eyes, but that's not true at all."
 url: "https://makeup.allwomenstalk.com/gorgeous-green-makeup-products-to-pick-up-now/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Gorgeous Green Makeup Products to Pick up Now ...
+# 7 Gorgeous Green Makeup Products to Pick up Now
 
 You might think green makeup products are limited to the eyes, but that's not true at all. Although emerald is no longer color of the year, I think green looks gorgeous on any number of skin tones, and I love experimenting with unexpected makeup choices. While many of these green makeup products are what you'd expect – mascaras, shadows, and eyeliners – there are a few surprising picks too. Are you stylish and savvy enough to try them?
 
@@ -57,17 +57,17 @@ I think green lipstick and blush could look killer – I'm sorely tempted to try
 ## Related Posts
 
 - [non toxic waterproof mascara](https://makeup.allwomenstalk.com/non-toxic-mascaras-your-lashes-will-love/)
+- [best date night beauty product](https://beauty.allwomenstalk.com/date-night-beauty-must-haves-to-snag-now/)
+- [is makeup toxic to cats](https://makeup.allwomenstalk.com/animal-friendly-makeup-products-for-you-to-enjoy/)
+- [purple witch makeup](https://makeup.allwomenstalk.com/purple-makeup-products-to-add-to-your-makeup-bag-this-spring/)
+- [toiletries brands](https://beauty.allwomenstalk.com/fine-toiletry-brands-from-the-uk/)
 - [best blush matte](https://makeup.allwomenstalk.com/matte-blushes-to-add-to-your-makeup-bag/)
 - [what skincare products to splurge on](https://makeup.allwomenstalk.com/reasons-to-splurge-on-your-makeup-products/)
-- [best date night beauty product](https://beauty.allwomenstalk.com/date-night-beauty-must-haves-to-snag-now/)
 - [bobbi brown makeup ireland](https://makeup.allwomenstalk.com/of-bobbi-browns-best-makeup-products/)
-- [toiletries brands](https://beauty.allwomenstalk.com/fine-toiletry-brands-from-the-uk/)
-- [is makeup toxic to cats](https://makeup.allwomenstalk.com/animal-friendly-makeup-products-for-you-to-enjoy/)
-- [vieve makeup](https://makeup.allwomenstalk.com/versatile-makeup-products-thatll-save-you-time/)
 - [different blush colors](https://makeup.allwomenstalk.com/different-types-of-blush-you-need-to-try/)
-- [purple witch makeup](https://makeup.allwomenstalk.com/purple-makeup-products-to-add-to-your-makeup-bag-this-spring/)
-- [8 Amazing Makeup Must-Haves for Winter You Simply ...](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
-- [A Top 5 Makeup Picks ...](https://allwomenstalk.com/a-top-5-makeup-picks/)
+- [vieve makeup](https://makeup.allwomenstalk.com/versatile-makeup-products-thatll-save-you-time/)
+- [8 Amazing Makeup Must-Haves for Winter You Simply Need to Try](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
+- [A Top 5 Makeup Picks](https://allwomenstalk.com/a-top-5-makeup-picks/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Trendy Spring Makeup Palettes to Try ..."
-description: "Yves Saint Laurent Ombres 5 Lumieres; Clinique ‘a Season’s Worth of Pretty’ Compact; Sephora Collection Harmony Gloss 3; E.l.f. 32 Piece Eyeshadow Palette"
+title: "7 Trendy Spring Makeup Palettes to Try"
+description: "Spring makeup palette colours tend to revolve around light and bright pastels."
 url: "https://makeup.allwomenstalk.com/trendy-spring-makeup-palettes-to-try/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Trendy Spring Makeup Palettes to Try ...
+# 7 Trendy Spring Makeup Palettes to Try
 
 **Spring makeup palette colours tend to** revolve around light and bright pastels. Pale pinks are a tried and true favourite, but this season why not also experiment with the colour of the year – tangerine. From eyeshadows to lip colours, when it comes to a makeup palette for spring it’s all about embracing subtle colour. Take a look at some lustworthy spring makeup palettes below.
 
@@ -59,22 +59,20 @@ Tangerine is the colour on everyone’s lips at the moment, so get on board with
 
 When choosing **spring makeup palettes look for** those with a range of versatile colours. You could splurge and treat yourself to a luxe palette, or snag a cheap and cheerful buy. Which one of these is your favourite spring makeup palette?
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/244461085993256792/)
-
 ## Related Posts
 
-- [paris le stylo shadow lilac](https://makeup.allwomenstalk.com/must-have-eyeshadow-colors-for-spring/)
-- [urban decay eyeshadow palette list](https://makeup.allwomenstalk.com/top-urban-decay-products-i-love/)
-- [loreal riche stylo smoky garde](https://makeup.allwomenstalk.com/of-my-favorite-eyeshadow-palettes/)
-- [eyeshadow primer it list](https://makeup.allwomenstalk.com/awesome-eyeshadow-primers-to-try/)
-- [basic makeup for teens](https://makeup.allwomenstalk.com/makeup-essentials-for-teenagers/)
-- [mac skin balancing complex](https://makeup.allwomenstalk.com/top-mac-products-i-love/)
 - [best bare minerals foundation](https://makeup.allwomenstalk.com/mineral-based-foundations-to-try/)
-- [best shampoo celebrities use](https://celebs.allwomenstalk.com/top-beauty-products-that-celebrities-actually-use/)
+- [eyeshadow primer it list](https://makeup.allwomenstalk.com/awesome-eyeshadow-primers-to-try/)
+- [loreal riche stylo smoky garde](https://makeup.allwomenstalk.com/of-my-favorite-eyeshadow-palettes/)
 - [can you wear liquid foundation by itself](https://makeup.allwomenstalk.com/best-liquid-foundations-youre-going-to-love/)
+- [mac skin balancing complex](https://makeup.allwomenstalk.com/top-mac-products-i-love/)
+- [best shampoo celebrities use](https://celebs.allwomenstalk.com/top-beauty-products-that-celebrities-actually-use/)
 - [smashbox so](https://makeup.allwomenstalk.com/top-smashbox-products-i-love/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
-- [8 Colourful Makeup Palettes ...](https://allwomenstalk.com/8-colourful-makeup-palettes/)
+- [paris le stylo shadow lilac](https://makeup.allwomenstalk.com/must-have-eyeshadow-colors-for-spring/)
+- [basic makeup for teens](https://makeup.allwomenstalk.com/makeup-essentials-for-teenagers/)
+- [urban decay eyeshadow palette list](https://makeup.allwomenstalk.com/top-urban-decay-products-i-love/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [8 Colourful Makeup Palettes](https://allwomenstalk.com/8-colourful-makeup-palettes/)
 
 ## Site Information
 

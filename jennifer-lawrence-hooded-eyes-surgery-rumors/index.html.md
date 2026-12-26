@@ -3,7 +3,7 @@ title: "Jennifer Lawrence’s Eyelid Surgery Rumors Show Why Hooded Eyes Don’t
 description: "The actress denied having upper eyelid surgery this week, bringing renewed attention to the way online beauty conversations treat natural features."
 url: "https://makeup.allwomenstalk.com/jennifer-lawrence-hooded-eyes-surgery-rumors/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-18"
 ---
 
 # Jennifer Lawrence’s Eyelid Surgery Rumors Show Why Hooded Eyes Don’t Need Fixing

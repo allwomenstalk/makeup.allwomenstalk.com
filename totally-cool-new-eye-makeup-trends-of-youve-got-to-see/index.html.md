@@ -1,12 +1,12 @@
 ---
-title: "Totally Cool New Eye Makeup Trends of 2017 You've Got to See ..."
-description: "Pastel Rainbow; Graphic Eyeliner; Mod '70s; Magnetic Eye Shadow; Glossy Pink Lids"
+title: "Totally Cool New Eye Makeup Trends of 2017 You've Got to See"
+description: "You've got to see these totally cool new eye makeup trends of 2017!"
 url: "https://makeup.allwomenstalk.com/totally-cool-new-eye-makeup-trends-of-youve-got-to-see/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-08"
 ---
 
-# Totally Cool New Eye Makeup Trends of 2017 You've Got to See ...
+# Totally Cool New Eye Makeup Trends of 2017 You've Got to See
 
 You've got to see these totally cool new eye makeup trends of 2017! According to Bustle, if your makeup seems like it's more of a chore than your happy place, it's time for a change. From funky eyeliner tricks to sparkly shadows fit for a princess, this is the year to explore beyond the comforts of your everyday makeup. Cure your makeup woes and shake up your routine with these new trends!
 
@@ -80,18 +80,18 @@ Here's to the new year and lust-worthy makeup trends to come. Which of these new
 
 ## Related Posts
 
-- [big expressive eyes](https://makeup.allwomenstalk.com/makeup-tricks-to-help-you-make-your-eyes-more-expressive/)
-- [foratone](https://makeup.allwomenstalk.com/makeup-lies-weve-all-fallen-for-at-one-point-or-another/)
 - [makeup blonde hair brown eyes](https://makeup.allwomenstalk.com/genius-beauty-tips-for-diy-prom-makeup-like-a-pro/)
-- [amazing make up](https://makeup.allwomenstalk.com/how-to-fix-make-up-after-gym/)
-- [flattering sunglasses](https://fashion.allwomenstalk.com/fab-tips-to-finding-the-most-flattering-sunglasses-for-your-face/)
+- [big expressive eyes](https://makeup.allwomenstalk.com/makeup-tricks-to-help-you-make-your-eyes-more-expressive/)
 - [makeup of girls](https://makeup.allwomenstalk.com/makeup-removers-for-girls-with-even-the-toughest-of-smudges/)
-- [loreal riche stylo smoky eye shadow avant garde](https://makeup.allwomenstalk.com/gorgeous-makeup-looks-to-match-your-mood-whenever-it-strikes/)
 - [makeup inspiration easy](https://makeup.allwomenstalk.com/easy-makeup-looks-every-girl-should-learn-to-master/)
-- [riche stylo smoky eye shadow java](https://beauty.allwomenstalk.com/classic-makeup-mistakes-women-need-to-stop-making/)
+- [loreal riche stylo smoky eye shadow avant garde](https://makeup.allwomenstalk.com/gorgeous-makeup-looks-to-match-your-mood-whenever-it-strikes/)
 - [makeup sticks](https://makeup.allwomenstalk.com/the-greatest-makeup-sticks-to-give-you-an-easy-and-mess-free-routine/)
-- [7 Gorgeous Eye Makeup Ideas ...](https://allwomenstalk.com/gorgeous-eye-makeup-ideas/)
-- [7 Latest Makeup Trends ...](https://makeup.allwomenstalk.com/latest-makeup-trends/)
+- [foratone](https://makeup.allwomenstalk.com/makeup-lies-weve-all-fallen-for-at-one-point-or-another/)
+- [riche stylo smoky eye shadow java](https://beauty.allwomenstalk.com/classic-makeup-mistakes-women-need-to-stop-making/)
+- [flattering sunglasses](https://fashion.allwomenstalk.com/fab-tips-to-finding-the-most-flattering-sunglasses-for-your-face/)
+- [amazing make up](https://makeup.allwomenstalk.com/how-to-fix-make-up-after-gym/)
+- [7 Gorgeous Eye Makeup Ideas](https://allwomenstalk.com/gorgeous-eye-makeup-ideas/)
+- [7 Latest Makeup Trends](https://makeup.allwomenstalk.com/latest-makeup-trends/)
 
 ## Site Information
 

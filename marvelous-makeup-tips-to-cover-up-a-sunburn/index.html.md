@@ -1,12 +1,12 @@
 ---
-title: "7 Marvelous Makeup Tips to Cover up a Sunburn ..."
-description: "Treat; Moisturize; Sunscreen; Cover Redness; Makeup"
+title: "7 Marvelous Makeup Tips to Cover up a Sunburn"
+description: "If you recently spent a little too much time in the sun, I’ve found some awesome makeup tips to help cover up a sunburn."
 url: "https://makeup.allwomenstalk.com/marvelous-makeup-tips-to-cover-up-a-sunburn/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Marvelous Makeup Tips to Cover up a Sunburn ...
+# 7 Marvelous Makeup Tips to Cover up a Sunburn
 
 If you recently spent a little too much time in the sun, I’ve found some awesome makeup tips to help cover up a sunburn. Having red, inflamed skin is not only unattractive but painful, sometimes to the point where you don’t even want to be seen! But that doesn’t mean you have to hide behind closed doors until your sunburn heals. There are lots of skin care and beauty tips that you can utilize to help cover up a sunburn and get back into the game!
 
@@ -44,18 +44,18 @@ I hope these tips to cover up a sunburn are helpful for you. Having red, irritat
 
 ## Related Posts
 
-- [tips to look beautiful](https://beauty.allwomenstalk.com/tips-for-looking-beautiful-without-makeup/)
-- [sea inspired makeup](https://makeup.allwomenstalk.com/unbelievably-pretty-mermaid-makeup-tutorials/)
-- [eye makeup male](https://makeup.allwomenstalk.com/male-makeup-artists-to-follow-on-instagram/)
-- [eyeshadow sealing gel](https://makeup.allwomenstalk.com/super-useful-things-you-should-know-about-eyeshadows/)
-- [how to wear eyeliner on bottom lid](https://makeup.allwomenstalk.com/wickedly-beautiful-ways-to-wear-eyeliner/)
-- [celebrity cheat list](https://makeup.allwomenstalk.com/makeup-cheats-to-make-you-look-like-an-a-list-celebrity/)
-- [brigitte bardot eyebrows](https://beauty.allwomenstalk.com/absolutely-flawless-eyebrows/)
-- [eye makeup products name list](https://makeup.allwomenstalk.com/awesome-eye-makeup-products-for-beginners/)
-- [brown blue makeup](https://makeup.allwomenstalk.com/different-ways-to-create-gorgeous-smokey-eyes/)
 - [mature womens makeup](https://makeup.allwomenstalk.com/makeup-mistakes-mature-women-make/)
-- [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
-- [7 Summer Makeup Tips for Oily Skin ...](https://makeup.allwomenstalk.com/summer-makeup-tips-for-oily-skin/)
+- [brown blue makeup](https://makeup.allwomenstalk.com/different-ways-to-create-gorgeous-smokey-eyes/)
+- [celebrity cheat list](https://makeup.allwomenstalk.com/makeup-cheats-to-make-you-look-like-an-a-list-celebrity/)
+- [eye makeup male](https://makeup.allwomenstalk.com/male-makeup-artists-to-follow-on-instagram/)
+- [sea inspired makeup](https://makeup.allwomenstalk.com/unbelievably-pretty-mermaid-makeup-tutorials/)
+- [how to wear eyeliner on bottom lid](https://makeup.allwomenstalk.com/wickedly-beautiful-ways-to-wear-eyeliner/)
+- [brigitte bardot eyebrows](https://beauty.allwomenstalk.com/absolutely-flawless-eyebrows/)
+- [tips to look beautiful](https://beauty.allwomenstalk.com/tips-for-looking-beautiful-without-makeup/)
+- [eye makeup products name list](https://makeup.allwomenstalk.com/awesome-eye-makeup-products-for-beginners/)
+- [eyeshadow sealing gel](https://makeup.allwomenstalk.com/super-useful-things-you-should-know-about-eyeshadows/)
+- [7 Summer Eye Makeup Tips](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
+- [7 Summer Makeup Tips for Oily Skin](https://makeup.allwomenstalk.com/summer-makeup-tips-for-oily-skin/)
 
 ## Site Information
 

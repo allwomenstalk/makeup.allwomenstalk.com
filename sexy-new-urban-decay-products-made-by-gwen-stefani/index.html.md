@@ -1,12 +1,12 @@
 ---
-title: "Sexy New Urban Decay Products Made by Gwen Stefani ..."
-description: "Eyeshadow Palette; Blush; Brow Box; Lipsticks; Lip Pencils"
+title: "Sexy New Urban Decay Products Made by Gwen Stefani"
+description: "Urban Decay sells some of the best makeup products out there. That's why you should start getting excited!"
 url: "https://makeup.allwomenstalk.com/sexy-new-urban-decay-products-made-by-gwen-stefani/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Sexy New Urban Decay Products Made by Gwen Stefani ...
+# Sexy New Urban Decay Products Made by Gwen Stefani
 
 Urban Decay sells some of the [best makeup products](https://makeup.allwomenstalk.com/best-makeup-products-everyone-is-buying-right-now/) out there. That's why you should start getting excited! After all, Gwen Stefani just released her own Urban Decay products! According to [Huffington Post,](https://www.huffingtonpost.co.uk/2016/01/21/gwen-stefani-urban-decay-release-date_n_9037532.html) they look absolutely fabulous! Check them out:
 
@@ -46,16 +46,16 @@ Would you buy any of these products?
 
 - [blue makeup brands](https://makeup.allwomenstalk.com/try-the-blue-makeup-trend-with-these-products/)
 - [underrated makeup brands](https://makeup.allwomenstalk.com/wed-like-to-introduce-you-to-your-new-favorite-makeup-brands/)
+- [spa luxury crave body lotion](https://beauty.allwomenstalk.com/spoil-yourself-with-these-luxury-beauty-products/)
+- [paris riche stylo eye hollywood icon](https://makeup.allwomenstalk.com/green-makeup-products-for-celebrating-st-patricks-day/)
+- [confidence products](https://beauty.allwomenstalk.com/these-beauty-products-will-give-you-an-instant-confidence-boost/)
 - [best drugstore blowout cream](https://hair.allwomenstalk.com/look-like-a-bombshell-with-these-blowout-products/)
 - [milk makeup lip marker](https://makeup.allwomenstalk.com/pretty-pieces-of-makeup-you-can-have-fun-with/)
-- [confidence products](https://beauty.allwomenstalk.com/these-beauty-products-will-give-you-an-instant-confidence-boost/)
-- [makeup storage](https://diy.allwomenstalk.com/makeup-storage-you-can-make-yourself/)
-- [paris riche stylo eye hollywood icon](https://makeup.allwomenstalk.com/green-makeup-products-for-celebrating-st-patricks-day/)
-- [paris riche stylo shadow primped and previous](https://makeup.allwomenstalk.com/fabulous-benefits-of-splurging-on-high-end-eyeshadow-palettes/)
 - [best makeup dupes](https://makeup.allwomenstalk.com/perfect-drugstore-dupes-for-high-end-makeup-products/)
-- [spa luxury crave body lotion](https://beauty.allwomenstalk.com/spoil-yourself-with-these-luxury-beauty-products/)
-- [The Makeup Show: Product Finds ...](https://allwomenstalk.com/the-makeup-show-product-finds/)
-- [New Beauty Products to Play with ...](https://allwomenstalk.com/new-beauty-products-to-play-with/)
+- [paris riche stylo shadow primped and previous](https://makeup.allwomenstalk.com/fabulous-benefits-of-splurging-on-high-end-eyeshadow-palettes/)
+- [makeup storage](https://diy.allwomenstalk.com/makeup-storage-you-can-make-yourself/)
+- [The Makeup Show: Product Finds](https://allwomenstalk.com/the-makeup-show-product-finds/)
+- [New Beauty Products to Play with](https://allwomenstalk.com/new-beauty-products-to-play-with/)
 
 ## Site Information
 

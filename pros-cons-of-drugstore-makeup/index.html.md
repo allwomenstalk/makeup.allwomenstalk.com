@@ -1,12 +1,12 @@
 ---
-title: "8 Pros & Cons of Drugstore Makeup ..."
-description: "Pro: Less Expensive; Con: Not a Lot of Pigment; Pro: Don't Have to Go to a Specialty Store; Con: Doesn't Last as Long; Pro: There Are Good Brands"
+title: "8 Pros & Cons of Drugstore Makeup"
+description: "Drugstore makeup can honestly be really good, but do you know all of the pros and cons of drugstore makeup?"
 url: "https://makeup.allwomenstalk.com/pros-cons-of-drugstore-makeup/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 8 Pros & Cons of Drugstore Makeup ...
+# 8 Pros & Cons of Drugstore Makeup
 
 Drugstore makeup can honestly be really good, but do you know all of the pros and cons of drugstore makeup? I typically focus on the pros, but let's talk about the cons a little bit! These are my top 8 pros and cons of drugstore makeup that might make you think twice before putting down your money on something at the drugstore!
 
@@ -46,18 +46,18 @@ While I favor drugstore makeup over expensive makeup anyway, if I had an unlimit
 
 ## Related Posts
 
-- [best products to remove makeup](https://skincare.allwomenstalk.com/best-makeup-removing-products/)
-- [best and cheap eyeshadow palette](https://makeup.allwomenstalk.com/best-budget-friendly-makeup-palettes/)
-- [elf blotting paper](https://makeup.allwomenstalk.com/emergency-makeup-products-to-have-in-your-purse/)
-- [caveman makeup ideas](https://makeup.allwomenstalk.com/makeup-products-to-avoid-this-year/)
-- [paris color eye primped](https://makeup.allwomenstalk.com/cute-eye-shadow-palettes/)
-- [neutrogena complaints](https://makeup.allwomenstalk.com/reasons-i-love-neutrogena-makeup/)
-- [awsom beauty cream](https://beauty.allwomenstalk.com/awesome-websites-to-buy-beauty-products-from/)
-- [beauty essentials list](https://beauty.allwomenstalk.com/beauty-essentials-for-clubbing/)
 - [gluten-free beauty products](https://makeup.allwomenstalk.com/glorious-gluten-free-cosmetics-companies/)
+- [beauty essentials list](https://beauty.allwomenstalk.com/beauty-essentials-for-clubbing/)
+- [neutrogena complaints](https://makeup.allwomenstalk.com/reasons-i-love-neutrogena-makeup/)
+- [caveman makeup ideas](https://makeup.allwomenstalk.com/makeup-products-to-avoid-this-year/)
 - [different makeup brushes](https://makeup.allwomenstalk.com/makeup-brushes-and-tools-finally-explained/)
-- [10 Drugstore Make-up Picks That Won't Break the Ba...](https://allwomenstalk.com/10-drugstore-make-up-picks-that-wont-break-the-bank/)
-- [8 Reasons Why Makeup is Good for You ...](https://allwomenstalk.com/8-reasons-why-makeup-is-good-for-you/)
+- [best and cheap eyeshadow palette](https://makeup.allwomenstalk.com/best-budget-friendly-makeup-palettes/)
+- [best products to remove makeup](https://skincare.allwomenstalk.com/best-makeup-removing-products/)
+- [elf blotting paper](https://makeup.allwomenstalk.com/emergency-makeup-products-to-have-in-your-purse/)
+- [paris color eye primped](https://makeup.allwomenstalk.com/cute-eye-shadow-palettes/)
+- [awsom beauty cream](https://beauty.allwomenstalk.com/awesome-websites-to-buy-beauty-products-from/)
+- [10 Drugstore Make-up Picks That Won't Break the Bank](https://allwomenstalk.com/10-drugstore-make-up-picks-that-wont-break-the-bank/)
+- [8 Reasons Why Makeup is Good for You](https://allwomenstalk.com/8-reasons-why-makeup-is-good-for-you/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Must-Know Makeup Tricks for 2012 ..."
-description: "Radiant Skin; Statement Looks; Retro Makeup; Doll Makeup; Cat Eyes"
+title: "10 Must-Know Makeup Tricks for 2012"
+description: "Makeup tricks are everywhere aren't they? Finding the right makeup tricks that actually work for the trends out there can be hard to follow though."
 url: "https://makeup.allwomenstalk.com/must-know-makeup-tricks-for/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Must\-Know Makeup Tricks for 2012 ...
+# 10 Must\-Know Makeup Tricks for 2012
 
 **Makeup tricks are everywhere** aren't they? Finding the right makeup tricks that actually work for the trends out there can be hard to follow though. Ladies, I've got the low-down on the top makeup tricks for 2012 and I'm going to share them with you! I've got everything from doll makeup all the way to cat eyes! So – take a look below at my top 10 must-know makeup tricks that'll keep you in style and beautiful!
 
@@ -52,22 +52,20 @@ Finally, the last trick that we are going to talk about is violet eyeliner inste
 
 There are **tons of different makeup tricks** out there for you to try for 2012, these are just my top 10. What are some of the 2012 makeup trick trends that you've tried? Share some of your tips!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/12144799)
-
 ## Related Posts
 
-- [does baby oil remove makeup](https://makeup.allwomenstalk.com/best-ways-to-remove-your-makeup-easily/)
-- [color riche le stylo eye unforgettable](https://makeup.allwomenstalk.com/clever-makeup-tips-on-how-to-make-your-eyes-look-bigger-instantly/)
 - [blueeyedbeauty00](https://makeup.allwomenstalk.com/makeup-tricks-for-gorgeous-blue-eyes/)
-- [how to wear bronzer](https://makeup.allwomenstalk.com/essential-tips-on-how-to-wear-bronzer/)
 - [eyeliner smears](https://makeup.allwomenstalk.com/ways-to-make-your-eyeliner-stay-longer/)
-- [makeup for young girls](https://makeup.allwomenstalk.com/makeup-tricks-for-teenage-girls/)
 - [makeup tips for diamond shaped face](https://makeup.allwomenstalk.com/clever-makeup-tips-for-oval-faces/)
 - [up face](https://makeup.allwomenstalk.com/make-up-tricks-for-a-picture-perfect-face/)
+- [does baby oil remove makeup](https://makeup.allwomenstalk.com/best-ways-to-remove-your-makeup-easily/)
 - [light eyeshadow makeup](https://makeup.allwomenstalk.com/makeup-tricks-for-brown-eyes/)
 - [how to fix creased concealer](https://makeup.allwomenstalk.com/ways-to-avoid-getting-creases-in-eyeshadow/)
-- [15 Fast Makeup Tips ...](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
-- [10 Tips on How to Apply Eye Makeup ...](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
+- [how to wear bronzer](https://makeup.allwomenstalk.com/essential-tips-on-how-to-wear-bronzer/)
+- [makeup for young girls](https://makeup.allwomenstalk.com/makeup-tricks-for-teenage-girls/)
+- [color riche le stylo eye unforgettable](https://makeup.allwomenstalk.com/clever-makeup-tips-on-how-to-make-your-eyes-look-bigger-instantly/)
+- [15 Fast Makeup Tips](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
+- [10 Tips on How to Apply Eye Makeup](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
 
 ## Site Information
 

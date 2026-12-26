@@ -1,12 +1,12 @@
 ---
-title: "Forget Sephora - the Most Affordable Websites for Buying Makeup ..."
-description: "Overstock; StrawberryNet; Ulta.com; CherryCulture.com; BeautyBay.com"
+title: "Forget Sephora - the Most Affordable Websites for Buying Makeup"
+description: "The average British woman spends £2,000 per year on cosmetics, but she shouldn’t have to when there are so many affordable websites for buying makeup!"
 url: "https://makeup.allwomenstalk.com/forget-sephora-the-most-affordable-websites-for-buying-makeup/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# Forget Sephora \- the Most Affordable Websites for Buying Makeup ...
+# Forget Sephora \- the Most Affordable Websites for Buying Makeup
 
 The average British woman spends £2,000 per year on cosmetics, but she shouldn’t have to when there are so many affordable websites for buying makeup! We all know and love Sephora, but that isn’t your only option. In order to cut back on your cosmetic spending, check out these great online stores for makeup!
 Source: [independent.co.uk](https://goo.gl/2Wu11U)
@@ -65,17 +65,17 @@ Sephora may dominate the online beauty scene, but it isn’t your only option. A
 ## Related Posts
 
 - [moth face makeup](https://makeup.allwomenstalk.com/beauty-or-art-stunning-avant-garde-makeup/)
-- [most expensive product at sephora](https://makeup.allwomenstalk.com/what-you-need-to-know-about-sephora/)
-- [eyebrow game](https://makeup.allwomenstalk.com/up-your-eyebrow-game-with-these-brow-products-for-your-makeup-bag/)
-- [sephora travel shampoo](https://makeup.allwomenstalk.com/travel-sized-sephora-products-to-keep-on-you-at-all-times/)
-- [signs you're not photogenic](https://makeup.allwomenstalk.com/signs-you-have-a-serious-shopping-addiction/)
 - [beauty products to try](https://beauty.allwomenstalk.com/classic-beauty-products-to-try-that-have-stood-the-test-of-time/)
-- [why is elf so cheap](https://makeup.allwomenstalk.com/unbelievably-cheap-makeup-steals-from-e-l-f-makeup/)
+- [eyebrow game](https://makeup.allwomenstalk.com/up-your-eyebrow-game-with-these-brow-products-for-your-makeup-bag/)
 - [what cosmetic companies are made in the usa](https://makeup.allwomenstalk.com/buyer-beware-makeup-brands-that-are-bad-for-your-skin/)
+- [most expensive product at sephora](https://makeup.allwomenstalk.com/what-you-need-to-know-about-sephora/)
 - [tend skin dupes](https://makeup.allwomenstalk.com/splurge-or-save-how-to-buy-makeup-like-a-pro/)
+- [sephora travel shampoo](https://makeup.allwomenstalk.com/travel-sized-sephora-products-to-keep-on-you-at-all-times/)
+- [why is elf so cheap](https://makeup.allwomenstalk.com/unbelievably-cheap-makeup-steals-from-e-l-f-makeup/)
 - [gym toiletries for her](https://beauty.allwomenstalk.com/beauty-products-to-keep-in-your-gym-bag/)
-- [8 Great Deals at Sephora's Online Shop ...](https://allwomenstalk.com/8-great-deals-at-sephoras-online-shop/)
-- [Top 10 Fab Affordable Makeup Brands ...](https://makeup.allwomenstalk.com/top-fab-affordable-makeup-brands/)
+- [signs you're not photogenic](https://makeup.allwomenstalk.com/signs-you-have-a-serious-shopping-addiction/)
+- [8 Great Deals at Sephora's Online Shop](https://allwomenstalk.com/8-great-deals-at-sephoras-online-shop/)
+- [Top 10 Fab Affordable Makeup Brands](https://makeup.allwomenstalk.com/top-fab-affordable-makeup-brands/)
 
 ## Site Information
 

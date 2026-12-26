@@ -1,12 +1,12 @@
 ---
-title: "Rainbow Makeup Looks That'll Brighten up Your Face ..."
-description: "A Shimmery Rainbow; A Pastel Rainbow; A Full Faced Rainbow; A Wild Rainbow; A Winged Rainbow"
+title: "Rainbow Makeup Looks That'll Brighten up Your Face"
+description: "One of the most beautiful things in the world is a rainbow. The perfectly placed colors make it a magnificent post-storm sight for sore eyes."
 url: "https://makeup.allwomenstalk.com/rainbow-makeup-looks-thatll-brighten-up-your-face/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Rainbow Makeup Looks That'll Brighten up Your Face ...
+# Rainbow Makeup Looks That'll Brighten up Your Face
 
 One of the most beautiful things in the world is a rainbow. The perfectly placed colors make it a magnificent post-storm sight for sore eyes. And speaking of eyes...rainbow eye makeup is also very beautiful. Brighten up your entire face by trying one of these ROY G BIV inspired makeup looks.
 
@@ -57,17 +57,17 @@ Sometimes a dramatic makeup look is the way to go. If you love trying new looks 
 ## Related Posts
 
 - [make up for the mistake](https://makeup.allwomenstalk.com/makeup-mistakes-you-need-to-stop-making-immediately/)
-- [fix dry mascara](https://makeup.allwomenstalk.com/how-to-fix-a-mascara-smudge-without-ruining-all-of-your-makeup/)
 - [loreal stylo shadow a twist](https://makeup.allwomenstalk.com/makeup-101-types-of-eyeliner/)
-- [eye makeup hooded eyes](https://makeup.allwomenstalk.com/hot-makeup-tips-for-hooded-eyes/)
-- [learning how to make up](https://makeup.allwomenstalk.com/different-ways-to-learn-new-makeup-techniques/)
+- [diy wedding makeup tutorial](https://makeup.allwomenstalk.com/wedding-day-makeup-tutorials-that-will-make-his-jaw-drop/)
 - [thick and dark eyebrows](https://beauty.allwomenstalk.com/girls-who-look-gorgeous-with-their-naturally-thick-eyebrows/)
+- [eye makeup hooded eyes](https://makeup.allwomenstalk.com/hot-makeup-tips-for-hooded-eyes/)
+- [fix dry mascara](https://makeup.allwomenstalk.com/how-to-fix-a-mascara-smudge-without-ruining-all-of-your-makeup/)
 - [best face powder for sensitive skin](https://makeup.allwomenstalk.com/is-powder-essential-to-your-makeup-routine/)
 - [eyebrow threading neat me](https://beauty.allwomenstalk.com/all-the-info-you-could-ever-need-on-eyebrow-threading/)
-- [diy wedding makeup tutorial](https://makeup.allwomenstalk.com/wedding-day-makeup-tutorials-that-will-make-his-jaw-drop/)
+- [learning how to make up](https://makeup.allwomenstalk.com/different-ways-to-learn-new-makeup-techniques/)
 - [it inspired makeup](https://makeup.allwomenstalk.com/beyonce-inspired-makeup-tutorials/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [9 Blushes That Will Make Your Fair Skin Look Beaut...](https://makeup.allwomenstalk.com/blushes-that-will-make-your-fair-skin-look-beautiful/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [9 Blushes That Will Make Your Fair Skin Look Beautiful](https://makeup.allwomenstalk.com/blushes-that-will-make-your-fair-skin-look-beautiful/)
 
 ## Site Information
 

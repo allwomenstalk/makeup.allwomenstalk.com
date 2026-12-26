@@ -1,12 +1,12 @@
 ---
-title: "Video Guide on the Perfect Smoky Eye for Valentine's Day ..."
-description: "Want to learn how to do a smoky eye for Valentine's Day ? When it comes to makeup, and eye makeup, in particular, there has always been one technique and look…"
+title: "Video Guide on the Perfect Smoky Eye for Valentine's Day"
+description: "Want to learn how to do a smoky eye for Valentine's Day ?"
 url: "https://makeup.allwomenstalk.com/how-to-do-a-smoky-eye-for-valentines-day/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2023-02-12"
 ---
 
-# Video Guide on the Perfect Smoky Eye for Valentine's Day ...
+# Video Guide on the Perfect Smoky Eye for Valentine's Day
 
 Want to learn **how to do a smoky eye for Valentine's Day**?
 When it comes to makeup, and eye makeup, in particular, there has always been one technique and look that gets the better of many fashion and beauty lovers across the world, and that is the sexy smoky eye! It is something that looks so effortless and simple when applied correctly, and so raccoon-like and blotchy when applied incorrectly. You definitely don’t want to be looking like a raccoon on Valentine’s Day!
@@ -17,18 +17,18 @@ There is something effortlessly sexy about a perfectly executed smoky eye, and t
 
 ## Related Posts
 
-- [believe makeup](https://makeup.allwomenstalk.com/dont-believe-these-false-facts-about-makeup/)
 - [common makeup mistakes](https://makeup.allwomenstalk.com/most-common-makeup-mistakes-to-avoid/)
 - [bold makeup](https://makeup.allwomenstalk.com/how-to-go-bold-with-your-makeup-on-valentines-day/)
-- [who makes wet and wild makeup](https://makeup.allwomenstalk.com/tutorial-for-using-wet-n-wild-makeup-products/)
 - [cute valentines makeup](https://makeup.allwomenstalk.com/perfect-valentines-day-makeup/)
-- [make up on fleek](https://beauty.allwomenstalk.com/ways-to-make-your-eyebrows-on-fleek/)
 - [valentine's day makeup looks](https://makeup.allwomenstalk.com/classic-valentines-day-makeup/)
-- [blue mascara looks](https://makeup.allwomenstalk.com/how-to-wear-coloured-mascara/)
 - [makeup nowadays](https://makeup.allwomenstalk.com/reasons-to-wear-less-makeup-today/)
 - [paris color le stylo smoky eye shadow eternal](https://makeup.allwomenstalk.com/makeup-tips-to-make-your-eyes-pop/)
-- [Beauty Tutorial: How to Get That Fabulous Smoky Lo...](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look/)
-- [Beauty Tutorial: How to Get That Fabulous Smoky Lo...](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look-2/)
+- [who makes wet and wild makeup](https://makeup.allwomenstalk.com/tutorial-for-using-wet-n-wild-makeup-products/)
+- [make up on fleek](https://beauty.allwomenstalk.com/ways-to-make-your-eyebrows-on-fleek/)
+- [blue mascara looks](https://makeup.allwomenstalk.com/how-to-wear-coloured-mascara/)
+- [believe makeup](https://makeup.allwomenstalk.com/dont-believe-these-false-facts-about-makeup/)
+- [Beauty Tutorial: How to Get That Fabulous Smoky Look](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look/)
+- [Beauty Tutorial: How to Get That Fabulous Smoky Look](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look-2/)
 
 ## Site Information
 

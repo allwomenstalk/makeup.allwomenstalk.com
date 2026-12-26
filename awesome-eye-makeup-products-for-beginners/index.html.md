@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Eye Makeup Products for Beginners ..."
-description: "Pencil Eyeliner; Liquid Eyeliner; Eyeshadow; Mascara; Concealer"
+title: "7 Awesome Eye Makeup Products for Beginners"
+description: "I am not the best person to consult when it comes to cosmetics but my 15-year-old cousin asked me if I know of eye makeup products for beginners because…"
 url: "https://makeup.allwomenstalk.com/awesome-eye-makeup-products-for-beginners/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awesome Eye Makeup Products for Beginners ...
+# 7 Awesome Eye Makeup Products for Beginners
 
 I am not the best person to consult when it comes to cosmetics but my 15-year-old cousin asked me if I know of eye makeup products for beginners because her Mom told her that I buy a lot of them. Uhm, I don't really buy a lot but I have some of the basics that I have been using since college days - that's seven years ago - that have proven to be my best allies in several occasions. So Tricia, my dear cousin and lovely reader, here are seven awesome eye makeup products for beginners:
 
@@ -56,18 +56,18 @@ The thing with makeup is that you can never say you have learned too much. It's 
 
 ## Related Posts
 
-- [should an older woman wear mascara on bottom lashe...](https://makeup.allwomenstalk.com/mascara-101-four-helpful-tips-to-know/)
+- [eyeshadow sealing gel](https://makeup.allwomenstalk.com/super-useful-things-you-should-know-about-eyeshadows/)
+- [can i do my own makeup for wedding](https://wedding.allwomenstalk.com/points-in-favor-of-doing-your-own-wedding-makeup/)
+- [loreal la maximalist eyeshadow blinged and](https://makeup.allwomenstalk.com/tips-on-where-to-apply-concealer/)
+- [loreal color stylo eye shadow blue spark](https://makeup.allwomenstalk.com/ways-to-wear-glitter-eye-makeup/)
+- [should an older woman wear mascara on bottom lashes](https://makeup.allwomenstalk.com/mascara-101-four-helpful-tips-to-know/)
+- [eyeshadow looks](https://makeup.allwomenstalk.com/ingenious-eye-shadow-looks-for-a-night-out/)
 - [bare faced celebrities](https://celebs.allwomenstalk.com/skip-the-makeup-go-bare-face-like-these-celebs/)
 - [bronzer tips](https://makeup.allwomenstalk.com/tips-for-applying-bronzer-in-the-fall/)
-- [loreal color stylo eye shadow blue spark](https://makeup.allwomenstalk.com/ways-to-wear-glitter-eye-makeup/)
-- [loreal la maximalist eyeshadow blinged and](https://makeup.allwomenstalk.com/tips-on-where-to-apply-concealer/)
-- [can i do my own makeup for wedding](https://wedding.allwomenstalk.com/points-in-favor-of-doing-your-own-wedding-makeup/)
-- [eyeshadow sealing gel](https://makeup.allwomenstalk.com/super-useful-things-you-should-know-about-eyeshadows/)
 - [demi lovato eyebrows](https://beauty.allwomenstalk.com/celebs-that-prove-good-eyebrows-can-change-your-entire-face/)
-- [eyeshadow looks](https://makeup.allwomenstalk.com/ingenious-eye-shadow-looks-for-a-night-out/)
 - [le stylo eye shadow primped and previous](https://makeup.allwomenstalk.com/makeup-how-to-the-perfect-subtle-smokey-eye/)
-- [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [7 Summer Eye Makeup Tips](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
 
 ## Site Information
 

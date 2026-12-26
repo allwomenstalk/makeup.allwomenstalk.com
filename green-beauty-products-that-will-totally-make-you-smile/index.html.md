@@ -1,12 +1,12 @@
 ---
-title: "7 Green Beauty Products That Will Totally Make You Smile ..."
-description: "Make up Forever Aqua Cream in Emerald Green; Streekers Green Dye; NYC Duet Eye Shadows in Bowling Green; Gabriel Cosmetics Eyeliner in Leaf"
+title: "7 Green Beauty Products That Will Totally Make You Smile"
+description: "Green beauty products aren’t as easy to find as say purple or brown, but you’re going to love the way they look."
 url: "https://makeup.allwomenstalk.com/green-beauty-products-that-will-totally-make-you-smile/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Green Beauty Products That Will Totally Make You Smile ...
+# 7 Green Beauty Products That Will Totally Make You Smile
 
 Green beauty products aren’t as easy to find as say purple or brown, but you’re going to love the way they look. Green looks great on people with fair and medium skin and pairs well with both green and hazel eyes. However, I say if you want to try it and you don’t match that description, go ahead! It’s fun to try out new items and these green beauty products are irresistible. Let me know what you think. Oh, and feel free to share your favorites with me too!
 
@@ -56,18 +56,18 @@ Do you wear green make-up? I tend more toward browns and grays, but it’s fun t
 
 ## Related Posts
 
-- [7 NYX Cosmetics Products You Will Love ...](https://makeup.allwomenstalk.com/nyx-cosmetics-products-you-will-love/)
+- [7 Best Products for Your Eyebrows](https://makeup.allwomenstalk.com/best-products-for-your-eyebrows/)
+- [7 Stunning Eyeliners for Summer That You Need Now!](https://makeup.allwomenstalk.com/stunning-eyeliners-for-summer-that-you-need-now/)
 - [mangapanda-blog.com highlighting your beauty](https://makeup.allwomenstalk.com/new-drugstore-beauty-buys-to-pick-up-for-the-summer/)
 - [loreal paris color riche smoky primped previous](https://makeup.allwomenstalk.com/makeup-finds-under-10-youve-got-to-own/)
-- [7 Essential Beauty Products for Summer ...](https://makeup.allwomenstalk.com/essential-beauty-products-for-summer/)
-- [7 Must-read Tips for Buying Drugstore Makeup Brush...](https://beauty.allwomenstalk.com/must-read-tips-for-buying-drugstore-makeup-brushes/)
-- [7 Luxurious Beauty Products That Will Make You Fee...](https://skincare.allwomenstalk.com/luxurious-beauty-products-that-will-make-you-feel-incredible/)
-- [7 Stunning Eyeliners for Summer That You Need Now!](https://makeup.allwomenstalk.com/stunning-eyeliners-for-summer-that-you-need-now/)
-- [Fabulous Products That Make Women of All Ages Stay...](https://beauty.allwomenstalk.com/fabulous-beauty-products-for-women-of-all-ages/)
-- [7 Superb Products for Contouring Easily ...](https://makeup.allwomenstalk.com/superb-products-for-contouring-easily/)
-- [7 Best Products for Your Eyebrows ...](https://makeup.allwomenstalk.com/best-products-for-your-eyebrows/)
-- [7 New Beauty Products to Treat Yourself to ...](https://allwomenstalk.com/7-new-beauty-products-to-treat-yourself-to/)
-- [7 New Make up Products You'll Love ...](https://allwomenstalk.com/7-new-make-up-products-youll-love/)
+- [7 Must-read Tips for Buying Drugstore Makeup Brushes](https://beauty.allwomenstalk.com/must-read-tips-for-buying-drugstore-makeup-brushes/)
+- [7 Luxurious Beauty Products That Will Make You Feel Incredible](https://skincare.allwomenstalk.com/luxurious-beauty-products-that-will-make-you-feel-incredible/)
+- [7 Essential Beauty Products for Summer](https://makeup.allwomenstalk.com/essential-beauty-products-for-summer/)
+- [7 Superb Products for Contouring Easily](https://makeup.allwomenstalk.com/superb-products-for-contouring-easily/)
+- [7 NYX Cosmetics Products You Will Love](https://makeup.allwomenstalk.com/nyx-cosmetics-products-you-will-love/)
+- [Fabulous Products That Make Women of All Ages Stay Beautiful](https://beauty.allwomenstalk.com/fabulous-beauty-products-for-women-of-all-ages/)
+- [7 New Beauty Products to Treat Yourself to](https://allwomenstalk.com/7-new-beauty-products-to-treat-yourself-to/)
+- [7 New Make up Products You'll Love](https://allwomenstalk.com/7-new-make-up-products-youll-love/)
 
 ## Site Information
 

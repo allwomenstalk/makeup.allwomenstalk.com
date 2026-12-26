@@ -1,12 +1,12 @@
 ---
-title: "7 Big Makeup Trends for Spring 2014 ..."
-description: "Pretty in Purple; Amazing Orange; Geometric Lids; Golden Girls; Ice Ice Baby"
+title: "7 Big Makeup Trends for Spring 2014"
+description: "I am totally loving the new makeup trends for spring 2014 – has there ever been a more daring and exotic palette?!"
 url: "https://makeup.allwomenstalk.com/big-makeup-trends-for-spring/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Big Makeup Trends for Spring 2014 ...
+# 7 Big Makeup Trends for Spring 2014
 
 I am totally loving the new makeup trends for spring 2014 – has there ever been a more daring and exotic palette?! The catwalks were covered in striking looks that almost stole the show from the great outfits, and there were some pretty amazing hairstyles to boot, too. Here’s my pick of the big makeup trends for spring 2014, and how you can get them.
 
@@ -56,18 +56,18 @@ So, what do you think of these make up trends for spring 2014? Will you be grabb
 
 ## Related Posts
 
-- [new black colour](https://fashion.allwomenstalk.com/reasons-the-color-nude-is-the-new-black-this-year/)
 - [contrast in fashion](https://fashion.allwomenstalk.com/unexpected-fashion-week-trends-and-how-to-wear-them/)
+- [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/spring-makeup-trends-that-every-woman-can-follow/)
 - [the workout digest](https://fitness.allwomenstalk.com/fitness-trends-for/)
+- [2014 hair trends](https://beauty.allwomenstalk.com/hot-hair-and-beauty-trends-for-spring-to-look-forward-to/)
+- [practical and fashionable](https://fashion.allwomenstalk.com/of-the-least-practical-fashion-trends-that-ever-existed/)
+- [new black colour](https://fashion.allwomenstalk.com/reasons-the-color-nude-is-the-new-black-this-year/)
 - [timeless styles](https://fashion.allwomenstalk.com/timeless-fashion-trends-that-will-never-go-out-of-style/)
 - [2014 style trends](https://fashion.allwomenstalk.com/fun-s-fashion-trends-that-are-back-for/)
-- [2014 hair trends](https://beauty.allwomenstalk.com/hot-hair-and-beauty-trends-for-spring-to-look-forward-to/)
-- [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/spring-makeup-trends-that-every-woman-can-follow/)
 - [tacky wear](https://fashion.allwomenstalk.com/extremely-tacky-fashion-trends-that-need-to-end/)
 - [fashion trends that should never come back](https://fashion.allwomenstalk.com/fashion-trends-we-hope-will-never-come-back/)
-- [practical and fashionable](https://fashion.allwomenstalk.com/of-the-least-practical-fashion-trends-that-ever-existed/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
 
 ## Site Information
 

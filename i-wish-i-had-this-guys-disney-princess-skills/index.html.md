@@ -1,12 +1,12 @@
 ---
-title: "I Wish I Had This Guy's Disney Princess Skills ..."
-description: "Belle; Jane; Ariel; Maleficent; Vanessa"
+title: "I Wish I Had This Guy's Disney Princess Skills"
+description: "Have you ever wondered how you'd look with Ariel's wide eyes and red hair, or with Snow White's signature coif and red lip?"
 url: "https://makeup.allwomenstalk.com/i-wish-i-had-this-guys-disney-princess-skills/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# I Wish I Had This Guy's Disney Princess Skills ...
+# I Wish I Had This Guy's Disney Princess Skills
 
 Have you ever wondered how you'd look with Ariel's wide eyes and red hair, or with Snow White's signature coif and red lip? Disney fanatic and [cosplay](https://lifestyle.allwomenstalk.com/fun-reasons-to-cosplay/) king (princess?) Richard Schaefer can make it happen - he's worked magic with makeup and transformed himself into a few of our fave Disney Princesses. Jealous!
 
@@ -68,18 +68,18 @@ To see more of Richard's amazing cosplays, follow him on Instagram at @theoffici
 
 ## Related Posts
 
-- [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
-- [movie white girl trailer](https://movies.allwomenstalk.com/the-thrilling-first-trailer-for-white-girl/)
-- [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
-- [eating pretzels gif](https://lifestyle.allwomenstalk.com/youll-be-strangely-hypnotized-by-these-mesmerizing-gifs-of-things-being-made/)
-- [short stories from hogwarts of heroism, hardship a...](https://books.allwomenstalk.com/just-jk-hogwarts-is-back-on-our-radar-and-heres-the-magical/)
-- [watch pranks](https://funny.allwomenstalk.com/watch-these-hilarious-pranks-to-brighten-your-day/)
-- [boondocks style](https://lifestyle.allwomenstalk.com/if-i-knew-how-to-draw-this-is-what-i-would-do/)
-- [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
 - [lacrosse stick tattoos](https://beauty.allwomenstalk.com/adorable-tattoos-walt-disney-would-love/)
+- [boondocks style](https://lifestyle.allwomenstalk.com/if-i-knew-how-to-draw-this-is-what-i-would-do/)
+- [movie white girl trailer](https://movies.allwomenstalk.com/the-thrilling-first-trailer-for-white-girl/)
 - [finding dory mac and cheese](https://movies.allwomenstalk.com/moments-from-finding-dory-that-will-give-you-the-feels/)
-- [If I Could Pick the Cast for the Twilight Movie – ...](https://twilight.allwomenstalk.com/if-i-could-pick-the-cast-for-the-twilight-movie-this-is-who-i-would-pick/)
-- [A Little Bit of a Crush, Now* ...](https://allwomenstalk.com/a-little-bit-of-a-crush-now/)
+- [eating pretzels gif](https://lifestyle.allwomenstalk.com/youll-be-strangely-hypnotized-by-these-mesmerizing-gifs-of-things-being-made/)
+- [watch pranks](https://funny.allwomenstalk.com/watch-these-hilarious-pranks-to-brighten-your-day/)
+- [short stories from hogwarts of heroism, hardship and dangerous hobbies](https://books.allwomenstalk.com/just-jk-hogwarts-is-back-on-our-radar-and-heres-the-magical/)
+- [calculus videos](https://lifestyle.allwomenstalk.com/videos-in-which-a-hot-guy-completely-covers-your-calculus-i-save-it-now/)
+- [why did he ghost me](https://love.allwomenstalk.com/what-happens-when-mr-ghost-is-back/)
+- [riche stylo eye enchanted](https://lifestyle.allwomenstalk.com/real-life-enchanted-roses-just-like-beauty-and-the-beast/)
+- [If I Could Pick the Cast for the Twilight Movie – This is Who I Would Pick](https://twilight.allwomenstalk.com/if-i-could-pick-the-cast-for-the-twilight-movie-this-is-who-i-would-pick/)
+- [A Little Bit of a Crush, Now*](https://allwomenstalk.com/a-little-bit-of-a-crush-now/)
 
 ## Site Information
 

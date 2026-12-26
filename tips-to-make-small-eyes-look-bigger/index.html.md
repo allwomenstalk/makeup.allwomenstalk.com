@@ -1,12 +1,12 @@
 ---
-title: "Genius Tips to Make Small Eyes Look Bigger ..."
-description: "Start with Concealer; Next, It’s Matte White Eyeshadow; Choose a Neutral Matte Eyeshadow for above the Eye Crease; Sculpt Your Eye Shape"
+title: "Genius Tips to Make Small Eyes Look Bigger"
+description: "I had to work hard to find the best ways to make small eyes look bigger . My worst features are my eyes."
 url: "https://makeup.allwomenstalk.com/tips-to-make-small-eyes-look-bigger/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2017-08-18"
 ---
 
-# Genius Tips to Make Small Eyes Look Bigger ...
+# Genius Tips to Make Small Eyes Look Bigger
 
 I had to work hard to find the best **ways to make small eyes look bigger**. My worst features are my eyes. I wish they were wider, bigger and brighter and with long luscious lashes. I mean, I don’t want to look like Betty Boop or anything but my eyes are small, hooded and with sparse eyelashes. They’re pale grey (not even interesting) and my lashes are fair too. I have to work really hard to make a feature of my eyes using makeup and have learned a few tricks. I’m happy to share if you have similar issues. Here are my **tips for making small eyes look bigger**. Makeup stash at the ready!
 
@@ -42,18 +42,18 @@ Use these tips and now your small eyes should look bigger and wider.
 
 ## Related Posts
 
-- [holly richards permanent makeup & microblading](https://beauty.allwomenstalk.com/the-basics-of-microblading/)
-- [routine hot](https://makeup.allwomenstalk.com/ways-to-shorten-your-makeup-routine/)
-- [makeup testers](https://makeup.allwomenstalk.com/how-to-use-makeup-testers-safely/)
-- [how to get your makeup to stay on all day](https://makeup.allwomenstalk.com/how-to-keep-your-makeup-looking-fresh-all-day/)
-- [latina look makeup](https://beauty.allwomenstalk.com/ways-to-make-your-eyelashes-longer/)
-- [is it okay to wear makeup to the gym](https://makeup.allwomenstalk.com/hacks-for-wearing-makeup-at-the-gym/)
-- [eyeliner videos](https://makeup.allwomenstalk.com/eyeliner-hacks-you-never-knew-you-needed-in-life/)
-- [simple full face makeup](https://makeup.allwomenstalk.com/5-minute-makeup-routine/)
-- [loreal stylo hollywood icon](https://makeup.allwomenstalk.com/how-to-do-a-smoky-eye-for-valentines-day/)
 - [does vaseline actually grow lashes](https://beauty.allwomenstalk.com/ways-to-make-your-eyelashes-grow/)
-- [7 Makeup Tricks for Larger Eyes ...](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
-- [7 Tips to Fix Tired Looking Eyes ...](https://health.allwomenstalk.com/tips-to-fix-tired-looking-eyes/)
+- [is it okay to wear makeup to the gym](https://makeup.allwomenstalk.com/hacks-for-wearing-makeup-at-the-gym/)
+- [routine hot](https://makeup.allwomenstalk.com/ways-to-shorten-your-makeup-routine/)
+- [holly richards permanent makeup & microblading](https://beauty.allwomenstalk.com/the-basics-of-microblading/)
+- [simple full face makeup](https://makeup.allwomenstalk.com/5-minute-makeup-routine/)
+- [how to get your makeup to stay on all day](https://makeup.allwomenstalk.com/how-to-keep-your-makeup-looking-fresh-all-day/)
+- [eyeliner videos](https://makeup.allwomenstalk.com/eyeliner-hacks-you-never-knew-you-needed-in-life/)
+- [latina look makeup](https://beauty.allwomenstalk.com/ways-to-make-your-eyelashes-longer/)
+- [makeup testers](https://makeup.allwomenstalk.com/how-to-use-makeup-testers-safely/)
+- [loreal stylo hollywood icon](https://makeup.allwomenstalk.com/how-to-do-a-smoky-eye-for-valentines-day/)
+- [7 Makeup Tricks for Larger Eyes](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
+- [7 Tips to Fix Tired Looking Eyes](https://health.allwomenstalk.com/tips-to-fix-tired-looking-eyes/)
 
 ## Site Information
 

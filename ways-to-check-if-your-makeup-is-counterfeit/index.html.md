@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Check if Your Makeup is Counterfeit ..."
-description: "You're Buying from an Unauthorised Seller; It's Too Cheap; The Packaging; Compare to Your Existing Products; It Smells Strange"
+title: "7 Ways to Check if Your Makeup is Counterfeit"
+description: "Where there's a product that someone will pay good money for, there's someone who will make a fake version of it."
 url: "https://makeup.allwomenstalk.com/ways-to-check-if-your-makeup-is-counterfeit/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2015-10-21"
 ---
 
-# 7 Ways to Check if Your Makeup is Counterfeit ...
+# 7 Ways to Check if Your Makeup is Counterfeit
 
 Where there's a product that someone will pay good money for, there's someone who will make a fake version of it. The counterfeit market is worth a lot of money, and people in search of a bargain often unwittingly buy fake products. But buying fake makeup could be harmful, as they can contain some horrifying and dangerous ingredients. So if you're tempted to buy makeup from online sources such as eBay, here's how to check if your makeup could be counterfeit …
 
@@ -42,18 +42,18 @@ If you don't buy makeup from an authorised seller, you're taking a chance and bu
 
 ## Related Posts
 
-- [pink preppy makeup](https://makeup.allwomenstalk.com/makeup-thatll-make-you-look-preppy/)
-- [color le stylo bottomless](https://makeup.allwomenstalk.com/fab-makeup-tutorials-to-create-fake-freckles/)
-- [mascara kylie jenner](https://makeup.allwomenstalk.com/steal-kylie-jenners-mascara-trick/)
-- [how to look high with makeup](https://makeup.allwomenstalk.com/how-to-use-makeup-to-look-more-approachable/)
-- [makeup on point](https://makeup.allwomenstalk.com/second-makeup-tweaks/)
-- [daytime date makeup](https://makeup.allwomenstalk.com/how-to-take-your-makeup-from-day-to-date-night/)
-- [loreal riche le smoky eye shadow blinged](https://makeup.allwomenstalk.com/makeup-videos-that-illustrate-perfect-cat-eyes/)
-- [mascara tips for beginners](https://makeup.allwomenstalk.com/mascara-for-beginners/)
-- [flawless genius](https://makeup.allwomenstalk.com/tips-for-applying-your-concealer-flawlessly/)
 - [funny makeup mistakes](https://makeup.allwomenstalk.com/funny-makeup-fails/)
-- [7 Ways to Test Makeup ...](https://makeup.allwomenstalk.com/ways-to-test-makeup/)
-- [7 Ways to Tell if You Have Too Much Makeup on ...](https://makeup.allwomenstalk.com/ways-to-tell-if-you-have-too-much-makeup-on/)
+- [how to look high with makeup](https://makeup.allwomenstalk.com/how-to-use-makeup-to-look-more-approachable/)
+- [color le stylo bottomless](https://makeup.allwomenstalk.com/fab-makeup-tutorials-to-create-fake-freckles/)
+- [daytime date makeup](https://makeup.allwomenstalk.com/how-to-take-your-makeup-from-day-to-date-night/)
+- [flawless genius](https://makeup.allwomenstalk.com/tips-for-applying-your-concealer-flawlessly/)
+- [makeup on point](https://makeup.allwomenstalk.com/second-makeup-tweaks/)
+- [pink preppy makeup](https://makeup.allwomenstalk.com/makeup-thatll-make-you-look-preppy/)
+- [mascara tips for beginners](https://makeup.allwomenstalk.com/mascara-for-beginners/)
+- [loreal riche le smoky eye shadow blinged](https://makeup.allwomenstalk.com/makeup-videos-that-illustrate-perfect-cat-eyes/)
+- [mascara kylie jenner](https://makeup.allwomenstalk.com/steal-kylie-jenners-mascara-trick/)
+- [7 Ways to Test Makeup](https://makeup.allwomenstalk.com/ways-to-test-makeup/)
+- [7 Ways to Tell if You Have Too Much Makeup on](https://makeup.allwomenstalk.com/ways-to-tell-if-you-have-too-much-makeup-on/)
 
 ## Site Information
 

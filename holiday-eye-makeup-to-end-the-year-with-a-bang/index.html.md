@@ -1,12 +1,12 @@
 ---
-title: "Holiday Eye Makeup to End the Year with a Bang ..."
-description: "Smoky Eye Shadow and Lots of Mascara; Winged Liner; Add Some Glitter; Try a Blend of Colors; Shiny Smoky Eye"
+title: "Holiday Eye Makeup to End the Year with a Bang"
+description: "It's that time of year. Your calendar is probably filling up with parties and events."
 url: "https://makeup.allwomenstalk.com/holiday-eye-makeup-to-end-the-year-with-a-bang/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# Holiday Eye Makeup to End the Year with a Bang ...
+# Holiday Eye Makeup to End the Year with a Bang
 
 It's that time of year. Your calendar is probably filling up with parties and events. That means you want to look your best at each one. If you're looking for some new makeup ideas, you are in the right place. A festive party is the perfect time to try something new. These ideas are super awesome and you are going to love them all. Have fun picking the one you want to try first.
 
@@ -140,18 +140,18 @@ What party will you try one of these looks for?
 
 ## Related Posts
 
-- [how to draw candy cane](https://makeup.allwomenstalk.com/candy-cane-makeup-tutorials-for-the-holiday-season/)
-- [thanksgiving makeup ideas](https://makeup.allwomenstalk.com/makeup-tips-for-looking-flirty-at-holiday-parties/)
 - [lip liner gone wrong](https://makeup.allwomenstalk.com/lip-liner-mistakes-thatll-ruin-your-look/)
+- [thanksgiving makeup ideas](https://makeup.allwomenstalk.com/makeup-tips-for-looking-flirty-at-holiday-parties/)
+- [how to draw candy cane](https://makeup.allwomenstalk.com/candy-cane-makeup-tutorials-for-the-holiday-season/)
 - [best tattoo cover up makeup](https://beauty.allwomenstalk.com/how-to-cover-up-your-tattoos-with-makeup/)
-- [katniss makeup artist](https://makeup.allwomenstalk.com/wait-until-you-see-these-hunger-games-inspired-makeup-tutorials/)
-- [christmas makeup](https://makeup.allwomenstalk.com/adorable-makeup-looks-youll-want-to-wear-on-christmas-day/)
 - [sexiest makeup](https://makeup.allwomenstalk.com/sexy-makeup-infographics-to-get-you-ready-for-holidays/)
 - [star wars schminke](https://fashion.allwomenstalk.com/sexy-star-wars-inspired-makeup-and-hair-tutorials/)
-- [riche le stylo shadow blue spark](https://makeup.allwomenstalk.com/how-to-apply-eyeshadow-without-making-any-mistakes/)
 - [stylo smoky eye blinged](https://lifestyle.allwomenstalk.com/how-to-create-a-cute-cut-crease-with-your-eye-shadow/)
-- [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
-- [7 Gorgeous Eye Makeup Ideas ...](https://allwomenstalk.com/gorgeous-eye-makeup-ideas/)
+- [christmas makeup](https://makeup.allwomenstalk.com/adorable-makeup-looks-youll-want-to-wear-on-christmas-day/)
+- [riche le stylo shadow blue spark](https://makeup.allwomenstalk.com/how-to-apply-eyeshadow-without-making-any-mistakes/)
+- [katniss makeup artist](https://makeup.allwomenstalk.com/wait-until-you-see-these-hunger-games-inspired-makeup-tutorials/)
+- [7 Summer Eye Makeup Tips](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
+- [7 Gorgeous Eye Makeup Ideas](https://allwomenstalk.com/gorgeous-eye-makeup-ideas/)
 
 ## Site Information
 

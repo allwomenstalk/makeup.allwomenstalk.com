@@ -1,12 +1,12 @@
 ---
-title: "7 Impressive Makeup Artists to Follow on Instagram ..."
-description: "@thevalgarland; @lotstar; @ctilburymakeup; @joycebonelli; @roseshock"
+title: "7 Impressive Makeup Artists to Follow on Instagram"
+description: "As a makeup artist, I love finding makeup artists to follow on Instagram, since it’s my favorite social media site by far!"
 url: "https://makeup.allwomenstalk.com/impressive-makeup-artists-to-follow-on-instagram/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Impressive Makeup Artists to Follow on Instagram ...
+# 7 Impressive Makeup Artists to Follow on Instagram
 
 As a makeup artist, I love finding makeup artists to follow on Instagram, since it’s my favorite social media site by far! I love looking at other artists' makeup work and getting inspiration for my own day to day looks. From big time celebrity makeup artists to lesser-known talented artists, I’ve compiled a list of my favorite makeup artists to follow on Instagram. And while you’re at it, follow me @makeupbymikala (shameless plug!) on Instagram for more beauty inspiration!
 
@@ -56,18 +56,18 @@ I regularly check each of these Instagram profiles to get ideas to keep my makeu
 
 ## Related Posts
 
-- [eye makeup for dark hair](https://makeup.allwomenstalk.com/amazing-tips-for-women-with-dark-hair/)
-- [where can i get lash extensions](https://beauty.allwomenstalk.com/tips-for-protecting-your-eyelashes-from-damage/)
-- [how do you apply make up](https://makeup.allwomenstalk.com/easy-to-apply-make-up-items-you-can-use-your-fingertips-for/)
-- [makeup mistakes that age you](https://makeup.allwomenstalk.com/makeup-mistakes-that-make-you-look-older-2/)
+- [makeup artist for hire](https://wedding.allwomenstalk.com/reasons-to-hire-a-makeup-artist-for-your-wedding-day/)
 - [primer to minimize pores](https://makeup.allwomenstalk.com/makeup-primers-that-minimize-pores-and-make-you-look-younger/)
+- [where can i get lash extensions](https://beauty.allwomenstalk.com/tips-for-protecting-your-eyelashes-from-damage/)
+- [paris le stylo eye emerald conquest](https://makeup.allwomenstalk.com/terrible-eye-makeup-mistakes-you-may-be-making/)
+- [what makes eyelashes long](https://makeup.allwomenstalk.com/tricks-to-make-your-eyelashes-look-longer-and-fuller/)
+- [eye makeup for dark hair](https://makeup.allwomenstalk.com/amazing-tips-for-women-with-dark-hair/)
 - [exact eyelights](https://makeup.allwomenstalk.com/ways-to-transition-your-makeup-from-winter-to-spring/)
 - [beauty products blog](https://beauty.allwomenstalk.com/ways-to-get-free-makeup-by-beauty-blogging/)
-- [what makes eyelashes long](https://makeup.allwomenstalk.com/tricks-to-make-your-eyelashes-look-longer-and-fuller/)
-- [paris le stylo eye emerald conquest](https://makeup.allwomenstalk.com/terrible-eye-makeup-mistakes-you-may-be-making/)
-- [makeup artist for hire](https://wedding.allwomenstalk.com/reasons-to-hire-a-makeup-artist-for-your-wedding-day/)
-- [7 Tips on Finding a Great Makeup Artist for Your W...](https://wedding.allwomenstalk.com/7-tips-on-finding-a-great-makeup-artist-for-your-wedding/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [makeup mistakes that age you](https://makeup.allwomenstalk.com/makeup-mistakes-that-make-you-look-older-2/)
+- [how do you apply make up](https://makeup.allwomenstalk.com/easy-to-apply-make-up-items-you-can-use-your-fingertips-for/)
+- [7 Tips on Finding a Great Makeup Artist for Your Wedding](https://wedding.allwomenstalk.com/7-tips-on-finding-a-great-makeup-artist-for-your-wedding/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
 
 ## Site Information
 

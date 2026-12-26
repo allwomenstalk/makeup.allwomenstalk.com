@@ -1,12 +1,12 @@
 ---
-title: "Makeup How-to: the Perfect Subtle Smokey Eye ..."
-description: "Makeup artist Lauren Cosenza (writer of divaliciousblog.com ) is about to rock your world with this tutorial of how to get a subtle yet statement-making…"
+title: "Makeup How-to: the Perfect Subtle Smokey Eye"
+description: "com ) is about to rock your world with this tutorial of how to get a subtle yet statement-making smokey eye!"
 url: "https://makeup.allwomenstalk.com/makeup-how-to-the-perfect-subtle-smokey-eye/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Makeup How\-to: the Perfect Subtle Smokey Eye ...
+# Makeup How\-to: the Perfect Subtle Smokey Eye
 
 Makeup artist Lauren Cosenza (writer of _divaliciousblog.com_) is about to rock your world with this tutorial of how to get a subtle yet statement-making smokey eye! Here's what you need to know:
 **What you'll need:**
@@ -32,18 +32,18 @@ Where would you wear this beautiful subtle [smokey eye look](https://makeup.allw
 
 ## Related Posts
 
-- [wine red eyeshadow](https://makeup.allwomenstalk.com/ideas-for-a-fall-makeup-look/)
-- [what hides dark circles under eyes](https://makeup.allwomenstalk.com/ways-to-conceal-those-annoying-dark-circles/)
-- [make up artist to the stars](https://makeup.allwomenstalk.com/awesome-make-up-artists-to-the-stars/)
-- [brow envy too faced](https://makeup.allwomenstalk.com/steps-to-fill-in-thin-brows/)
-- [edge makeup](https://makeup.allwomenstalk.com/use-these-easy-makeup-tips-to-edge-up-your-look-this-fall/)
 - [make your eyes sparkle](https://makeup.allwomenstalk.com/best-glitter-eye-shadows-to-make-your-eyes-sparkle/)
+- [what hides dark circles under eyes](https://makeup.allwomenstalk.com/ways-to-conceal-those-annoying-dark-circles/)
 - [minion sminkning](https://makeup.allwomenstalk.com/makeup-artist-brings-animated-characters-to-life-on-her-face/)
+- [edge makeup](https://makeup.allwomenstalk.com/use-these-easy-makeup-tips-to-edge-up-your-look-this-fall/)
+- [brow envy too faced](https://makeup.allwomenstalk.com/steps-to-fill-in-thin-brows/)
 - [loreal color le stylo smoky eye vegas](https://makeup.allwomenstalk.com/step-up-your-smokey-eye-game-with-celeb-inspo/)
-- [loreal color riche stylo shadow paradise](https://makeup.allwomenstalk.com/makeup-tricks-to-make-your-eyes-look-beautifully-bright/)
 - [loreal color riche le stylo shadow eternal blue](https://makeup.allwomenstalk.com/should-your-makeup-match-your-outfit/)
-- [Eye Makeup Tips: 7 Ways to Play up Your Eyes ...](https://makeup.allwomenstalk.com/eye-makeup-tips-7-ways-to-play-up-your-eyes/)
-- [10 Tips on How to Apply Eye Makeup ...](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
+- [wine red eyeshadow](https://makeup.allwomenstalk.com/ideas-for-a-fall-makeup-look/)
+- [loreal color riche stylo shadow paradise](https://makeup.allwomenstalk.com/makeup-tricks-to-make-your-eyes-look-beautifully-bright/)
+- [make up artist to the stars](https://makeup.allwomenstalk.com/awesome-make-up-artists-to-the-stars/)
+- [Eye Makeup Tips: 7 Ways to Play up Your Eyes](https://makeup.allwomenstalk.com/eye-makeup-tips-7-ways-to-play-up-your-eyes/)
+- [10 Tips on How to Apply Eye Makeup](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
 
 ## Site Information
 

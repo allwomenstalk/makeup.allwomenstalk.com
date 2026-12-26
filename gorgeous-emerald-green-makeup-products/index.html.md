@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Emerald Green Makeup Products ..."
-description: "Lime Crime Serpentina Lipstick; Lime Crime Carousel Gloss in Hollygram; Make up for Ever Green Smoky Lash Mascara"
+title: "7 Gorgeous Emerald Green Makeup Products"
+description: "Emerald Green Makeup may not be an obvious choice to most people, but since it's the 2013 Pantone Color of the Year, now is the perfect time to give it a…"
 url: "https://makeup.allwomenstalk.com/gorgeous-emerald-green-makeup-products/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Gorgeous Emerald Green Makeup Products ...
+# 7 Gorgeous Emerald Green Makeup Products
 
 Emerald Green Makeup may not be an obvious choice to most people, but since it's the 2013 Pantone Color of the Year, now is the perfect time to give it a try! Some of these emerald green makeup products are a little more daring than most, while others can be worn elegantly and understated. Emerald green looks gorgeous on all skin tones, and is easy to wear. If you've never tried emerald green makeup, I promise you won't regret it!
 
@@ -56,18 +56,18 @@ Have fun with this year's emerald trend by trying out emerald green makeup produ
 
 ## Related Posts
 
+- [gym beauty essentials](https://beauty.allwomenstalk.com/amazing-beauty-products-for-the-gym/)
+- [best chrome eyeshadow](https://makeup.allwomenstalk.com/amazing-metallic-eye-shadows/)
 - [whimsy makeup kit](https://makeup.allwomenstalk.com/whimsical-themed-beauty-products-youve-got-to-see/)
-- [beauty essentials list](https://beauty.allwomenstalk.com/beauty-essentials-for-clubbing/)
+- [good makeup bags](https://makeup.allwomenstalk.com/best-makeup-bags-to-glam-up-your-beauty-cabinet/)
 - [organic drugstore makeup](https://makeup.allwomenstalk.com/pros-cons-of-drugstore-makeup/)
 - [gluten-free beauty products](https://makeup.allwomenstalk.com/glorious-gluten-free-cosmetics-companies/)
-- [different makeup brushes](https://makeup.allwomenstalk.com/makeup-brushes-and-tools-finally-explained/)
-- [best chrome eyeshadow](https://makeup.allwomenstalk.com/amazing-metallic-eye-shadows/)
-- [caveman makeup ideas](https://makeup.allwomenstalk.com/makeup-products-to-avoid-this-year/)
-- [good makeup bags](https://makeup.allwomenstalk.com/best-makeup-bags-to-glam-up-your-beauty-cabinet/)
+- [beauty essentials list](https://beauty.allwomenstalk.com/beauty-essentials-for-clubbing/)
 - [neutrogena complaints](https://makeup.allwomenstalk.com/reasons-i-love-neutrogena-makeup/)
-- [gym beauty essentials](https://beauty.allwomenstalk.com/amazing-beauty-products-for-the-gym/)
-- [8 Essential Makeup Accessories ...](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
-- [A Top 5 Makeup Picks ...](https://allwomenstalk.com/a-top-5-makeup-picks/)
+- [caveman makeup ideas](https://makeup.allwomenstalk.com/makeup-products-to-avoid-this-year/)
+- [different makeup brushes](https://makeup.allwomenstalk.com/makeup-brushes-and-tools-finally-explained/)
+- [8 Essential Makeup Accessories](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
+- [A Top 5 Makeup Picks](https://allwomenstalk.com/a-top-5-makeup-picks/)
 
 ## Site Information
 

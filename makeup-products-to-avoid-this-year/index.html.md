@@ -1,12 +1,12 @@
 ---
-title: "9 Makeup Products to Avoid This Year ..."
-description: "Full Coverage Foundation; Bronzer; Frosted Lipsticks; Liquid Liner; Neutral Shimmers"
+title: "9 Makeup Products to Avoid This Year"
+description: "When it comes to beauty trends, there are a few makeup products to avoid this year."
 url: "https://makeup.allwomenstalk.com/makeup-products-to-avoid-this-year/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Makeup Products to Avoid This Year ...
+# 9 Makeup Products to Avoid This Year
 
 When it comes to beauty trends, there are a few makeup products to avoid this year. Just like clothes and accessories, makeup tends to follow clear trends as well. One year we’ll all be trying to recreate dramatic makeup looks and the next it’ll be all about super natural finishes. Spring clean your beauty cabinet and take a look at a few makeup products to avoid this year.
 
@@ -72,14 +72,14 @@ These are just some examples of makeup products to avoid this year and what to r
 - [best and cheap eyeshadow palette](https://makeup.allwomenstalk.com/best-budget-friendly-makeup-palettes/)
 - [best products to remove makeup](https://skincare.allwomenstalk.com/best-makeup-removing-products/)
 - [elf blotting paper](https://makeup.allwomenstalk.com/emergency-makeup-products-to-have-in-your-purse/)
-- [list of beauty tools](https://makeup.allwomenstalk.com/incredible-makeup-and-beauty-tools-finally-explained/)
 - [paris color eye primped](https://makeup.allwomenstalk.com/cute-eye-shadow-palettes/)
 - [awsom beauty cream](https://beauty.allwomenstalk.com/awesome-websites-to-buy-beauty-products-from/)
-- [loreal color stylo shadow and brilliant](https://makeup.allwomenstalk.com/bold-and-bright-beauty-products-to-try-now/)
 - [garnier length and strength](https://beauty.allwomenstalk.com/cheap-beauty-products-to-check-out/)
+- [list of beauty tools](https://makeup.allwomenstalk.com/incredible-makeup-and-beauty-tools-finally-explained/)
+- [loreal color stylo shadow and brilliant](https://makeup.allwomenstalk.com/bold-and-bright-beauty-products-to-try-now/)
 - [what's illuminator for makeup](https://makeup.allwomenstalk.com/lovely-skin-illuminators-that-give-you-a-sexy-glow/)
-- [7 Beauty Products I Totally Hated ...](https://makeup.allwomenstalk.com/beauty-products-i-totally-hated/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [7 Beauty Products I Totally Hated](https://makeup.allwomenstalk.com/beauty-products-i-totally-hated/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
 
 ## Site Information
 

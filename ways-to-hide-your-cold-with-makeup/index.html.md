@@ -1,12 +1,12 @@
 ---
-title: "The Right Makeup Application Can Hide That Icky Cold ..."
-description: "Exfoliate; Foundation; Concealer; Blush; Lip Balm"
+title: "The Right Makeup Application Can Hide That Icky Cold"
+description: "Ugg, nothing’s worse than getting ready for a holiday party and trying to find ways to hide your cold with makeup. But, all is not lost!"
 url: "https://makeup.allwomenstalk.com/ways-to-hide-your-cold-with-makeup/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# The Right Makeup Application Can Hide That Icky Cold ...
+# The Right Makeup Application Can Hide That Icky Cold
 
 Ugg, nothing’s worse than getting ready for a holiday party and trying to find ways to hide your cold with makeup. But, all is not lost! Thank goodness for the magic of makeup and a few good tips! So before you decline that holiday party and stay home with a box of tissues, here are seven ways to hide your cold with makeup.
 
@@ -56,18 +56,18 @@ Being sick sucks but thankfully you don’t have to look as bad as you feel! Mak
 
 ## Related Posts
 
-- [tips for make up](https://makeup.allwomenstalk.com/tips-for-getting-the-most-out-of-your-make-up-brushes/)
-- [free makeup](https://makeup.allwomenstalk.com/easy-ways-to-get-free-makeup/)
-- [close set eyes makeup](https://makeup.allwomenstalk.com/makeup-infographics-for-a-library-of-awesome-tips/)
+- [yellow and black eyeshadow looks](https://makeup.allwomenstalk.com/daring-eye-makeup-looks-to-try-in/)
+- [photogenic makeup](https://makeup.allwomenstalk.com/easy-tricks-for-photo-friendly-makeup/)
 - [alicia buckle lipstick](https://makeup.allwomenstalk.com/makeup-tricks-to-fake-a-good-nights-sleep/)
+- [free makeup](https://makeup.allwomenstalk.com/easy-ways-to-get-free-makeup/)
+- [tips for make up](https://makeup.allwomenstalk.com/tips-for-getting-the-most-out-of-your-make-up-brushes/)
+- [how many layers of mascara](https://makeup.allwomenstalk.com/mascara-mistakes-you-might-be-making/)
+- [easy valentine's day makeup](https://makeup.allwomenstalk.com/undeniably-gorgeous-makeup-tutorials-for-valentines-day/)
 - [how to make face appear thinner](https://makeup.allwomenstalk.com/makeup-tricks-to-make-your-face-look-thinner/)
 - [paris riche le stylo eye shadow primped and](https://makeup.allwomenstalk.com/eyeshadow-tricks-that-every-girl-should-know/)
-- [photogenic makeup](https://makeup.allwomenstalk.com/easy-tricks-for-photo-friendly-makeup/)
-- [easy valentine's day makeup](https://makeup.allwomenstalk.com/undeniably-gorgeous-makeup-tutorials-for-valentines-day/)
-- [yellow and black eyeshadow looks](https://makeup.allwomenstalk.com/daring-eye-makeup-looks-to-try-in/)
-- [how many layers of mascara](https://makeup.allwomenstalk.com/mascara-mistakes-you-might-be-making/)
-- [7 Quick Make-up Fixes for a Tired Face ...](https://makeup.allwomenstalk.com/7-quick-make-up-fixes-for-a-tired-face/)
-- [10 Top Tips for Applying Quick Makeup ...](https://beauty.allwomenstalk.com/top-tips-for-applying-quick-makeup/)
+- [close set eyes makeup](https://makeup.allwomenstalk.com/makeup-infographics-for-a-library-of-awesome-tips/)
+- [7 Quick Make-up Fixes for a Tired Face](https://makeup.allwomenstalk.com/7-quick-make-up-fixes-for-a-tired-face/)
+- [10 Top Tips for Applying Quick Makeup](https://beauty.allwomenstalk.com/top-tips-for-applying-quick-makeup/)
 
 ## Site Information
 

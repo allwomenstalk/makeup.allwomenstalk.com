@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Fake a Tan ..."
-description: "Benefit Sun Beam; NARS the Multiple; Josie Maran Bronzing Argan Oil; Stila Stay All Day 10-in-1 HD Bronzing Beauty Balm; LORAC TANtalizer Baked Bronzer"
+title: "7 Ways to Fake a Tan"
+description: "We know, we know: an actual tan is unhealthy, but until trends catch up to health, we all still want to look tan, so I’ve stuffed my makeup bag with…"
 url: "https://makeup.allwomenstalk.com/ways-to-fake-a-tan/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Ways to Fake a Tan ...
+# 7 Ways to Fake a Tan
 
 We know, we know: an actual tan is unhealthy, but until trends catch up to health, we all still want to look tan, so I’ve stuffed my makeup bag with glorious ways to fake a tan. Alongside my eyeliners and mascaras and lippies, I have an arsenal of bronzers and other ways to fake a tan that look so good, I can slather myself in SPF and still be on-trend. Want a run-down on all my fave fake tan products? Keep reading…
 
@@ -56,18 +56,18 @@ With so many skin-friendly ways to fake a tan, why risk wrinkles, sun spots, or 
 
 ## Related Posts
 
-- [7 Ways to Get Healthier Skin ...](https://beauty.allwomenstalk.com/ways-to-get-healthier-skin/)
-- [9 Essentials for Your Evening Skin Care Routine .....](https://skincare.allwomenstalk.com/essentials-for-your-evening-skin-care-routine/)
-- [8 Tips on Getting Rid of Acne Fast ...](https://beauty.allwomenstalk.com/tips-on-getting-rid-of-acne-fast/)
+- [7 Helpful Tips for Dealing with Keratosis Pilaris](https://skincare.allwomenstalk.com/helpful-tips-for-dealing-with-keratosis-pilaris/)
+- [7 Spectacular Ways to Deal with Stretch Marks](https://skincare.allwomenstalk.com/spectacular-ways-to-deal-with-stretch-marks/)
+- [9 Essentials for Your Evening Skin Care Routine](https://skincare.allwomenstalk.com/essentials-for-your-evening-skin-care-routine/)
+- [8 Ways to Reduce Signs of Stress on Your Skin](https://skincare.allwomenstalk.com/ways-to-reduce-signs-of-stress-on-your-skin/)
+- [7 Stupendous Skin Care Tips for Dry Skin](https://skincare.allwomenstalk.com/stupendous-skin-care-tips-for-dry-skin/)
 - [full body care tips](https://skincare.allwomenstalk.com/fantastic-full-body-skin-care-tips-youll-love/)
-- [7 Spectacular Ways to Deal with Stretch Marks ...](https://skincare.allwomenstalk.com/spectacular-ways-to-deal-with-stretch-marks/)
-- [8 Ways to Reduce Signs of Stress on Your Skin ...](https://skincare.allwomenstalk.com/ways-to-reduce-signs-of-stress-on-your-skin/)
+- [7 Ways to Get Healthier Skin](https://beauty.allwomenstalk.com/ways-to-get-healthier-skin/)
 - [cetaphyll](https://beauty.allwomenstalk.com/easy-ways-to-treat-acne-scars/)
-- [7 Stupendous Skin Care Tips for Dry Skin ...](https://skincare.allwomenstalk.com/stupendous-skin-care-tips-for-dry-skin/)
-- [7 Helpful Tips for Dealing with Keratosis Pilaris ...](https://skincare.allwomenstalk.com/helpful-tips-for-dealing-with-keratosis-pilaris/)
-- [7 Skin Care Tips for Your Period ...](https://skincare.allwomenstalk.com/skin-care-tips-for-your-period/)
-- [7 Ways to Get Your Skin Ready for Spring ...](https://skincare.allwomenstalk.com/7-ways-to-get-your-skin-ready-for-spring/)
-- [7 Ways to Get a Safe Summer Glow ...](https://skincare.allwomenstalk.com/ways-to-get-a-safe-summer-glow/)
+- [8 Tips on Getting Rid of Acne Fast](https://beauty.allwomenstalk.com/tips-on-getting-rid-of-acne-fast/)
+- [7 Skin Care Tips for Your Period](https://skincare.allwomenstalk.com/skin-care-tips-for-your-period/)
+- [7 Ways to Get Your Skin Ready for Spring](https://skincare.allwomenstalk.com/7-ways-to-get-your-skin-ready-for-spring/)
+- [7 Ways to Get a Safe Summer Glow](https://skincare.allwomenstalk.com/ways-to-get-a-safe-summer-glow/)
 
 ## Site Information
 

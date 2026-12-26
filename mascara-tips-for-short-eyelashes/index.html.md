@@ -1,12 +1,12 @@
 ---
-title: "8 Mascara Tips for Short Eyelashes ..."
-description: "Use an Eyelash Curler; Lengthening Mascara; Double-up on Mascara; Volumizing Mascara; Brush Your Eyelashes"
+title: "8 Mascara Tips for Short Eyelashes"
+description: "Mascara tips have become something of an obsession for me over the years."
 url: "https://makeup.allwomenstalk.com/mascara-tips-for-short-eyelashes/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Mascara Tips for Short Eyelashes ...
+# 8 Mascara Tips for Short Eyelashes
 
 **Mascara tips** have become something of an obsession for me over the years. Growing up with _short eyelashes_, I've spent what feels like eons tinkering with different types of **mascara**, brushes, and techniques. I felt like a classic fairy tale character, only instead of Princess and the Pea, it was Princess and the Mascara Wand. In the pursuit of that elusive "wow" factor for my lashes, I've amassed a treasure trove of insider knowledge that I'm excited to share with all you fabulous people out there struggling with the same dilemma.
 
@@ -56,22 +56,20 @@ Finally ladies, remember when I said that the mascara brush matters? Well, a den
 
 There you have it girls! My top 8 mascara tips for short eyelashes that will absolutely help lengthen! What are some of your favorite mascara tips for short eyelashes? Any to share?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/33292043/via/sinsandpills)
-
 ## Related Posts
 
-- [oval shape face makeup](https://makeup.allwomenstalk.com/marvelous-makeup-tips-for-oval-faces/)
-- [cool eyeliner ideas](https://makeup.allwomenstalk.com/eyeliner-tips-for-teenagers/)
-- [women hazel eyes](https://makeup.allwomenstalk.com/fab-makeup-tricks-for-hazel-eyes/)
 - [how to make yourself look younger with makeup](https://makeup.allwomenstalk.com/fabulous-makeup-tips-to-make-you-look-younger/)
+- [oval shape face makeup](https://makeup.allwomenstalk.com/marvelous-makeup-tips-for-oval-faces/)
+- [makeup during chemo](https://makeup.allwomenstalk.com/great-make-up-tips-for-ladies-undergoing-chemo/)
+- [cool eyeliner ideas](https://makeup.allwomenstalk.com/eyeliner-tips-for-teenagers/)
+- [lady gaga eye liner](https://makeup.allwomenstalk.com/makeup-tips-from-celebrity-icons/)
+- [women hazel eyes](https://makeup.allwomenstalk.com/fab-makeup-tricks-for-hazel-eyes/)
 - [how to countor](https://makeup.allwomenstalk.com/marvelous-tips-on-how-to-contour-your-face/)
 - [old makeup](https://makeup.allwomenstalk.com/great-uses-for-old-makeup/)
 - [how to organize your makeup](https://beauty.allwomenstalk.com/easy-ways-to-organize-your-makeup/)
-- [lady gaga eye liner](https://makeup.allwomenstalk.com/makeup-tips-from-celebrity-icons/)
 - [beauty tips for beginners](https://makeup.allwomenstalk.com/makeup-tips-for-beginners/)
-- [makeup during chemo](https://makeup.allwomenstalk.com/great-make-up-tips-for-ladies-undergoing-chemo/)
-- [7 Tips for Success with False Eyelashes ...](https://makeup.allwomenstalk.com/tips-for-success-with-false-eyelashes/)
-- [7 Mascara Tips: How to Apply Mascara ...](https://allwomenstalk.com/7-rules-of-applying-mascara-the-right-way/)
+- [7 Tips for Success with False Eyelashes](https://makeup.allwomenstalk.com/tips-for-success-with-false-eyelashes/)
+- [7 Mascara Tips: How to Apply Mascara](https://allwomenstalk.com/7-rules-of-applying-mascara-the-right-way/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Vintage Makeup Looks for Women with Old Souls ..."
-description: "Well Hello Sailer Makeup Look; Marilyn Monroe Makeup Look; Pin up Makeup; Vintage Glam Party Makeup; 40s Pinup Hair and Makeup"
+title: "7 Vintage Makeup Looks for Women with Old Souls"
+description: "Do you feel like you're an old woman trapped in a young woman's body?"
 url: "https://makeup.allwomenstalk.com/vintage-makeup-looks-for-women-with-old-souls/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2023-12-03"
 ---
 
-# 7 Vintage Makeup Looks for Women with Old Souls ...
+# 7 Vintage Makeup Looks for Women with Old Souls
 
 Do you feel like you're an old woman trapped in a young woman's body? Then you don't have to wear your makeup the way that all of your peers are wearing it. Instead, you can recreate looks that were popular back in the day. Here are a few vintage makeup looks for women with old souls:
 
@@ -42,18 +42,18 @@ These makeup tutorials are perfect for women with old souls, because they'll mak
 
 ## Related Posts
 
-- [young girls make up](https://makeup.allwomenstalk.com/makeup-tips-for-women-with-resting-bitch-face/)
 - [clumsy eyes](https://makeup.allwomenstalk.com/great-makeup-techniques-for-clumsy-girls/)
+- [young girls make up](https://makeup.allwomenstalk.com/makeup-tips-for-women-with-resting-bitch-face/)
+- [tumblr beauties](https://makeup.allwomenstalk.com/7-makeup-tutorials-for-women-who-love-tumblr/)
+- [deepset eye](https://makeup.allwomenstalk.com/every-woman-with-deep-set-eyes-should-watch-these-eyeshadow-tutorials/)
+- [wide eye girls](https://makeup.allwomenstalk.com/the-best-makeup-tutorials-for-girls-with-wide-set-eyes/)
+- [pear face haircut](https://beauty.allwomenstalk.com/face-shapes-and-their-typical-characteristics-for-curious-girls/)
 - [fair skin dark hair](https://beauty.allwomenstalk.com/how-to-avoid-looking-washed-out-for-girls-with-super-pale-skin/)
 - [frinkles](https://makeup.allwomenstalk.com/lightweight-makeup-looks-thatll-let-your-freckles-shine/)
-- [deepset eye](https://makeup.allwomenstalk.com/every-woman-with-deep-set-eyes-should-watch-these-eyeshadow-tutorials/)
-- [pear face haircut](https://beauty.allwomenstalk.com/face-shapes-and-their-typical-characteristics-for-curious-girls/)
-- [wide eye girls](https://makeup.allwomenstalk.com/the-best-makeup-tutorials-for-girls-with-wide-set-eyes/)
-- [tumblr beauties](https://makeup.allwomenstalk.com/7-makeup-tutorials-for-women-who-love-tumblr/)
-- [sainte makeup](https://makeup.allwomenstalk.com/watch-a-makeup-artist-turn-herself-into-a-real-work-of-art/)
 - [vivien leigh eyebrows](https://makeup.allwomenstalk.com/this-17-year-old-makeup-artist-can-become-anyone-she-wants/)
-- [7 '70s Makeup Looks ...](https://makeup.allwomenstalk.com/7-70s-makeup-looks/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [sainte makeup](https://makeup.allwomenstalk.com/watch-a-makeup-artist-turn-herself-into-a-real-work-of-art/)
+- [7 '70s Makeup Looks](https://makeup.allwomenstalk.com/7-70s-makeup-looks/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
 
 ## Site Information
 

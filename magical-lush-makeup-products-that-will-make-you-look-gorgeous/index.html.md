@@ -1,12 +1,12 @@
 ---
-title: "7 Magical LUSH Makeup Products That Will Make You Look Gorgeous ..."
-description: "Feeling Younger Skin Tint; Eyes Right; Charisma Skin Tint; Happiness; Emotional Brilliance"
+title: "7 Magical LUSH Makeup Products That Will Make You Look Gorgeous"
+description: "By special reader request, we bring you LUSH makeup products that will have you cleaning out your cosmetic bag so you can do a total revamp!"
 url: "https://makeup.allwomenstalk.com/magical-lush-makeup-products-that-will-make-you-look-gorgeous/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Magical LUSH Makeup Products That Will Make You Look Gorgeous ...
+# 7 Magical LUSH Makeup Products That Will Make You Look Gorgeous
 
 By special reader request, we bring you LUSH makeup products that will have you cleaning out your cosmetic bag so you can do a total revamp! If you only visit LUSH for bath or skincare products, get ready to have your mind blown. This natural hotspot has a wealth of makeup products as well, and they won't do a number on your skin the way other brands can. Especially wonderful for sensitive skin, there's something for every skin type, tone, and sensitivity, so check out these LUSH makeup products and find your next big favorite!
 
@@ -58,16 +58,16 @@ Keep in mind, again, LUSH has makeup in every palette for every palette. Their f
 
 - [cosmetics for girl](https://makeup.allwomenstalk.com/best-makeup-products-for-teens/)
 - [drugstore foundation](https://makeup.allwomenstalk.com/dynamite-drugstore-foundations-to-check-out/)
-- [best mascara for thickness and volume](https://makeup.allwomenstalk.com/best-mascaras-under-20-thatll-leave-your-lashes-looking-fantastic/)
-- [what is bronze skin tone](https://makeup.allwomenstalk.com/cosmetics-that-look-good-on-every-skin-tone-and-colour/)
-- [paris color stylo shadow golden emerald](https://makeup.allwomenstalk.com/gorgeous-green-makeup-products-to-pick-up-now/)
-- [blush drug store](https://makeup.allwomenstalk.com/best-drugstore-blushes-that-wont-break-the-bank/)
 - [bargain make up](https://beauty.allwomenstalk.com/new-bargain-beauty-buys-to-snag-now/)
 - [best drugstore bronzers uk](https://makeup.allwomenstalk.com/decadent-drugstore-bronzers-that-will-change-your-life/)
-- [non toxic waterproof mascara](https://makeup.allwomenstalk.com/non-toxic-mascaras-your-lashes-will-love/)
+- [what is bronze skin tone](https://makeup.allwomenstalk.com/cosmetics-that-look-good-on-every-skin-tone-and-colour/)
+- [best mascara for thickness and volume](https://makeup.allwomenstalk.com/best-mascaras-under-20-thatll-leave-your-lashes-looking-fantastic/)
 - [essential beauty products for every girl](https://beauty.allwomenstalk.com/beauty-items-every-girl-needs-in-her-makeup-bag/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [blush drug store](https://makeup.allwomenstalk.com/best-drugstore-blushes-that-wont-break-the-bank/)
+- [paris color stylo shadow golden emerald](https://makeup.allwomenstalk.com/gorgeous-green-makeup-products-to-pick-up-now/)
+- [non toxic waterproof mascara](https://makeup.allwomenstalk.com/non-toxic-mascaras-your-lashes-will-love/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
 
 ## Site Information
 

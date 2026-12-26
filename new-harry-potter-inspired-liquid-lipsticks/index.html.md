@@ -1,12 +1,12 @@
 ---
-title: "12 New Harry Potter Inspired Liquid Lipsticks ..."
-description: "NAGINI (KOMODO); SIRIUS (Deadly Nightshade); SPELLBOUND; RAVENS CLAW (Raven); BELLATRIX (Bella Donna)"
+title: "12 New Harry Potter Inspired Liquid Lipsticks"
+description: "Calling all Muggles, Pure-Bloods, Wizards, Witches and Merpeople! I have some news for my Harry Potter fans!"
 url: "https://makeup.allwomenstalk.com/new-harry-potter-inspired-liquid-lipsticks/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 12 New Harry Potter Inspired Liquid Lipsticks ...
+# 12 New Harry Potter Inspired Liquid Lipsticks
 
 Calling all Muggles, Pure-Bloods, Wizards, Witches and Merpeople! I have some news for my Harry Potter fans! LA Splash cosmetics just came out with a line of liquid lipsticks! Say what?! Yes, you read that right! The best part? You don't have to travel through Platform 9 3/4 or go down to the Leaky Cauldron to Diagon Alley to get this magical potion! Though some names have been changed, you can get all 12 of these Harry Potter inspired colors through LA Splash! Check it out!
 
@@ -52,18 +52,18 @@ Aren't these colors just magical? Which would you use to conjure the most wicked
 
 ## Related Posts
 
-- [lipstick that stays on lips](https://makeup.allwomenstalk.com/lipsticks-that-wont-get-all-over-him-when-you-kiss/)
-- [how to do lipstick](https://makeup.allwomenstalk.com/makeup-tutorials-for-ladies-with-small-lips/)
-- [unscented lipstick](https://makeup.allwomenstalk.com/lip-products-for-women-who-hate-lipstick/)
-- [lip beauty tips](https://makeup.allwomenstalk.com/makeup-tips-that-beat-lip-injections/)
-- [do lip oils work](https://beauty.allwomenstalk.com/all-you-need-to-know-about-lip-oils/)
-- [rosebud strawberry lip balm and moisturizer](https://makeup.allwomenstalk.com/the-best-lip-products-to-moisturize-your-pout/)
-- [herbivore lip balm](https://beauty.allwomenstalk.com/lip-balms-thatll-give-you-a-pretty-pout/)
 - [smashbox](https://makeup.allwomenstalk.com/hottest-lip-colors-for-fall/)
+- [how to do lipstick](https://makeup.allwomenstalk.com/makeup-tutorials-for-ladies-with-small-lips/)
+- [lipstick that stays on lips](https://makeup.allwomenstalk.com/lipsticks-that-wont-get-all-over-him-when-you-kiss/)
 - [basic lipstick colors to have](https://makeup.allwomenstalk.com/lipstick-for-beginners/)
+- [rosebud strawberry lip balm and moisturizer](https://makeup.allwomenstalk.com/the-best-lip-products-to-moisturize-your-pout/)
+- [lip beauty tips](https://makeup.allwomenstalk.com/makeup-tips-that-beat-lip-injections/)
+- [herbivore lip balm](https://beauty.allwomenstalk.com/lip-balms-thatll-give-you-a-pretty-pout/)
+- [unscented lipstick](https://makeup.allwomenstalk.com/lip-products-for-women-who-hate-lipstick/)
 - [lime lips scream](https://makeup.allwomenstalk.com/long-wear-lip-colors-that-wont-disappoint-or-disappear/)
-- [7 Fruity Lip Glosses ...](https://makeup.allwomenstalk.com/fruity-lip-glosses/)
-- [8 Exquisitely Lovely Must-Have Lip-Colors ...](https://beauty.allwomenstalk.com/exquisitely-lovely-must-have-lip-colors/)
+- [do lip oils work](https://beauty.allwomenstalk.com/all-you-need-to-know-about-lip-oils/)
+- [7 Fruity Lip Glosses](https://makeup.allwomenstalk.com/fruity-lip-glosses/)
+- [8 Exquisitely Lovely Must-Have Lip-Colors](https://beauty.allwomenstalk.com/exquisitely-lovely-must-have-lip-colors/)
 
 ## Site Information
 

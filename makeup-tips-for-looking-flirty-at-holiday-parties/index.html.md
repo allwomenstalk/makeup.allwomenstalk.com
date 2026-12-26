@@ -1,12 +1,12 @@
 ---
-title: "Makeup Tips for Looking Flirty at Holiday Parties ..."
-description: "Wear Bright Red Lipstick; Try Colored Eyeliner; Give Your Face Some Awesome Glow; Wear a Dark Color of Eye Shadow; Do Black Liner and Black Mascara"
+title: "Makeup Tips for Looking Flirty at Holiday Parties"
+description: "Holiday party season is in full swing, which means you want to look your best at all of them."
 url: "https://makeup.allwomenstalk.com/makeup-tips-for-looking-flirty-at-holiday-parties/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-24"
 ---
 
-# Makeup Tips for Looking Flirty at Holiday Parties ...
+# Makeup Tips for Looking Flirty at Holiday Parties
 
 Holiday party season is in full swing, which means you want to look your best at all of them. Instead of doing the same style for each, why not try something new this year? You can mix and match these ideas or try a different one at each of your soirees. Partying is way more fun when you feel as fabulous as you look. Check out these ideas.
 
@@ -58,16 +58,16 @@ What’s your go-to party look? Do you think you’ll try something new this yea
 
 - [how to draw candy cane](https://makeup.allwomenstalk.com/candy-cane-makeup-tutorials-for-the-holiday-season/)
 - [best tattoo cover up makeup](https://beauty.allwomenstalk.com/how-to-cover-up-your-tattoos-with-makeup/)
-- [estee lalonde tattoo removal](https://makeup.allwomenstalk.com/make-these-new-years-resolutions-with-your-makeup/)
-- [katniss makeup artist](https://makeup.allwomenstalk.com/wait-until-you-see-these-hunger-games-inspired-makeup-tutorials/)
-- [stylo smoky eye blinged](https://lifestyle.allwomenstalk.com/how-to-create-a-cute-cut-crease-with-your-eye-shadow/)
 - [sexiest makeup](https://makeup.allwomenstalk.com/sexy-makeup-infographics-to-get-you-ready-for-holidays/)
-- [christmas makeup](https://makeup.allwomenstalk.com/adorable-makeup-looks-youll-want-to-wear-on-christmas-day/)
-- [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/double-winged-eyeliner-looks-youll-want-to-copy/)
 - [star wars schminke](https://fashion.allwomenstalk.com/sexy-star-wars-inspired-makeup-and-hair-tutorials/)
+- [stylo smoky eye blinged](https://lifestyle.allwomenstalk.com/how-to-create-a-cute-cut-crease-with-your-eye-shadow/)
+- [christmas makeup](https://makeup.allwomenstalk.com/adorable-makeup-looks-youll-want-to-wear-on-christmas-day/)
 - [riche le stylo shadow blue spark](https://makeup.allwomenstalk.com/how-to-apply-eyeshadow-without-making-any-mistakes/)
-- [15 Fast Makeup Tips ...](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
-- [8 Tips for Fabulous Evening Makeup ...](https://makeup.allwomenstalk.com/tips-for-fabulous-evening-makeup/)
+- [katniss makeup artist](https://makeup.allwomenstalk.com/wait-until-you-see-these-hunger-games-inspired-makeup-tutorials/)
+- [estee lalonde tattoo removal](https://makeup.allwomenstalk.com/make-these-new-years-resolutions-with-your-makeup/)
+- [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/double-winged-eyeliner-looks-youll-want-to-copy/)
+- [15 Fast Makeup Tips](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
+- [8 Tips for Fabulous Evening Makeup](https://makeup.allwomenstalk.com/tips-for-fabulous-evening-makeup/)
 
 ## Site Information
 

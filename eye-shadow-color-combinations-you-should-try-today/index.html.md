@@ -1,12 +1,12 @@
 ---
-title: "7 Eye Shadow Color Combinations You Should Try Today ..."
-description: "Navy Blue and Gray; Purple and Brown; Turquoise and Green; Bronze and Peach; Brown and Cream"
+title: "7 Eye Shadow Color Combinations You Should Try Today"
+description: "Fun eye shadow color combinations are, well, fun! It’s always enjoyable to try out different looks and find something new and totally fabulous."
 url: "https://makeup.allwomenstalk.com/eye-shadow-color-combinations-you-should-try-today/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-11-06"
 ---
 
-# 7 Eye Shadow Color Combinations You Should Try Today ...
+# 7 Eye Shadow Color Combinations You Should Try Today
 
 Fun eye shadow color combinations are, well, fun! It’s always enjoyable to try out different looks and find something new and totally fabulous. If you always grab the same color palettes, it might be time to give your look an update. There are so many great eye shadow color combinations and you’re going to love giving them all a spin this week. Let me know how it goes!
 
@@ -56,18 +56,18 @@ What’s your favorite color to wear on your eyelids? On busy mornings, I don’
 
 ## Related Posts
 
-- [loreal le stylo smoky neon](https://makeup.allwomenstalk.com/classic-eye-makeup-looks-that-never-fail-to-impress/)
-- [mary kay yellow concealer](https://makeup.allwomenstalk.com/concealer-mistakes-that-could-be-doing-you-more-harm-than-you-realize/)
-- [makeup for blue clothes](https://makeup.allwomenstalk.com/ways-to-wear-blue-make-up/)
 - [nocturnelle dress](https://makeup.allwomenstalk.com/makeup-no-nos-to-avoid-at-all-costs/)
 - [paris riche le smoky eye shadow eternal sunshine](https://makeup.allwomenstalk.com/ways-to-wear-bold-eye-shadow-this-season/)
 - [paris riche stylo eye and brilliant](https://makeup.allwomenstalk.com/colored-eyeliners-that-will-make-your-eyes-pop/)
 - [how to choose the right makeup](https://makeup.allwomenstalk.com/things-to-consider-when-choosing-make-up-that-will-have-you-looking-fabulous/)
+- [makeup for blue clothes](https://makeup.allwomenstalk.com/ways-to-wear-blue-make-up/)
+- [how to do clean makeup look](https://makeup.allwomenstalk.com/ways-to-get-the-no-makeup-makeup-look/)
+- [mary kay yellow concealer](https://makeup.allwomenstalk.com/concealer-mistakes-that-could-be-doing-you-more-harm-than-you-realize/)
+- [loreal le stylo smoky neon](https://makeup.allwomenstalk.com/classic-eye-makeup-looks-that-never-fail-to-impress/)
 - [easter makeup looks](https://makeup.allwomenstalk.com/ways-to-wear-pastel-makeup-without-looking-like-an-easter-egg/)
 - [how to brighten your eyes](https://beauty.allwomenstalk.com/totally-simple-ways-to-brighten-your-eyes/)
-- [how to do clean makeup look](https://makeup.allwomenstalk.com/ways-to-get-the-no-makeup-makeup-look/)
-- [7 Gorgeous Ways to Wear Eye Shadow ...](https://allwomenstalk.com/7-gorgeous-ways-to-wear-eye-shadow/)
-- [7 Eye Makeup Tips for Your Eye Color ...](https://makeup.allwomenstalk.com/eye-makeup-tips-for-your-eye-color/)
+- [7 Gorgeous Ways to Wear Eye Shadow](https://allwomenstalk.com/7-gorgeous-ways-to-wear-eye-shadow/)
+- [7 Eye Makeup Tips for Your Eye Color](https://makeup.allwomenstalk.com/eye-makeup-tips-for-your-eye-color/)
 
 ## Site Information
 

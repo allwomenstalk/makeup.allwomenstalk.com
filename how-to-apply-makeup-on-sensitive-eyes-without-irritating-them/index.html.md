@@ -1,12 +1,12 @@
 ---
-title: "How to Apply Makeup on Sensitive Eyes without Irritating Them ..."
-description: "Take an Antihistamine; Use Primer; Think about Your Hormones; Don’t Start Mascara at the Root; Natural Products"
+title: "How to Apply Makeup on Sensitive Eyes without Irritating Them"
+description: "You shouldn’t have to avoid makeup because you have sensitive eyes. You know the story."
 url: "https://makeup.allwomenstalk.com/how-to-apply-makeup-on-sensitive-eyes-without-irritating-them/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# How to Apply Makeup on Sensitive Eyes without Irritating Them ...
+# How to Apply Makeup on Sensitive Eyes without Irritating Them
 
 You shouldn’t have to avoid makeup because you have sensitive eyes. You know the story. You apply makeup and your eyes start to stream and itch or you apply it successfully but then after a short time it’s weepy central. With some simple steps however, you can enjoy cosmetics as much as the next girl.
 
@@ -68,18 +68,18 @@ Remember also to be gentle. Don’t aggravate sensitivity or irritation by being
 
 ## Related Posts
 
-- [fair skin dark hair](https://beauty.allwomenstalk.com/how-to-avoid-looking-washed-out-for-girls-with-super-pale-skin/)
+- [makeup tutorials for older women](https://makeup.allwomenstalk.com/vintage-makeup-looks-for-women-with-old-souls/)
+- [clumsy eyes](https://makeup.allwomenstalk.com/great-makeup-techniques-for-clumsy-girls/)
+- [young girls make up](https://makeup.allwomenstalk.com/makeup-tips-for-women-with-resting-bitch-face/)
 - [tumblr beauties](https://makeup.allwomenstalk.com/7-makeup-tutorials-for-women-who-love-tumblr/)
+- [deepset eye](https://makeup.allwomenstalk.com/every-woman-with-deep-set-eyes-should-watch-these-eyeshadow-tutorials/)
+- [wide eye girls](https://makeup.allwomenstalk.com/the-best-makeup-tutorials-for-girls-with-wide-set-eyes/)
 - [pear face haircut](https://beauty.allwomenstalk.com/face-shapes-and-their-typical-characteristics-for-curious-girls/)
+- [fair skin dark hair](https://beauty.allwomenstalk.com/how-to-avoid-looking-washed-out-for-girls-with-super-pale-skin/)
 - [frinkles](https://makeup.allwomenstalk.com/lightweight-makeup-looks-thatll-let-your-freckles-shine/)
 - [vivien leigh eyebrows](https://makeup.allwomenstalk.com/this-17-year-old-makeup-artist-can-become-anyone-she-wants/)
-- [clumsy eyes](https://makeup.allwomenstalk.com/great-makeup-techniques-for-clumsy-girls/)
-- [deepset eye](https://makeup.allwomenstalk.com/every-woman-with-deep-set-eyes-should-watch-these-eyeshadow-tutorials/)
-- [makeup tutorials for older women](https://makeup.allwomenstalk.com/vintage-makeup-looks-for-women-with-old-souls/)
-- [young girls make up](https://makeup.allwomenstalk.com/makeup-tips-for-women-with-resting-bitch-face/)
-- [wide eye girls](https://makeup.allwomenstalk.com/the-best-makeup-tutorials-for-girls-with-wide-set-eyes/)
-- [Excellent Tips for Choosing the Right Makeup Produ...](https://allwomenstalk.com/tips-for-choosing-the-right-makeup-products/)
-- [The Best Makeup Tips for Blue Eyed Girls ...](https://makeup.allwomenstalk.com/the-best-makeup-tips-for-blue-eyed-girls/)
+- [Excellent Tips for Choosing the Right Makeup Products](https://allwomenstalk.com/tips-for-choosing-the-right-makeup-products/)
+- [The Best Makeup Tips for Blue Eyed Girls](https://makeup.allwomenstalk.com/the-best-makeup-tips-for-blue-eyed-girls/)
 
 ## Site Information
 

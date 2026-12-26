@@ -3,7 +3,7 @@ title: "Berry Lips: Raspberry, Cranberry and Blackberry, Three Ways"
 description: "Compare raspberry, cranberry and blackberry lip colors, then try a stain, blurred satin or glossy wash with simple application steps."
 url: "https://makeup.allwomenstalk.com/berry-lips/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-11-15"
 ---
 
 # Berry Lips: Raspberry, Cranberry and Blackberry, Three Ways

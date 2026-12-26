@@ -1,22 +1,22 @@
 ---
-title: "Gorgeous Makeup Looks to Match Your Mood Whenever It Strikes ..."
-description: "#Mood: Outgoing; #Mood: Edgy; #Mood: FlIRTY; #mood: SPARKLING; #Mood: Festival-ready"
+title: "Gorgeous Makeup Looks to Match Your Mood Whenever It Strikes"
+description: "Makeup is a beautiful and creative way to express yourself. co put together a list of makeup to match your mood!"
 url: "https://makeup.allwomenstalk.com/gorgeous-makeup-looks-to-match-your-mood-whenever-it-strikes/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# Gorgeous Makeup Looks to Match Your Mood Whenever It Strikes ...
+# Gorgeous Makeup Looks to Match Your Mood Whenever It Strikes
 
 Makeup is a beautiful and creative way to express yourself. On those days where we have no idea what kind of look to go for, Brit.co put together a list of makeup to match your mood! After all, makeup is all about expressing how you feel, isn't it? Whether you're feeling flirty and date night ready, or bold and edgy, whatever the emotion, here are both day and night makeup looks to match your mood. Get inspired!
 
 ## 1. #Mood: Outgoing
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BTUKdLuF2WF/)
 
 **Daytime Look:** When you’re down to socialize, a playful burst of colorful eyeliner along your lower lashes will break the ice. Reach for trending blue shades of cobalt if you want to be noticed.
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BLEtnsmhFNT/)
 
 **Nighttime Look:** This navy lip slays all on its own, so pair it with natural eyes for your evening look. That way, your enviable pucker takes center-stage to work its magic.
 
@@ -26,7 +26,7 @@ Makeup is a beautiful and creative way to express yourself. On those days where 
 
 **Daytime Look:** The blended lash-line of this ombre smokey eye is straight-up fierce. The nude color palette transitions seamlessly into the evening.
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BLqJstbg9Fk/)
 
 **Nighttime Look:** The low-key vampy vibes of this metallic smokey eye are what we need for our next GNO. The [sultry look](https://makeup.allwomenstalk.com/amazing-sultry-makeup-tips/) emboldens our inner rebel for legendary girl squad shenanigans.
 
@@ -36,7 +36,7 @@ Makeup is a beautiful and creative way to express yourself. On those days where 
 
 **Daytime Look:** Matte, pastel eyeshadow in a popping shade of pink announces to the world that you’re feeling a bit coquettish.
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BR8CCgPhp8w/)
 
 **Nighttime Look:** Once the sun goes down, snag a haute shade of coral to super-charge your “come hither” stare. Blending your shadow all the way up to your brow line takes feminine charm to the next level.
 
@@ -52,58 +52,58 @@ Makeup is a beautiful and creative way to express yourself. On those days where 
 
 ## 5. #Mood: Festival-ready
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BTM7UFQgEMk/)
 
 **Daytime Look:** Nothing flaunts the confidence of a bold, badass babe quite like a showstopping lip. This violet shade with its matching eye makeup just became our new fave festival look.
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BTWrHapB-m6/)
 
 **Nighttime Look:** Once the sun goes down and the sunnies come off, you can finally unveil your inner unicorn. You’ll wow your squad and have the best selfies ever with a rainbow-hued, cat-eye like this one. Meow!
 
 ## 6. #mood: Passionate
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/xCJMpYPGDQ/)
 
 **Daytime Look:** Say it all without speaking a word. This berry-red, bitten-lip with its smokey and burgundy accents is only *just* tame enough for the daytime.
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BDwBuKXqFOp/)
 
 **Nighttime Look:** Come nighttime, our eyes say it all - so drop the bitten lip for a full, matte pucker. It’s time to bring out the falsies and apply a rich ombre eye (that’s better than revenge).
 
 ## 7. #Mood: Playful
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BDcqGMlRREB/)
 
 **Daytime Look:** The daring hue of pink contrasts with powder blue and purple for the type of soft, pastel look that promises vacay-level fun.
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BGK2DhRMySh/)
 
 **Nighttime Look:** For your evening look, don’t be afraid to swap out your matte shadows for vibrant metallics in darker shades. Then add a subtle cat-eye accent FTW.
 
 ## 8. #Mood: Fashion-forward
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/BQTyCGkjioI/)
 
 **Daytime Look:** Give the glossy eye trend a spin with a poppin’ shade like yellow. To score the avant-garde glisten that’s all the rage, top it off with eye gloss, then swoon over your fashionable lids.
 
-![](https:)
+[View on Instagram](https://www.instagram.com/p/6WUdc9wkDN/)
 
 **Nighttime Look:** Turn your yellow shadow into an OTT golden eye that looks “high fashion” from your lids to your brows. Next thing you know, you could be traipsing down the Met Gala red carpet.
 
 ## Related Posts
 
-- [paris riche stylo smoky timeless blue](https://makeup.allwomenstalk.com/tips-to-make-small-eyes-look-bigger/)
-- [flattering sunglasses](https://fashion.allwomenstalk.com/fab-tips-to-finding-the-most-flattering-sunglasses-for-your-face/)
-- [does vaseline actually grow lashes](https://beauty.allwomenstalk.com/ways-to-make-your-eyelashes-grow/)
-- [amazing make up](https://makeup.allwomenstalk.com/how-to-fix-make-up-after-gym/)
-- [tinting eyebrows](https://beauty.allwomenstalk.com/how-to-tint-your-eyebrows/)
-- [paris riche le infinite sky](https://makeup.allwomenstalk.com/fab-makeup-hacks-for-the-lazy-girls-of-the-world/)
-- [buzzfeed mascara](https://makeup.allwomenstalk.com/ways-to-make-your-makeup-look-the-best-it-ever-has/)
 - [makeup sticks](https://makeup.allwomenstalk.com/the-greatest-makeup-sticks-to-give-you-an-easy-and-mess-free-routine/)
-- [riche stylo smoky eye shadow java](https://beauty.allwomenstalk.com/classic-makeup-mistakes-women-need-to-stop-making/)
 - [foratone](https://makeup.allwomenstalk.com/makeup-lies-weve-all-fallen-for-at-one-point-or-another/)
-- [Stop and Read These Makeup Tips to Look Good in An...](https://makeup.allwomenstalk.com/make-up-tips-to-look-good-in-pictures/)
-- [7 Gorgeous Eye Makeup Ideas ...](https://allwomenstalk.com/gorgeous-eye-makeup-ideas/)
+- [riche stylo smoky eye shadow java](https://beauty.allwomenstalk.com/classic-makeup-mistakes-women-need-to-stop-making/)
+- [flattering sunglasses](https://fashion.allwomenstalk.com/fab-tips-to-finding-the-most-flattering-sunglasses-for-your-face/)
+- [amazing make up](https://makeup.allwomenstalk.com/how-to-fix-make-up-after-gym/)
+- [buzzfeed mascara](https://makeup.allwomenstalk.com/ways-to-make-your-makeup-look-the-best-it-ever-has/)
+- [paris riche le infinite sky](https://makeup.allwomenstalk.com/fab-makeup-hacks-for-the-lazy-girls-of-the-world/)
+- [tinting eyebrows](https://beauty.allwomenstalk.com/how-to-tint-your-eyebrows/)
+- [paris riche stylo smoky timeless blue](https://makeup.allwomenstalk.com/tips-to-make-small-eyes-look-bigger/)
+- [does vaseline actually grow lashes](https://beauty.allwomenstalk.com/ways-to-make-your-eyelashes-grow/)
+- [Stop and Read These Makeup Tips to Look Good in Any Pictures](https://makeup.allwomenstalk.com/make-up-tips-to-look-good-in-pictures/)
+- [7 Gorgeous Eye Makeup Ideas](https://allwomenstalk.com/gorgeous-eye-makeup-ideas/)
 
 ## Site Information
 

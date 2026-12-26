@@ -1,12 +1,12 @@
 ---
-title: "8 Clever Makeup Tips for College Girls ..."
-description: "Exfoliate Skin; Use a Good Moisturizer; Mineral Foundation; Creamy Colored Eye Shadow; Contour"
+title: "8 Clever Makeup Tips for College Girls"
+description: "Being in college can be a super fun time – but what makeup tips for college girls are out there to really cut your time in the bathroom yet still make…"
 url: "https://makeup.allwomenstalk.com/clever-makeup-tips-for-college-girls/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2013-01-31"
 ---
 
-# 8 Clever Makeup Tips for College Girls ...
+# 8 Clever Makeup Tips for College Girls
 
 Being in college can be a super fun time – but what makeup tips for college girls are out there to really cut your time in the bathroom yet still make you look beautiful? I've got 'em, girls! I've got everything from contouring all the way down to choosing a tinted lip gloss over lipstick. If you're in college, these makeup tips for college girls can save you a ton of time and really make sure you get to class on schedule!
 
@@ -47,17 +47,17 @@ Being in college in hard, but that doesn't mean that putting your makeup on has 
 ## Related Posts
 
 - [diy lash glue](https://beauty.allwomenstalk.com/must-know-tips-on-how-to-care-for-eyelashes-2/)
-- [sultry makeup](https://makeup.allwomenstalk.com/amazing-sultry-makeup-tips/)
-- [why women love makeup](https://makeup.allwomenstalk.com/splendid-reasons-to-love-makeup/)
-- [eyeliner for doe eyes](https://makeup.allwomenstalk.com/wicked-amazing-eyeliner-tips-for-almond-eyes/)
 - [sensible eyes](https://makeup.allwomenstalk.com/makeup-tips-for-sensitive-eyes/)
-- [makeup transformation celebrity](https://celebs.allwomenstalk.com/celebrity-makeup-transformations-that-will-make-you-gasp/)
-- [loreal paris le stylo garnet](https://makeup.allwomenstalk.com/hot-eye-makeup-looks-inspired-by-the-runway/)
 - [ombre hair tutorial](https://hair.allwomenstalk.com/fab-pro-looking-diy-ombre-tutorials/)
-- [le stylo smoky eye always pink](https://makeup.allwomenstalk.com/awesome-makeup-makeover-tutorials/)
+- [why women love makeup](https://makeup.allwomenstalk.com/splendid-reasons-to-love-makeup/)
+- [makeup transformation celebrity](https://celebs.allwomenstalk.com/celebrity-makeup-transformations-that-will-make-you-gasp/)
 - [highlighter makeup](https://beauty.allwomenstalk.com/beauty-benefits-of-a-highlighter/)
-- [15 Fast Makeup Tips ...](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
-- [10 Prom Make up Tips ...](https://allwomenstalk.com/10-prom-make-up-tips/)
+- [eyeliner for doe eyes](https://makeup.allwomenstalk.com/wicked-amazing-eyeliner-tips-for-almond-eyes/)
+- [sultry makeup](https://makeup.allwomenstalk.com/amazing-sultry-makeup-tips/)
+- [le stylo smoky eye always pink](https://makeup.allwomenstalk.com/awesome-makeup-makeover-tutorials/)
+- [loreal paris le stylo garnet](https://makeup.allwomenstalk.com/hot-eye-makeup-looks-inspired-by-the-runway/)
+- [15 Fast Makeup Tips](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
+- [10 Prom Make up Tips](https://allwomenstalk.com/10-prom-make-up-tips/)
 
 ## Site Information
 

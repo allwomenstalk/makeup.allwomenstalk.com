@@ -1,12 +1,12 @@
 ---
-title: "10 Non-Smoky Eye Looks That Are Hot AF ..."
-description: "Wash of Color; Wild Eyes; Hot Lips; Colorful Cat Eye; Electric Eyes"
+title: "10 Non-Smoky Eye Looks That Are Hot AF"
+description: "If you’re looking for some hot makeup looks that are a fab alternative to the dark smoky eye, you’re in the right place at the right time!"
 url: "https://makeup.allwomenstalk.com/makeup-looks-to-look-hot-without-a-smoky-eye/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Non\-Smoky Eye Looks That Are Hot AF ...
+# 10 Non\-Smoky Eye Looks That Are Hot AF
 
 If you’re looking for some hot [makeup looks](https://makeup.allwomenstalk.com/classic-eye-makeup-looks-that-never-fail-to-impress/) that are a fab alternative to the dark smoky eye, you’re in the right place at the right time! Dark smoky eyes are sexy and sultry but can be complicated. So while they look stunning, it’s not always easy to replicate for some. Smoky eyes have also been around for awhile so if you’re looking for something new to try out, check out these 10 different makeup looks minus the smoky eye.
 
@@ -52,22 +52,20 @@ A natural makeup look where you wear minimal or no makeup at all is one of the h
 
 Hot makeup looks come in so many styles and colors and there are many more makeup looks that you can create without a smoky eye. Don’t get me wrong, I have nothing against the smoky eye, it’s actually one of my favorite looks but we all need some change every now and then! What’s your favorite eye makeup look?
 
-Top Image Source: [elizabethfawn.com](https://goo.gl/5nse05)
-
 ## Related Posts
 
-- [pink metallic eyeliner](https://makeup.allwomenstalk.com/trendy-metallic-eyeliners-to-accentuate-your-eyes/)
-- [teenagers makeup](https://makeup.allwomenstalk.com/classic-makeup-tutorials-for-teenagers/)
-- [how to make your freckles darker naturally](https://makeup.allwomenstalk.com/foundation-tips-to-cover-your-freckles/)
-- [makeup looks for 7 year olds](https://makeup.allwomenstalk.com/makeup-tricks-to-slim-your-face/)
+- [how to have thicker eyebrows](https://makeup.allwomenstalk.com/awesome-tips-for-getting-thicker-eyebrows/)
 - [eye gem makeup](https://makeup.allwomenstalk.com/eye-gem-makeup-tricks-to-try/)
+- [teenagers makeup](https://makeup.allwomenstalk.com/classic-makeup-tutorials-for-teenagers/)
+- [makeup looks for 7 year olds](https://makeup.allwomenstalk.com/makeup-tricks-to-slim-your-face/)
 - [makeup to cover blemishes](https://makeup.allwomenstalk.com/must-try-makeup-tricks-to-cover-blemishes/)
 - [reasons for makeup](https://beauty.allwomenstalk.com/convincing-reasons-to-wear-makeup/)
+- [how to make your freckles darker naturally](https://makeup.allwomenstalk.com/foundation-tips-to-cover-your-freckles/)
+- [pink metallic eyeliner](https://makeup.allwomenstalk.com/trendy-metallic-eyeliners-to-accentuate-your-eyes/)
 - [simple fall makeup](https://makeup.allwomenstalk.com/gorgeous-fall-makeup-trends-to-follow/)
-- [how to have thicker eyebrows](https://makeup.allwomenstalk.com/awesome-tips-for-getting-thicker-eyebrows/)
 - [60s eye makeup tutorial](https://makeup.allwomenstalk.com/eyeliner-tutorials-you-need-to-see/)
-- [7 Things Needed to Make Smoky Eyes ...](https://makeup.allwomenstalk.com/things-needed-to-make-smoky-eyes/)
-- [Top 10 Smoky Eyes on Celebrities ...](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
+- [7 Things Needed to Make Smoky Eyes](https://makeup.allwomenstalk.com/things-needed-to-make-smoky-eyes/)
+- [Top 10 Smoky Eyes on Celebrities](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Makeup Terms to Watch out for ..."
-description: "Waterline; Matte; Original Glo; Shimmery; Pigmented"
+title: "7 Makeup Terms to Watch out for"
+description: "Makeup terms can be really, really hard to follow, especially if you are new to wearing makeup. Do you know what pigmented means?"
 url: "https://makeup.allwomenstalk.com/makeup-terms-to-watch-out-for/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2013-03-02"
 ---
 
-# 7 Makeup Terms to Watch out for ...
+# 7 Makeup Terms to Watch out for
 
 Makeup terms can be really, really hard to follow, especially if you are new to wearing makeup. Do you know what pigmented means? Do you have any idea what a base is? I didn't until I did some research! Below, I've got all of the makeup terms that will let you know what you should be looking for and make sure that you are aware of what products you could be buying or techniques you could be using!
 
@@ -42,18 +42,18 @@ This is one makeup term guide that should help you understand the purchases that
 
 ## Related Posts
 
-- [why women love makeup](https://makeup.allwomenstalk.com/splendid-reasons-to-love-makeup/)
-- [ombre hair tutorial](https://hair.allwomenstalk.com/fab-pro-looking-diy-ombre-tutorials/)
-- [sultry makeup](https://makeup.allwomenstalk.com/amazing-sultry-makeup-tips/)
-- [eyeliner for doe eyes](https://makeup.allwomenstalk.com/wicked-amazing-eyeliner-tips-for-almond-eyes/)
-- [sensible eyes](https://makeup.allwomenstalk.com/makeup-tips-for-sensitive-eyes/)
-- [diy lash glue](https://beauty.allwomenstalk.com/must-know-tips-on-how-to-care-for-eyelashes-2/)
-- [makeup transformation celebrity](https://celebs.allwomenstalk.com/celebrity-makeup-transformations-that-will-make-you-gasp/)
-- [la maximalist eyeshadow blinged and brilliant](https://makeup.allwomenstalk.com/clever-makeup-tips-for-college-girls/)
 - [loreal paris smoky eye shadow hollywood](https://makeup.allwomenstalk.com/tips-for-removing-make-up/)
+- [la maximalist eyeshadow blinged and brilliant](https://makeup.allwomenstalk.com/clever-makeup-tips-for-college-girls/)
+- [diy lash glue](https://beauty.allwomenstalk.com/must-know-tips-on-how-to-care-for-eyelashes-2/)
+- [sensible eyes](https://makeup.allwomenstalk.com/makeup-tips-for-sensitive-eyes/)
+- [ombre hair tutorial](https://hair.allwomenstalk.com/fab-pro-looking-diy-ombre-tutorials/)
+- [why women love makeup](https://makeup.allwomenstalk.com/splendid-reasons-to-love-makeup/)
+- [makeup transformation celebrity](https://celebs.allwomenstalk.com/celebrity-makeup-transformations-that-will-make-you-gasp/)
 - [highlighter makeup](https://beauty.allwomenstalk.com/beauty-benefits-of-a-highlighter/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [eyeliner for doe eyes](https://makeup.allwomenstalk.com/wicked-amazing-eyeliner-tips-for-almond-eyes/)
+- [sultry makeup](https://makeup.allwomenstalk.com/amazing-sultry-makeup-tips/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
 
 ## Site Information
 

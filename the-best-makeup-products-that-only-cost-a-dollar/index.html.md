@@ -1,12 +1,12 @@
 ---
-title: "The Best Makeup Products That Only Cost a Dollar ..."
-description: "Moisturizing Foundation; Colormates' Pressed Powder; E.l.f. Eyeshadow Primer; L.a. Colors Auto-eyeliner Pencils; L.a. Colors Lash-building Mascara"
+title: "The Best Makeup Products That Only Cost a Dollar"
+description: "How far can your dollar go in the makeup department?"
 url: "https://makeup.allwomenstalk.com/the-best-makeup-products-that-only-cost-a-dollar/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-10-15"
 ---
 
-# The Best Makeup Products That Only Cost a Dollar ...
+# The Best Makeup Products That Only Cost a Dollar
 
 How far can your dollar go in the makeup department? The answer: a pretty long way, especially when you take your hard-earned dollars to a dollar store and decide to splurge it there. Below are seven of the [best makeup products](https://makeup.allwomenstalk.com/best-makeup-products-everyone-is-buying-right-now/) that only cost a dollar each and some tips on what to do to get the best results from them.
 
@@ -58,16 +58,16 @@ The best thing about all these items? They're only sold for a dollar. The qualit
 
 - [best cruelty-free makeup brands](https://makeup.allwomenstalk.com/be-a-friend-to-the-animals-with-these-cruelty-free-makeup-brands/)
 - [best beauty box](https://beauty.allwomenstalk.com/the-best-beauty-subscription-boxes/)
-- [paris color riche le stylo smoky shadow azure](https://makeup.allwomenstalk.com/the-prettiest-eyeshadow-palettes-for-fall/)
 - [best natural makeup](https://makeup.allwomenstalk.com/get-your-eco-chic-on-with-these-very-best-organic-makeup-brands/)
 - [money makeup](https://makeup.allwomenstalk.com/makeup-products-you-dont-need-to-spend-a-load-of-money-on-or-do-you/)
 - [best organic makeup](https://makeup.allwomenstalk.com/the-best-organic-makeup-brands-that-cant-be-beat/)
 - [loreal paris riche le eye shadow couture](https://makeup.allwomenstalk.com/heres-what-you-can-do-when-your-fav-makeup-product-is-discontinued/)
+- [how to look pretty for school](https://beauty.allwomenstalk.com/beauty-products-you-should-always-bring-to-school/)
+- [paris color riche le stylo smoky shadow azure](https://makeup.allwomenstalk.com/the-prettiest-eyeshadow-palettes-for-fall/)
 - [drugstore cream contour stick](https://makeup.allwomenstalk.com/these-drugstore-makeup-products-make-contouring-a-breeze/)
 - [pumpkin beauty products](https://beauty.allwomenstalk.com/pumpkin-beauty-products-to-get-you-through-fall/)
-- [how to look pretty for school](https://beauty.allwomenstalk.com/beauty-products-you-should-always-bring-to-school/)
-- [7 Best Mascaras under $10.00 ...](https://makeup.allwomenstalk.com/best-mascaras-under-10-00/)
-- [10 Drugstore Make-up Picks That Won't Break the Ba...](https://allwomenstalk.com/10-drugstore-make-up-picks-that-wont-break-the-bank/)
+- [7 Best Mascaras under $10.00](https://makeup.allwomenstalk.com/best-mascaras-under-10-00/)
+- [10 Drugstore Make-up Picks That Won't Break the Bank](https://allwomenstalk.com/10-drugstore-make-up-picks-that-wont-break-the-bank/)
 
 ## Site Information
 

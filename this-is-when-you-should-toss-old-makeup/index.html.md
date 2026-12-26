@@ -1,12 +1,12 @@
 ---
-title: "This is when You Should Toss Old Makeup ..."
-description: "Foundation; Concealer; Powder; Mascara; Lipstick and Lipliner"
+title: "This is when You Should Toss Old Makeup"
+description: "Makeup has an expiration date which you should follow to make sure you're only using products that are completely safe to use."
 url: "https://makeup.allwomenstalk.com/this-is-when-you-should-toss-old-makeup/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# This is when You Should Toss Old Makeup ...
+# This is when You Should Toss Old Makeup
 
 Makeup has an expiration date which you should follow to make sure you're only using products that are completely safe to use. Here's a quick, general guideline for when you should toss old makeup and get replacing!
 
@@ -89,18 +89,18 @@ Cream blush: 2 years
 
 ## Related Posts
 
-- [fair skin dark hair](https://beauty.allwomenstalk.com/how-to-avoid-looking-washed-out-for-girls-with-super-pale-skin/)
-- [frinkles](https://makeup.allwomenstalk.com/lightweight-makeup-looks-thatll-let-your-freckles-shine/)
-- [deepset eye](https://makeup.allwomenstalk.com/every-woman-with-deep-set-eyes-should-watch-these-eyeshadow-tutorials/)
-- [young girls make up](https://makeup.allwomenstalk.com/makeup-tips-for-women-with-resting-bitch-face/)
-- [clumsy eyes](https://makeup.allwomenstalk.com/great-makeup-techniques-for-clumsy-girls/)
-- [tumblr beauties](https://makeup.allwomenstalk.com/7-makeup-tutorials-for-women-who-love-tumblr/)
 - [non irritating eye makeup](https://makeup.allwomenstalk.com/how-to-apply-makeup-on-sensitive-eyes-without-irritating-them/)
+- [makeup tutorials for older women](https://makeup.allwomenstalk.com/vintage-makeup-looks-for-women-with-old-souls/)
+- [clumsy eyes](https://makeup.allwomenstalk.com/great-makeup-techniques-for-clumsy-girls/)
+- [young girls make up](https://makeup.allwomenstalk.com/makeup-tips-for-women-with-resting-bitch-face/)
+- [tumblr beauties](https://makeup.allwomenstalk.com/7-makeup-tutorials-for-women-who-love-tumblr/)
+- [deepset eye](https://makeup.allwomenstalk.com/every-woman-with-deep-set-eyes-should-watch-these-eyeshadow-tutorials/)
 - [wide eye girls](https://makeup.allwomenstalk.com/the-best-makeup-tutorials-for-girls-with-wide-set-eyes/)
 - [pear face haircut](https://beauty.allwomenstalk.com/face-shapes-and-their-typical-characteristics-for-curious-girls/)
-- [makeup tutorials for older women](https://makeup.allwomenstalk.com/vintage-makeup-looks-for-women-with-old-souls/)
-- [Reasons It's Okay to Splurge on Your Makeup Produc...](https://makeup.allwomenstalk.com/reasons-to-splurge-on-your-makeup-products/)
-- [7 Reasons to Clean Your Makeup Brushes ...](https://makeup.allwomenstalk.com/reasons-to-clean-your-makeup-brushes/)
+- [fair skin dark hair](https://beauty.allwomenstalk.com/how-to-avoid-looking-washed-out-for-girls-with-super-pale-skin/)
+- [frinkles](https://makeup.allwomenstalk.com/lightweight-makeup-looks-thatll-let-your-freckles-shine/)
+- [Reasons It's Okay to Splurge on Your Makeup Products](https://makeup.allwomenstalk.com/reasons-to-splurge-on-your-makeup-products/)
+- [7 Reasons to Clean Your Makeup Brushes](https://makeup.allwomenstalk.com/reasons-to-clean-your-makeup-brushes/)
 
 ## Site Information
 

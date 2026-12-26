@@ -1,12 +1,12 @@
 ---
-title: "7 Eco-Friendly Makeup Products That You Should Try ..."
-description: "BareMinerals Eyecolor; Tarte Skinny SmolderEYES Intense Amazonian Clay Waterproof Liner; Tarte Amazonian Clay and Annatto Body Bronzer"
+title: "7 Eco-Friendly Makeup Products That You Should Try"
+description: "Eco-friendly makeup is becoming more popular and easier to find, which is great because it doesn’t contain ingredients that could be harmful to you or…"
 url: "https://makeup.allwomenstalk.com/eco-friendly-makeup-products-that-you-should-try/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Eco\-Friendly Makeup Products That You Should Try ...
+# 7 Eco\-Friendly Makeup Products That You Should Try
 
 Eco-friendly makeup is becoming more popular and easier to find, which is great because it doesn’t contain ingredients that could be harmful to you or the environment. When you are looking for eco-friendly makeup, one of the best places to go is the Environmental Working Group’s database for cosmetics. The Environmental Working Group (EWG) has rated thousands of products and given them a score of zero to ten. Those with a zero are considered the safest and most eco-friendly makeup products. All of the following makeup products have received low ratings, and you can feel good about using any one of them.
 
@@ -56,18 +56,18 @@ If you are trying to switch over to eco-friendly makeup products, all of these p
 
 ## Related Posts
 
-- [good drugstore primer](https://makeup.allwomenstalk.com/best-drugstore-primers-to-use-right-now/)
-- [gold beauty products](https://beauty.allwomenstalk.com/ultra-luxurious-beauty-products-that-contain-gold/)
-- [full size products](https://beauty.allwomenstalk.com/times-to-buy-beauty-minis-versus-full-sized-products/)
-- [makeup forever duo mat](https://makeup.allwomenstalk.com/products-from-makeup-forever-that-will-make-you-want-to-go-shopping/)
-- [maybelline beauty products](https://makeup.allwomenstalk.com/best-maybelline-makeup-products-by-popular-request/)
-- [nars product](https://makeup.allwomenstalk.com/compelling-nars-products-that-will-justify-their-price/)
-- [cruelty free affordable makeup](https://makeup.allwomenstalk.com/awesome-cruelty-free-cosmetic-brands-to-try/)
-- [maximalist eyeshadow bottomless](https://makeup.allwomenstalk.com/sephora-products-that-changed-the-way-i-view-cosmetics/)
-- [riche le stylo smoky shadow with twist](https://makeup.allwomenstalk.com/vintage-makeup-ads-that-will-make-you-smile/)
 - [bombshell beauty nails & lashes photos](https://makeup.allwomenstalk.com/bombshell-beauty-products-that-changes-your-look-in-seconds/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
-- [7 New Make up Products You'll Love ...](https://allwomenstalk.com/7-new-make-up-products-youll-love/)
+- [riche le stylo smoky shadow with twist](https://makeup.allwomenstalk.com/vintage-makeup-ads-that-will-make-you-smile/)
+- [maximalist eyeshadow bottomless](https://makeup.allwomenstalk.com/sephora-products-that-changed-the-way-i-view-cosmetics/)
+- [cruelty free affordable makeup](https://makeup.allwomenstalk.com/awesome-cruelty-free-cosmetic-brands-to-try/)
+- [gold beauty products](https://beauty.allwomenstalk.com/ultra-luxurious-beauty-products-that-contain-gold/)
+- [maybelline beauty products](https://makeup.allwomenstalk.com/best-maybelline-makeup-products-by-popular-request/)
+- [good drugstore primer](https://makeup.allwomenstalk.com/best-drugstore-primers-to-use-right-now/)
+- [nars product](https://makeup.allwomenstalk.com/compelling-nars-products-that-will-justify-their-price/)
+- [makeup forever duo mat](https://makeup.allwomenstalk.com/products-from-makeup-forever-that-will-make-you-want-to-go-shopping/)
+- [full size products](https://beauty.allwomenstalk.com/times-to-buy-beauty-minis-versus-full-sized-products/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [7 New Make up Products You'll Love](https://allwomenstalk.com/7-new-make-up-products-youll-love/)
 
 ## Site Information
 

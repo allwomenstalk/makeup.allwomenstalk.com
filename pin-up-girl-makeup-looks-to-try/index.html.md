@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Pin-up Girl Makeup Looks to Try Now ..."
-description: "Champagne Eyeshadow; Thick Black Liner; Cat Eyeliner; Three Coats of Mascara; Falsies"
+title: "7 Gorgeous Pin-up Girl Makeup Looks to Try Now"
+description: "With all of the different makeup looks out there, you have to think about what to choose for that special occasion, and a great pin up girl makeup look…"
 url: "https://makeup.allwomenstalk.com/pin-up-girl-makeup-looks-to-try/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Gorgeous Pin\-up Girl Makeup Looks to Try Now ...
+# 7 Gorgeous Pin\-up Girl Makeup Looks to Try Now
 
 With all of the different makeup looks out there, you have to think about what to choose for that special occasion, and a great pin up girl makeup look can be amazing! Have you ever tried a pin up girl makeup look? Do you even know how to pull it off? Well, take a look below, because I've got all of the top components for a great pin up girl makeup look!
 
@@ -58,16 +58,16 @@ So girls, these are just a few of the pin up girl looks that you can try! Have y
 
 - [asian big eye makeup](https://makeup.allwomenstalk.com/asian-eye-makeup-tricks-to-try/)
 - [makeup tips for photos](https://makeup.allwomenstalk.com/tips-for-photography-friendly-makeup/)
-- [metallic makeup look](https://makeup.allwomenstalk.com/metallic-makeup-looks-thatll-suit-everyone/)
-- [makeup trends 2013](https://beauty.allwomenstalk.com/eye-makeup-trends-for-summer/)
-- [sephora shade match](https://makeup.allwomenstalk.com/valid-and-surprising-reasons-you-shouldnt-wear-makeup/)
-- [melting makeup](https://makeup.allwomenstalk.com/tantalizing-tips-to-keep-your-makeup-from-melting-off-your-face/)
 - [best mascara for lengthening lashes](https://makeup.allwomenstalk.com/lengthening-mascaras-that-are-better-than-false-lashes/)
 - [paris eyeshadow mega neon skirt](https://beauty.allwomenstalk.com/reasons-why-blush-is-a-must-in-your-makeup-routine/)
 - [how to pick the right blush color](https://makeup.allwomenstalk.com/totally-terrific-tips-on-choosing-your-best-blush/)
+- [metallic makeup look](https://makeup.allwomenstalk.com/metallic-makeup-looks-thatll-suit-everyone/)
+- [makeup trends 2013](https://beauty.allwomenstalk.com/eye-makeup-trends-for-summer/)
+- [melting makeup](https://makeup.allwomenstalk.com/tantalizing-tips-to-keep-your-makeup-from-melting-off-your-face/)
+- [sephora shade match](https://makeup.allwomenstalk.com/valid-and-surprising-reasons-you-shouldnt-wear-makeup/)
 - [livelovediy](https://diy.allwomenstalk.com/professional-painting-secrets-that-will-blow-your-mind/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [13 Classic Makeup Looks to Rock ...](https://beauty.allwomenstalk.com/classic-makeup-looks-to-rock/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [13 Classic Makeup Looks to Rock](https://beauty.allwomenstalk.com/classic-makeup-looks-to-rock/)
 
 ## Site Information
 

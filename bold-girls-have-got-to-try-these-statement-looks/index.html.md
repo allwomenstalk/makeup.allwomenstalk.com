@@ -1,12 +1,12 @@
 ---
-title: "Bold Girls Have Got to Try These 80 Statement Looks ..."
-description: "#1; #2; #3; #4; #5"
+title: "Bold Girls Have Got to Try These 80 Statement Looks"
+description: "One of the best makeup artists on IG, in my opinion, is @_univrsalbeauty ."
 url: "https://makeup.allwomenstalk.com/bold-girls-have-got-to-try-these-statement-looks/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-09-12"
 ---
 
-# Bold Girls Have Got to Try These 80 Statement Looks ...
+# Bold Girls Have Got to Try These 80 Statement Looks
 
 One of the best makeup artists on IG, in my opinion, is [@_univrsalbeauty](https://www.facebook.com/unsupportedbrowser). I know, there are tons of stellar MUA on IG and I love them all, but she's one of my favorites because she's so creative with her looks. I'm talking camo green lips, blue brows, glossy eye makeup, and so much more. Don't get me wrong, she's a total pro with the more wearable looks, too. But, you've gotta admire someone who's willing to take risks with her makeup!
 
@@ -316,18 +316,18 @@ One of the best makeup artists on IG, in my opinion, is [@_univrsalbeauty](https
 
 ## Related Posts
 
-- [In the Name of All Things Love ,Fashion and Travel...](https://fashion.allwomenstalk.com/in-the-name-of-all-things-love-and-fashion/)
-- [Why You *MUST* Champion Sustainable Fashion ...](https://fashion.allwomenstalk.com/why-you-must-champion-sustainable-fashion/)
-- [The Last Empress of Fashion ...](https://bilbr.com/the-last-empress-of-fashion/)
-- [Why We Have a Passion for Guy Fashion ...](https://fashion.allwomenstalk.com/why-we-have-a-passion-for-guy-fashion/)
-- [These Are the Models Who Made It to Victoria's Sec...](https://fashion.allwomenstalk.com/these-are-the-models-who-made-it-to-victorias-secrets-class-of/)
-- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/misconceptions-about-fashion/)
-- [90's Fashion We Love so Much It's Coming Back ...](https://fashion.allwomenstalk.com/90s-fashion-we-love-so-much-its-coming-back/)
-- [149 Style Inspirations Fit for a Queen ...](https://fashion.allwomenstalk.com/style-inspirations-fit-for-a-queen/)
-- [139 Absolutely Stunning Style Looks to Envy (or Co...](https://fashion.allwomenstalk.com/absolutely-stunning-style-looks-to-envy-or-copy/)
+- [In the Name of All Things Love ,Fashion and Travel](https://fashion.allwomenstalk.com/in-the-name-of-all-things-love-and-fashion/)
+- [139 Absolutely Stunning Style Looks to Envy (or Copy)](https://fashion.allwomenstalk.com/absolutely-stunning-style-looks-to-envy-or-copy/)
+- [149 Style Inspirations Fit for a Queen](https://fashion.allwomenstalk.com/style-inspirations-fit-for-a-queen/)
+- [These Are the Models Who Made It to Victoria's Secret's Class of 2016](https://fashion.allwomenstalk.com/these-are-the-models-who-made-it-to-victorias-secrets-class-of/)
 - [lyn slater husband](https://fashion.allwomenstalk.com/this-professor-turned-model-proves-youre-never-too-old-to-be-cool/)
-- [28 Queen Bee Streetstyle Looks That Will Make All ...](https://celebs.allwomenstalk.com/queen-b-streetstyle-looks-that-will-make-all-curvy-girls-proud/)
-- [Game-Changing Fashion Tips for Girls Who Want to B...](https://fashion.allwomenstalk.com/little-ways-to-up-your-style-game/)
+- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/misconceptions-about-fashion/)
+- [90's Fashion We Love so Much It's Coming Back](https://fashion.allwomenstalk.com/90s-fashion-we-love-so-much-its-coming-back/)
+- [Why You *MUST* Champion Sustainable Fashion](https://fashion.allwomenstalk.com/why-you-must-champion-sustainable-fashion/)
+- [The Last Empress of Fashion](https://bilbr.com/the-last-empress-of-fashion/)
+- [Why We Have a Passion for Guy Fashion](https://fashion.allwomenstalk.com/why-we-have-a-passion-for-guy-fashion/)
+- [28 Queen Bee Streetstyle Looks That Will Make All Curvy Girls Proud](https://celebs.allwomenstalk.com/queen-b-streetstyle-looks-that-will-make-all-curvy-girls-proud/)
+- [Game-Changing Fashion Tips for Girls Who Want to Be More Stylish](https://fashion.allwomenstalk.com/little-ways-to-up-your-style-game/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "This is the Best Foundation Routine to Cover Acne Scars ..."
-description: "A Little Something for Your Oily Spots; Use a Primer; Moving on to Foundation; Follow That up with a Concealer; Set It with Powder"
+title: "This is the Best Foundation Routine to Cover Acne Scars"
+description: "My teen years were not pretty to say the least. I'm 30 now and I still get a couple of pimples every now and then."
 url: "https://makeup.allwomenstalk.com/this-is-the-best-foundation-routine-to-cover-up-acne-and-scars/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2017-02-22"
 ---
 
-# This is the Best Foundation Routine to Cover Acne Scars ...
+# This is the Best Foundation Routine to Cover Acne Scars
 
 My teen years were not pretty to say the least. I'm 30 now and I still get a couple of pimples every now and then. Acne is frustrating and it can totally destroy your self-confidence, right? But, thanks to Cassandra Bankson's amazing foundation routine video, there's hope. This video truly proves the power of makeup!
 
@@ -41,17 +41,17 @@ And done!
 ## Related Posts
 
 - [what to do with pimples that hurt](https://skincare.allwomenstalk.com/how-to-deal-with-a-pimple-that-hurts-like-hell/)
+- [kale benefits for skin](https://skincare.allwomenstalk.com/how-can-you-use-kale-to-make-your-skin-more-beautiful/)
+- [shiny look makeup](https://makeup.allwomenstalk.com/ways-to-reduce-shiny-skin-all-day-long/)
+- [cover stretch marks with makeup](https://skincare.allwomenstalk.com/ways-to-mask-your-stretch-marks-or-get-rid-of-them-altogether/)
+- [ways to brighten skin](https://skincare.allwomenstalk.com/how-to-brighten-your-skin-in-two-weeks-flat/)
+- [girls with clear skin](https://skincare.allwomenstalk.com/dietary-changes-thatll-clear-your-acne-right-up/)
+- [girls with clear skin](https://skincare.allwomenstalk.com/hacks-for-to-get-clear-skin-for-girls-struggling-with-acne/)
 - [chamomile tea bags on eyes](https://skincare.allwomenstalk.com/treat-your-fine-lines-and-crows-feet-with-these-anti-wrinkle-eye-masks/)
 - [does vasaline make your eyelashes grow](https://skincare.allwomenstalk.com/healthy-things-to-put-on-your-face-before-bed/)
-- [shiny look makeup](https://makeup.allwomenstalk.com/ways-to-reduce-shiny-skin-all-day-long/)
-- [ways to brighten skin](https://skincare.allwomenstalk.com/how-to-brighten-your-skin-in-two-weeks-flat/)
-- [kale benefits for skin](https://skincare.allwomenstalk.com/how-can-you-use-kale-to-make-your-skin-more-beautiful/)
-- [girls with clear skin](https://skincare.allwomenstalk.com/hacks-for-to-get-clear-skin-for-girls-struggling-with-acne/)
-- [cover stretch marks with makeup](https://skincare.allwomenstalk.com/ways-to-mask-your-stretch-marks-or-get-rid-of-them-altogether/)
-- [girls with clear skin](https://skincare.allwomenstalk.com/dietary-changes-thatll-clear-your-acne-right-up/)
 - [everygirl skincare](https://skincare.allwomenstalk.com/this-is-what-every-girl-with-dry-skin-needs-to-know/)
 - [A New Skincare Routine.](https://allwomenstalk.com/a-new-skincare-routine/)
-- [Natural Skincare for the Treatment of Teen Acne .....](https://allwomenstalk.com/natural-skincare-for-the-treatment-of-teen-acne/)
+- [Natural Skincare for the Treatment of Teen Acne](https://allwomenstalk.com/natural-skincare-for-the-treatment-of-teen-acne/)
 
 ## Site Information
 

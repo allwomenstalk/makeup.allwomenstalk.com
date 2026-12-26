@@ -1,0 +1,4 @@
+# Legacy AMP article URLs
+/:slug/amp.html /:slug/ 301
+/:slug/amp /:slug/ 301
+/:slug/amp/ /:slug/ 301

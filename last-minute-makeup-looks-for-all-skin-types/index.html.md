@@ -1,12 +1,12 @@
 ---
-title: "7 Sensational Last Minute Makeup Looks for All Skin Types ..."
-description: "Move over Contouring. Draw Triangles on Your Cheeks to Get an Easy, Natural Blush"
+title: "7 Sensational Last Minute Makeup Looks for All Skin Types"
+description: "When you're running late and don't have enough time to go through your normal beauty routine, picking and choosing which areas to apply makeup to is the…"
 url: "https://makeup.allwomenstalk.com/last-minute-makeup-looks-for-all-skin-types/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-11-11"
 ---
 
-# 7 Sensational Last Minute Makeup Looks for All Skin Types ...
+# 7 Sensational Last Minute Makeup Looks for All Skin Types
 
 When you're running late and don't have enough time to go through your normal beauty routine, picking and choosing which areas to apply makeup to is the biggest struggle. I'm more of a lipstick girl, which means that I'll usually slap on my favorite red or purple lip and keep it moving. But there are times where I feel like my eyes need some love, even though I'm afraid I won't have enough time to get ready. Here are a few last minute makeup tricks that anyone can pull off.
 
@@ -58,18 +58,18 @@ What are some last minute tips and tricks that you swear by? Let us know in the 
 
 ## Related Posts
 
-- [too much makeup on a girl](https://makeup.allwomenstalk.com/how-much-makeup-do-you-really-need/)
-- [loreal riche le stylo smoky bottomless](https://makeup.allwomenstalk.com/the-easiest-way-to-make-your-eyes-stand-out-that-you-probably-havent-tried-yet/)
 - [makeup on fleek](https://makeup.allwomenstalk.com/makeup-tutorials-for-flawless-gym-days/)
-- [colors that look good with dark brown hair](https://makeup.allwomenstalk.com/if-youre-a-brunette-these-makeup-colors-will-look-gorge-on-you/)
 - [paris riche stylo eye infinite sky](https://beauty.allwomenstalk.com/banish-puffy-eyes-for-good-by-following-these-tips/)
 - [how pale am i](https://makeup.allwomenstalk.com/how-to-pull-off-bronzer-when-youre-pale/)
-- [girl face makeup](https://makeup.allwomenstalk.com/make-up-tips-for-a-slimmer-looking-face/)
-- [blondelashes ts](https://makeup.allwomenstalk.com/what-to-do-and-not-to-do-when-applying-your-eyeliner/)
 - [non surgical face contouring](https://makeup.allwomenstalk.com/slim-your-face-with-these-makeup-tricks/)
 - [hijab with bindiya](https://makeup.allwomenstalk.com/gorgeousness-check-out-these-instagram-hijab-makeup-inspos/)
-- [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [colors that look good with dark brown hair](https://makeup.allwomenstalk.com/if-youre-a-brunette-these-makeup-colors-will-look-gorge-on-you/)
+- [blondelashes ts](https://makeup.allwomenstalk.com/what-to-do-and-not-to-do-when-applying-your-eyeliner/)
+- [loreal riche le stylo smoky bottomless](https://makeup.allwomenstalk.com/the-easiest-way-to-make-your-eyes-stand-out-that-you-probably-havent-tried-yet/)
+- [girl face makeup](https://makeup.allwomenstalk.com/make-up-tips-for-a-slimmer-looking-face/)
+- [too much makeup on a girl](https://makeup.allwomenstalk.com/how-much-makeup-do-you-really-need/)
+- [7 Summer Eye Makeup Tips](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
 
 ## Site Information
 

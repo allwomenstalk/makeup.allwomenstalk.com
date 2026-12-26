@@ -1,12 +1,12 @@
 ---
-title: "49 Gorgeous Makeup Looks to Try This Summer for a Hot New You ..."
-description: "#1; #2; #3; #4; #5"
+title: "49 Gorgeous Makeup Looks to Try This Summer for a Hot New You"
+description: "If you aren't already following makeup artist @iluvsarahii , you're seriously missing out!"
 url: "https://makeup.allwomenstalk.com/gorge-makeup-looks-you-want-to-try-this-summer/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# 49 Gorgeous Makeup Looks to Try This Summer for a Hot New You ...
+# 49 Gorgeous Makeup Looks to Try This Summer for a Hot New You
 
 If you aren't already following makeup artist [@iluvsarahii](https://www.facebook.com/unsupportedbrowser), you're seriously missing out! In my opinion, this girl can do no wrong when it comes to makeup. She can rock so many different looks and she's such a stunner...
 
@@ -215,13 +215,13 @@ She even has her own makeup classes! If you need some makeup ideas for some of t
 - [chic makeup](https://fashion.allwomenstalk.com/beautiful-fashion-and-makeup-ideas-for-chic-girls/)
 - [riche stylo avant azure](https://makeup.allwomenstalk.com/video-tutorials-for-girls-who-want-to-enhance-their-cheekbones/)
 - [how to feel pretty without makeup](https://beauty.allwomenstalk.com/hacks-for-girls-who-want-to-look-good-without-makeup/)
-- [tutorial how to apply mascara](https://makeup.allwomenstalk.com/tutorials-for-applying-mascara-for-girls-tired-of-fake-eyelashes/)
-- [how to do eyeshadow on hooded eyes](https://makeup.allwomenstalk.com/makeup-tutorials-for-girls-with-hooded-lids/)
 - [nolay nose](https://makeup.allwomenstalk.com/beautiful-makeup-looks-for-girls-who-want-to-shake-up-their-beauty-routine/)
 - [can crying ruin lash extensions](https://beauty.allwomenstalk.com/habits-that-can-ruin-your-eyelashes/)
+- [tutorial how to apply mascara](https://makeup.allwomenstalk.com/tutorials-for-applying-mascara-for-girls-tired-of-fake-eyelashes/)
+- [how to do eyeshadow on hooded eyes](https://makeup.allwomenstalk.com/makeup-tutorials-for-girls-with-hooded-lids/)
 - [makeup girl](https://makeup.allwomenstalk.com/easy-makeup-tutorials-for-green-eyed-girls/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Makeup Mistakes That Are Making Your Eyes Look Smaller ..."
-description: "Skipping out on Concealer when You Have Serious Dark Circles; Ignoring Your Eye Shape when You Apply Eye Shadow"
+title: "Makeup Mistakes That Are Making Your Eyes Look Smaller"
+description: "Let's talk about that moment when you try really hard to make your eyes look bigger, bolder and sexier, but you end up overestimating *just* how much…"
 url: "https://makeup.allwomenstalk.com/makeup-mistakes-that-are-making-your-eyes-look-smaller/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2016-11-02"
 ---
 
-# Makeup Mistakes That Are Making Your Eyes Look Smaller ...
+# Makeup Mistakes That Are Making Your Eyes Look Smaller
 
 Let's talk about that moment when you try really hard to make your eyes look bigger, bolder and sexier, but you end up overestimating *just* how much eyeliner you actually need . You set out with the best intentions when you were lining your bottom lash line, but boom! You made one simple mistake and now your smokey cat eye is uneven and leaves a lot to be desired.
 
@@ -42,18 +42,18 @@ Do this before you apply your mascara and you'll thank us later. This will give 
 
 ## Related Posts
 
+- [eye makeup tends](https://makeup.allwomenstalk.com/seasons-hottest-eye-makeup-trends-for-perfect-fall-selfies/)
+- [paris color riche le stylo smoldering plum](https://makeup.allwomenstalk.com/ways-to-use-glitter-in-your-holiday-makeup-this-year/)
+- [makeup makes wrinkles look worse](https://makeup.allwomenstalk.com/makeup-mistakes-to-watch-out-for-that-are-making-you-look-tired/)
 - [how to fill in thin eyebrows](https://beauty.allwomenstalk.com/lifesaving-shaping-tips-for-girls-with-thin-eyebrows/)
 - [girls makeup photo](https://makeup.allwomenstalk.com/this-girl-brings-indian-makeup-looks-to-a-whole-new-level-must-see/)
 - [envious clothing](https://makeup.allwomenstalk.com/this-goddess-will-make-you-envious-of-her-makeup-techniques/)
-- [paris color riche le stylo smoldering plum](https://makeup.allwomenstalk.com/ways-to-use-glitter-in-your-holiday-makeup-this-year/)
-- [eye makeup tends](https://makeup.allwomenstalk.com/seasons-hottest-eye-makeup-trends-for-perfect-fall-selfies/)
-- [paris riche primped](https://makeup.allwomenstalk.com/beauty-bloggers-are-flocking-to-this-feather-eyebrows-trend/)
 - [line of demarcation makeup](https://makeup.allwomenstalk.com/expert-tips-to-look-like-youre-not-wearing-makeup/)
-- [color riche le smoky eye garnet](https://makeup.allwomenstalk.com/ways-the-right-eyeliner-affects-your-eye-shape/)
-- [makeup makes wrinkles look worse](https://makeup.allwomenstalk.com/makeup-mistakes-to-watch-out-for-that-are-making-you-look-tired/)
 - [stylish makeup for girls](https://makeup.allwomenstalk.com/how-to-spot-fake-vs-designer-makeup-for-girls-wanting-to-make-sure-its-legit/)
-- [Top 8 Makeup Mistakes Beginners Make ...](https://beauty.allwomenstalk.com/top-makeup-mistakes-beginners-make/)
-- [7 Makeup Mistakes Mature Women Make ...](https://makeup.allwomenstalk.com/makeup-mistakes-mature-women-make/)
+- [paris riche primped](https://makeup.allwomenstalk.com/beauty-bloggers-are-flocking-to-this-feather-eyebrows-trend/)
+- [color riche le smoky eye garnet](https://makeup.allwomenstalk.com/ways-the-right-eyeliner-affects-your-eye-shape/)
+- [Top 8 Makeup Mistakes Beginners Make](https://beauty.allwomenstalk.com/top-makeup-mistakes-beginners-make/)
+- [7 Makeup Mistakes Mature Women Make](https://makeup.allwomenstalk.com/makeup-mistakes-mature-women-make/)
 
 ## Site Information
 

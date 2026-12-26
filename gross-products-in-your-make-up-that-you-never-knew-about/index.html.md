@@ -1,12 +1,12 @@
 ---
-title: "7 Gross Products in Your Make-up That You Never Knew about ..."
-description: "Placenta; Lanolin; Ambergris; Beetle Carcasses; Fish Scales"
+title: "7 Gross Products in Your Make-up That You Never Knew about"
+description: "I wear make-up because I just feel like I look better with it on. Why do you wear it?"
 url: "https://makeup.allwomenstalk.com/gross-products-in-your-make-up-that-you-never-knew-about/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2015-03-25"
 ---
 
-# 7 Gross Products in Your Make\-up That You Never Knew about ...
+# 7 Gross Products in Your Make\-up That You Never Knew about
 
 I wear make-up because I just feel like I look better with it on. Why do you wear it? There are so many cosmetics choices on store shelves and if you’re anything like me, you worry more about price and color than what goes into the item. After some research, I feel like I should share with you what gross things are used to create some make-up products. Hopefully this information helps you make the best choices for your health and your skin.
 
@@ -42,18 +42,18 @@ Did any of these things surprise you? I immediately went and read the ingredient
 
 ## Related Posts
 
-- [eyebrow game](https://makeup.allwomenstalk.com/up-your-eyebrow-game-with-these-brow-products-for-your-makeup-bag/)
-- [moth face makeup](https://makeup.allwomenstalk.com/beauty-or-art-stunning-avant-garde-makeup/)
-- [gym toiletries for her](https://beauty.allwomenstalk.com/beauty-products-to-keep-in-your-gym-bag/)
-- [most expensive product at sephora](https://makeup.allwomenstalk.com/what-you-need-to-know-about-sephora/)
-- [beauty products to try](https://beauty.allwomenstalk.com/classic-beauty-products-to-try-that-have-stood-the-test-of-time/)
 - [where to buy sephora makeup](https://makeup.allwomenstalk.com/forget-sephora-the-most-affordable-websites-for-buying-makeup/)
-- [why is elf so cheap](https://makeup.allwomenstalk.com/unbelievably-cheap-makeup-steals-from-e-l-f-makeup/)
+- [moth face makeup](https://makeup.allwomenstalk.com/beauty-or-art-stunning-avant-garde-makeup/)
+- [beauty products to try](https://beauty.allwomenstalk.com/classic-beauty-products-to-try-that-have-stood-the-test-of-time/)
+- [eyebrow game](https://makeup.allwomenstalk.com/up-your-eyebrow-game-with-these-brow-products-for-your-makeup-bag/)
 - [what cosmetic companies are made in the usa](https://makeup.allwomenstalk.com/buyer-beware-makeup-brands-that-are-bad-for-your-skin/)
-- [sephora travel shampoo](https://makeup.allwomenstalk.com/travel-sized-sephora-products-to-keep-on-you-at-all-times/)
+- [most expensive product at sephora](https://makeup.allwomenstalk.com/what-you-need-to-know-about-sephora/)
 - [tend skin dupes](https://makeup.allwomenstalk.com/splurge-or-save-how-to-buy-makeup-like-a-pro/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
-- [7 New Make up Products You'll Love ...](https://allwomenstalk.com/7-new-make-up-products-youll-love/)
+- [sephora travel shampoo](https://makeup.allwomenstalk.com/travel-sized-sephora-products-to-keep-on-you-at-all-times/)
+- [why is elf so cheap](https://makeup.allwomenstalk.com/unbelievably-cheap-makeup-steals-from-e-l-f-makeup/)
+- [gym toiletries for her](https://beauty.allwomenstalk.com/beauty-products-to-keep-in-your-gym-bag/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [7 New Make up Products You'll Love](https://allwomenstalk.com/7-new-make-up-products-youll-love/)
 
 ## Site Information
 

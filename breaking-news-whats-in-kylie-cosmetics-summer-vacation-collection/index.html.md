@@ -1,9 +1,9 @@
 ---
 title: "Breaking News! What's in Kylie Cosmetics Summer Vacation 2017 Collection ?"
-description: "In what is sure to be another sensation, Kylie Jenner has announced the Kylie Cosmetics' new Summer 2017 Vacation Collection. Everything about it is…"
+description: "In what is sure to be another sensation, Kylie Jenner has announced the Kylie Cosmetics' new Summer 2017 Vacation Collection."
 url: "https://makeup.allwomenstalk.com/breaking-news-whats-in-kylie-cosmetics-summer-vacation-collection/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
 # Breaking News! What's in Kylie Cosmetics Summer Vacation 2017 Collection ?
@@ -20,11 +20,15 @@ But let's take a look at everything in the Kylie Cosmetics' new Summer 2017 Vaca
 
 (And give thanks to Bustle.com for bringing it to our attention)
 
+[View on Instagram](https://www.instagram.com/p/BVOeTHKF1pn/)
+
 It's such a quality mix of bright and neutral shades.
 
 ![text, advertising, font, brand, banner,](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/x2/c8/x0ujbicr593fb9e5f16a3119702522_500x640.jpg)
 
 Take me away!
+
+[View on Instagram](https://www.instagram.com/p/BVOefKDlpmT/)
 
 There is also the June Bug Lip Kit, which is an electric purple matte that will pop against bronzed skin, since Jenner and her brand really love purple mattes. The Lip Kit family is full of colors in the purple family. There's the deep plum and gothy Kourt K. There is the vampy Love Bite Lip Kit, which is a plummy brown. Spice is a raspberry plum.
 
@@ -32,11 +36,15 @@ There is also the June Bug Lip Kit, which is an electric purple matte that will 
 
 June Bug is a bright, electric purple Lip Kit. It really pops and will look amazing when paired with sun-kissed or faux glow summer skin.
 
+[View on Instagram](https://www.instagram.com/p/BVN6EvHlcIJ/)
+
 There are two Super Glitter Glosses in Glitz and Glamour.
 
 ![face, cheek, pink, nose, lip,](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/uu/ot/lm87vlai593fb9e602bed475032218_500x640.jpg)
 
 They are golden and bronzy shades.
+
+[View on Instagram](https://www.instagram.com/p/BVN6nVgFMmz/)
 
 There are two Send Me More Nudes lip sets.
 
@@ -76,18 +84,18 @@ The [Kylie Cosmetics Summer 2017 Vacation Collection](https://kyliecosmetics.com
 
 ## Related Posts
 
-- [which eyeshadow brand is best](https://makeup.allwomenstalk.com/best-eyeshadow-palette-brands/)
-- [lilly pulitzer travel cosmetic bag](https://bags.allwomenstalk.com/best-travel-makeup-bags-for-all-your-exursions/)
-- [must haves for festivals](https://beauty.allwomenstalk.com/beauty-must-haves-for-music-festivals/)
 - [waterproof concealer sephora](https://makeup.allwomenstalk.com/the-best-waterproof-makeup-to-wear-all-summer-long-for-girls-who-stay-in-the-water/)
+- [which eyeshadow brand is best](https://makeup.allwomenstalk.com/best-eyeshadow-palette-brands/)
+- [herbivore skin](https://beauty.allwomenstalk.com/amazing-all-natural-beauty-brands-to-try-today/)
 - [new makeup look](https://makeup.allwomenstalk.com/fab-new-makeup-trends-every-girl-must-try-this-summmer/)
 - [best target makeup products](https://makeup.allwomenstalk.com/best-affordable-drugstore-makeup-products-every-girl-needs-to-have/)
-- [kylie jenner skincare products](https://skincare.allwomenstalk.com/beauty-products-kylie-jenner-uses/)
+- [lilly pulitzer travel cosmetic bag](https://bags.allwomenstalk.com/best-travel-makeup-bags-for-all-your-exursions/)
 - [skincare for gym-goers](https://beauty.allwomenstalk.com/sweat-proof-beauty-products-to-take-to-the-gym/)
+- [must haves for festivals](https://beauty.allwomenstalk.com/beauty-must-haves-for-music-festivals/)
+- [kylie jenner skincare products](https://skincare.allwomenstalk.com/beauty-products-kylie-jenner-uses/)
 - [best affordable highlighters](https://makeup.allwomenstalk.com/affordable-highlighters-under-30/)
-- [herbivore skin](https://beauty.allwomenstalk.com/amazing-all-natural-beauty-brands-to-try-today/)
-- [10 New Makeup Products of Fall 2011 ...](https://makeup.allwomenstalk.com/new-makeup-products-of-fall/)
-- [BEAUTY NEWS: Loreal, Almay, Coty, Kiehl's ...](https://allwomenstalk.com/beauty-news-loreal-almay-coty-kiehls/)
+- [10 New Makeup Products of Fall 2011](https://makeup.allwomenstalk.com/new-makeup-products-of-fall/)
+- [BEAUTY NEWS: Loreal, Almay, Coty, Kiehl's](https://allwomenstalk.com/beauty-news-loreal-almay-coty-kiehls/)
 
 ## Site Information
 

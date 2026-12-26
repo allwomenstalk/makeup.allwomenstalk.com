@@ -1,12 +1,12 @@
 ---
-title: "7 Sephora Products That Changed the Way I View Cosmetics ..."
-description: "Super Nourishing Lip Balm; Make up Forever Full Cover; Dior Instant Cleansing Water; Clinique Face Cream; L'Occitane Rose Bath and Shower Gel"
+title: "7 Sephora Products That Changed the Way I View Cosmetics"
+description: "I never appreciated cosmetics and body care items until I was introduced to a whole line of Sephora products during a visit to France."
 url: "https://makeup.allwomenstalk.com/sephora-products-that-changed-the-way-i-view-cosmetics/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Sephora Products That Changed the Way I View Cosmetics ...
+# 7 Sephora Products That Changed the Way I View Cosmetics
 
 I never appreciated cosmetics and body care items until I was introduced to a whole line of Sephora products during a visit to France. I mean, I have seen these brands in the malls and department stores but I never paid particular attention because (1) I wasn’t interested in beauty or self care; (2) I was busy with work; and (3) I was lazy. But having two kids changed my perspective big time. I started taking care of myself more because I know I need to be healthier and prettier as I face the daily challenges of caring for two children plus my wonderful husband, who always encourages me to spend time with myself. It was he who introduced me to Sephora products and I think he now regrets it. Kidding! Here are seven products that I treasure right now:
 
@@ -56,18 +56,18 @@ Any more recommendations for me in the self-care department?
 
 ## Related Posts
 
-- [makeup forever duo mat](https://makeup.allwomenstalk.com/products-from-makeup-forever-that-will-make-you-want-to-go-shopping/)
-- [good drugstore primer](https://makeup.allwomenstalk.com/best-drugstore-primers-to-use-right-now/)
 - [cruelty free affordable makeup](https://makeup.allwomenstalk.com/awesome-cruelty-free-cosmetic-brands-to-try/)
 - [gold beauty products](https://beauty.allwomenstalk.com/ultra-luxurious-beauty-products-that-contain-gold/)
 - [maybelline beauty products](https://makeup.allwomenstalk.com/best-maybelline-makeup-products-by-popular-request/)
+- [good drugstore primer](https://makeup.allwomenstalk.com/best-drugstore-primers-to-use-right-now/)
 - [nars product](https://makeup.allwomenstalk.com/compelling-nars-products-that-will-justify-their-price/)
-- [almay eyeshadow palette](https://makeup.allwomenstalk.com/tempting-products-from-almay-that-will-make-you-consider-buying-all-new-makeup/)
+- [makeup forever duo mat](https://makeup.allwomenstalk.com/products-from-makeup-forever-that-will-make-you-want-to-go-shopping/)
 - [full size products](https://beauty.allwomenstalk.com/times-to-buy-beauty-minis-versus-full-sized-products/)
-- [best drugstore eye shadows](https://makeup.allwomenstalk.com/best-drugstore-eye-makeup-products/)
 - [scarecrow makeup](https://makeup.allwomenstalk.com/amazing-works-of-special-effects-makeup-youve-gotta-see-to-believe/)
-- [9 Ways to save Money on Cosmetics ...](https://money.allwomenstalk.com/ways-to-save-money-on-cosmetics/)
-- [7 Hot New Makeup Products to Try ...](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [almay eyeshadow palette](https://makeup.allwomenstalk.com/tempting-products-from-almay-that-will-make-you-consider-buying-all-new-makeup/)
+- [best drugstore eye shadows](https://makeup.allwomenstalk.com/best-drugstore-eye-makeup-products/)
+- [9 Ways to save Money on Cosmetics](https://money.allwomenstalk.com/ways-to-save-money-on-cosmetics/)
+- [7 Hot New Makeup Products to Try](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
 
 ## Site Information
 

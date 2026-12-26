@@ -1,12 +1,12 @@
 ---
-title: "Step up Your Smokey Eye Game with Celeb Inspo ..."
-description: "Ashley Olsen; Olivia Wilde; Cara Delevingne; Emma Roberts; Keira Knightley"
+title: "Step up Your Smokey Eye Game with Celeb Inspo"
+description: "Whether you're out on the town or just going to the mall, a smokey eye can easily amp up your look."
 url: "https://makeup.allwomenstalk.com/step-up-your-smokey-eye-game-with-celeb-inspo/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# Step up Your Smokey Eye Game with Celeb Inspo ...
+# Step up Your Smokey Eye Game with Celeb Inspo
 
 Whether you're out on the town or just going to the mall, a [smokey eye](https://makeup.allwomenstalk.com/how-to-create-a-reverse-smokey-eye/) can easily amp up your look. Dark makeup is very popular this season because it instantly makes you look edgier. These celebrities have perfected their smokey eye looks and you can use them as inspiration for next time!
 
@@ -74,18 +74,18 @@ Who do you think had the best smokey eye?
 
 ## Related Posts
 
-- [color riche le stylo infinite sky](https://beauty.allwomenstalk.com/ways-to-make-your-eyes-look-younger/)
-- [do you put on mascara before false eyelashes](https://makeup.allwomenstalk.com/ways-to-make-the-most-of-false-eyelashes/)
 - [loreal color riche le stylo shadow eternal blue](https://makeup.allwomenstalk.com/should-your-makeup-match-your-outfit/)
-- [5 minute makeup tutorial for beginners](https://makeup.allwomenstalk.com/steps-for-a-five-minute-makeup-routine/)
-- [loreal color riche stylo shadow paradise](https://makeup.allwomenstalk.com/makeup-tricks-to-make-your-eyes-look-beautifully-bright/)
 - [wine red eyeshadow](https://makeup.allwomenstalk.com/ideas-for-a-fall-makeup-look/)
-- [eye liner ideas](https://makeup.allwomenstalk.com/makeup-ideas-for-when-youre-bored/)
+- [loreal color riche stylo shadow paradise](https://makeup.allwomenstalk.com/makeup-tricks-to-make-your-eyes-look-beautifully-bright/)
 - [make up artist to the stars](https://makeup.allwomenstalk.com/awesome-make-up-artists-to-the-stars/)
+- [eye liner ideas](https://makeup.allwomenstalk.com/makeup-ideas-for-when-youre-bored/)
 - [makeup for thanksgiving](https://makeup.allwomenstalk.com/easy-tips-for-your-thanksgiving-make-up-look/)
-- [loreal color riche le stylo smoky shadow bottomles...](https://makeup.allwomenstalk.com/makeup-tips-and-tricks-for-teens/)
-- [Top 10 Smoky Eyes on Celebrities ...](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
-- [Beauty Tutorial: How to Get That Fabulous Smoky Lo...](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look/)
+- [loreal color riche le stylo smoky shadow bottomless java](https://makeup.allwomenstalk.com/makeup-tips-and-tricks-for-teens/)
+- [5 minute makeup tutorial for beginners](https://makeup.allwomenstalk.com/steps-for-a-five-minute-makeup-routine/)
+- [do you put on mascara before false eyelashes](https://makeup.allwomenstalk.com/ways-to-make-the-most-of-false-eyelashes/)
+- [color riche le stylo infinite sky](https://beauty.allwomenstalk.com/ways-to-make-your-eyes-look-younger/)
+- [Top 10 Smoky Eyes on Celebrities](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
+- [Beauty Tutorial: How to Get That Fabulous Smoky Look](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look/)
 
 ## Site Information
 

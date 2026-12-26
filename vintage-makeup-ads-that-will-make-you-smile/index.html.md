@@ -1,12 +1,12 @@
 ---
-title: "9 Vintage Makeup Ads That Will Make You Smile ..."
-description: "Magic Mascara; Don’t It Make My Brown Eyes Blue; Slick Little Flicks; Patent Leather Eyeliner; The Birth of the Palette"
+title: "9 Vintage Makeup Ads That Will Make You Smile"
+description: "While looking through the vintage makeup ads, I couldn’t help but smile at some of the looks that were considered flattering."
 url: "https://makeup.allwomenstalk.com/vintage-makeup-ads-that-will-make-you-smile/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 9 Vintage Makeup Ads That Will Make You Smile ...
+# 9 Vintage Makeup Ads That Will Make You Smile
 
 While looking through the vintage makeup ads, I couldn’t help but smile at some of the looks that were considered flattering. Blue all-over eyeshadow, and pink frosted lips, make me cringe, while bright red rouge slapped on cheeks without any attempt at blending is downright scary. What I find very interesting is how all of the makeup and the tools that were used, have evolved into something as fabulous as what we have available today. These vintage makeup ads make me glad it’s 2014!
 
@@ -68,18 +68,18 @@ I love looking at vintage advertising for most any product, and makeup is especi
 
 ## Related Posts
 
-- [good drugstore primer](https://makeup.allwomenstalk.com/best-drugstore-primers-to-use-right-now/)
 - [maximalist eyeshadow bottomless](https://makeup.allwomenstalk.com/sephora-products-that-changed-the-way-i-view-cosmetics/)
-- [almay eyeshadow palette](https://makeup.allwomenstalk.com/tempting-products-from-almay-that-will-make-you-consider-buying-all-new-makeup/)
-- [nars product](https://makeup.allwomenstalk.com/compelling-nars-products-that-will-justify-their-price/)
 - [cruelty free affordable makeup](https://makeup.allwomenstalk.com/awesome-cruelty-free-cosmetic-brands-to-try/)
-- [makeup forever duo mat](https://makeup.allwomenstalk.com/products-from-makeup-forever-that-will-make-you-want-to-go-shopping/)
-- [maybelline beauty products](https://makeup.allwomenstalk.com/best-maybelline-makeup-products-by-popular-request/)
-- [full size products](https://beauty.allwomenstalk.com/times-to-buy-beauty-minis-versus-full-sized-products/)
 - [gold beauty products](https://beauty.allwomenstalk.com/ultra-luxurious-beauty-products-that-contain-gold/)
+- [maybelline beauty products](https://makeup.allwomenstalk.com/best-maybelline-makeup-products-by-popular-request/)
+- [good drugstore primer](https://makeup.allwomenstalk.com/best-drugstore-primers-to-use-right-now/)
+- [nars product](https://makeup.allwomenstalk.com/compelling-nars-products-that-will-justify-their-price/)
+- [makeup forever duo mat](https://makeup.allwomenstalk.com/products-from-makeup-forever-that-will-make-you-want-to-go-shopping/)
+- [full size products](https://beauty.allwomenstalk.com/times-to-buy-beauty-minis-versus-full-sized-products/)
 - [scarecrow makeup](https://makeup.allwomenstalk.com/amazing-works-of-special-effects-makeup-youve-gotta-see-to-believe/)
-- [9 Make up Tricks for a Picture Perfect Face ...](https://makeup.allwomenstalk.com/make-up-tricks-for-a-picture-perfect-face/)
-- [8 Fabulous Makeup Tips to Make You Look Younger .....](https://makeup.allwomenstalk.com/fabulous-makeup-tips-to-make-you-look-younger/)
+- [almay eyeshadow palette](https://makeup.allwomenstalk.com/tempting-products-from-almay-that-will-make-you-consider-buying-all-new-makeup/)
+- [9 Make up Tricks for a Picture Perfect Face](https://makeup.allwomenstalk.com/make-up-tricks-for-a-picture-perfect-face/)
+- [8 Fabulous Makeup Tips to Make You Look Younger](https://makeup.allwomenstalk.com/fabulous-makeup-tips-to-make-you-look-younger/)
 
 ## Site Information
 

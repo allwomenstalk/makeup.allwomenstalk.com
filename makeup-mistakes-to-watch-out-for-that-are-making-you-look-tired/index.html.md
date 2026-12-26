@@ -1,12 +1,12 @@
 ---
-title: "Makeup Mistakes to Watch out for That Are Making You Look Tired ..."
-description: "You're Using the Wrong Concealer under Your Eyes; You Didn't Moisturize; You Don't Use Primer on Your Eyes; You Use the Same Color All over"
+title: "Makeup Mistakes to Watch out for That Are Making You Look Tired"
+description: "Chances are you don't get enough sleep every night of the week. Many women are lacking on shut eye, which can cause tons of issues."
 url: "https://makeup.allwomenstalk.com/makeup-mistakes-to-watch-out-for-that-are-making-you-look-tired/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-11-12"
 ---
 
-# Makeup Mistakes to Watch out for That Are Making You Look Tired ...
+# Makeup Mistakes to Watch out for That Are Making You Look Tired
 
 Chances are you don't get enough sleep every night of the week. Many women are lacking on shut eye, which can cause tons of issues. It leads to an increase in appetite, stress and can play havoc on how you look. If you're like me, you probably use makeup to cover up your late night, but you could be doing it all wrong. Don't worry - I was too. Here are some mistakes that could leave you looking more sleepy than you really are. Avoid them and you'll look well rested in no time. While you're at it, hit the sack early tonight. Your body will thank you tomorrow.
 
@@ -57,17 +57,17 @@ Are you making any of these mistakes? How do you plan to fix the problem?
 ## Related Posts
 
 - [how to fill in thin eyebrows](https://beauty.allwomenstalk.com/lifesaving-shaping-tips-for-girls-with-thin-eyebrows/)
-- [loreal paris riche le stylo shadow primped and pre...](https://makeup.allwomenstalk.com/totally-cool-new-eye-makeup-trends-of-youve-got-to-see/)
-- [color riche le smoky eye garnet](https://makeup.allwomenstalk.com/ways-the-right-eyeliner-affects-your-eye-shape/)
 - [girls makeup photo](https://makeup.allwomenstalk.com/this-girl-brings-indian-makeup-looks-to-a-whole-new-level-must-see/)
-- [paris riche primped](https://makeup.allwomenstalk.com/beauty-bloggers-are-flocking-to-this-feather-eyebrows-trend/)
-- [classic bridal makeup](https://wedding.allwomenstalk.com/bridal-makeup-inspos-from-youtube-for-your-big-day/)
 - [envious clothing](https://makeup.allwomenstalk.com/this-goddess-will-make-you-envious-of-her-makeup-techniques/)
 - [line of demarcation makeup](https://makeup.allwomenstalk.com/expert-tips-to-look-like-youre-not-wearing-makeup/)
 - [stylish makeup for girls](https://makeup.allwomenstalk.com/how-to-spot-fake-vs-designer-makeup-for-girls-wanting-to-make-sure-its-legit/)
+- [paris riche primped](https://makeup.allwomenstalk.com/beauty-bloggers-are-flocking-to-this-feather-eyebrows-trend/)
+- [color riche le smoky eye garnet](https://makeup.allwomenstalk.com/ways-the-right-eyeliner-affects-your-eye-shape/)
+- [classic bridal makeup](https://wedding.allwomenstalk.com/bridal-makeup-inspos-from-youtube-for-your-big-day/)
 - [eyebrow shaping techniques](https://beauty.allwomenstalk.com/beginners-eyebrow-shaping-tips-for-girls-wanting-perfect-brows/)
-- [Top 8 Makeup Mistakes Beginners Make ...](https://beauty.allwomenstalk.com/top-makeup-mistakes-beginners-make/)
-- [7 Makeup Mistakes Mature Women Make ...](https://makeup.allwomenstalk.com/makeup-mistakes-mature-women-make/)
+- [loreal paris riche le stylo shadow primped and previous](https://makeup.allwomenstalk.com/totally-cool-new-eye-makeup-trends-of-youve-got-to-see/)
+- [Top 8 Makeup Mistakes Beginners Make](https://beauty.allwomenstalk.com/top-makeup-mistakes-beginners-make/)
+- [7 Makeup Mistakes Mature Women Make](https://makeup.allwomenstalk.com/makeup-mistakes-mature-women-make/)
 
 ## Site Information
 

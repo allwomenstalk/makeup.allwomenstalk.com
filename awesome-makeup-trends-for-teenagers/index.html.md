@@ -1,12 +1,12 @@
 ---
-title: "8 Awesome Makeup Trends for Teenagers ..."
-description: "Sparkle & Glitter; Colored Eyeliner; Natural Look; Lengthening Mascara; BB Cream"
+title: "8 Awesome Makeup Trends for Teenagers"
+description: "With all of the different makeup trends for teenagers out there, it can be hard to keep track of what is hot for 2013!"
 url: "https://makeup.allwomenstalk.com/awesome-makeup-trends-for-teenagers/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 8 Awesome Makeup Trends for Teenagers ...
+# 8 Awesome Makeup Trends for Teenagers
 
 With all of the different makeup trends for teenagers out there, it can be hard to keep track of what is hot for 2013! If you're a teen and you're dying for some makeup trends for teenagers that apply for 2013, take a look below! I've got everything from sparkly glitter all the way to lengthening mascara. Remember, the eyes have it all in 2013!
 
@@ -47,17 +47,17 @@ So all you teens out there, what other makeup trends for teenagers do you love? 
 ## Related Posts
 
 - [ivory colour skin](https://makeup.allwomenstalk.com/clever-makeup-tips-for-ivory-skin/)
-- [office makeup tips](https://makeup.allwomenstalk.com/makeup-tips-for-the-office/)
-- [eye liner color for green eyes](https://makeup.allwomenstalk.com/best-eyeliners-for-green-eyes/)
 - [tomboy glow up](https://makeup.allwomenstalk.com/splendid-makeup-tips-for-tomboys/)
-- [how to make the eyes bigger](https://beauty.allwomenstalk.com/ways-to-make-your-eyes-look-bigger/)
 - [eye makeup unique](https://makeup.allwomenstalk.com/swirl-makeup-tutorials-for-unique-eye-makeup/)
+- [makeup red lip](https://makeup.allwomenstalk.com/clever-eye-makeup-tips-to-go-with-red-lipstick/)
+- [office makeup tips](https://makeup.allwomenstalk.com/makeup-tips-for-the-office/)
+- [how to make hazel eyes pop with makeup](https://makeup.allwomenstalk.com/makeup-tips-for-hazel-eyes/)
+- [how to make the eyes bigger](https://beauty.allwomenstalk.com/ways-to-make-your-eyes-look-bigger/)
 - [wide set almond eyes](https://makeup.allwomenstalk.com/tips-on-how-to-find-out-your-eye-shape/)
 - [best makeup for someone who doesn't wear makeup](https://makeup.allwomenstalk.com/makeup-tips-for-girls-who-hate-makeup/)
-- [makeup red lip](https://makeup.allwomenstalk.com/clever-eye-makeup-tips-to-go-with-red-lipstick/)
-- [how to make hazel eyes pop with makeup](https://makeup.allwomenstalk.com/makeup-tips-for-hazel-eyes/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
-- [7 Makeup Must-Haves for Teen Girls ...](https://allwomenstalk.com/7-makeup-must-haves-for-teen-girls/)
+- [eye liner color for green eyes](https://makeup.allwomenstalk.com/best-eyeliners-for-green-eyes/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [7 Makeup Must-Haves for Teen Girls](https://allwomenstalk.com/7-makeup-must-haves-for-teen-girls/)
 
 ## Site Information
 

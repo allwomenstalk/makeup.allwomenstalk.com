@@ -1,12 +1,12 @@
 ---
-title: "7 Fruity Lip Glosses from Philosophy ..."
-description: "Philosophy Orange Jelly Bean Lip Shine; Philosophy Bubble Gum Lollipop Lip Shine; Philosophy Melon Daiquiri Lip Shine; Philosophy Mimosa Lip Shine"
+title: "7 Fruity Lip Glosses from Philosophy"
+description: "I love Philosophy’s super-glossy lip shines more than I love tacos… and that’s really saying something."
 url: "https://makeup.allwomenstalk.com/7-fruity-lip-glosses-from-philosophy/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Fruity Lip Glosses from Philosophy ...
+# 7 Fruity Lip Glosses from Philosophy
 
 I love Philosophy’s super-glossy lip shines more than I love tacos… and that’s really saying something. They’re incredibly lush and shiny, as the name “lip shine” implies, and this spring, they’re released a slew of new scents/flavors I can’t wait to try… my shopping cart is loaded and my debit card is ready to go! Here are 7 fruity new lip glosses from Philosophy!
 
@@ -51,16 +51,16 @@ I can’t wait to try that Beach Girl lip shine, and I’ll bet the Orange Jelly
 
 - [almay one coat thickening mascara](https://makeup.allwomenstalk.com/volumizing-mascaras/)
 - [lash stylist mascara](https://allwomenstalk.com/review-maybelline-lash-stylist/)
-- [REVIEW: Blissoma's Lip Elixir ...](https://allwomenstalk.com/review-blissomas-lip-elixir/)
-- [john frieda luminous glaze review](https://allwomenstalk.com/review-john-frieda-luminous-color-glaze/)
+- [nivea a kiss of smoothness](https://love.allwomenstalk.com/nivea-kiss-of-a-lifetime-contest/)
 - [nivea give-away](https://love.allwomenstalk.com/giveaway-contest-niveas-love-your-lips-share-your-kiss-2/)
 - [maybelline subway mascara](https://allwomenstalk.com/review-covergirl-lash-exact-mascara/)
-- [REVIEW: Maybelline ...](https://allwomenstalk.com/review-maybelline/)
 - [l oreal sublime glow reviews](https://allwomenstalk.com/review-loreal-sublime-glow/)
-- [Beauty Soundbites \[ Lips \] ...](https://allwomenstalk.com/beauty-soundbites-lips/)
-- [nivea a kiss of smoothness](https://love.allwomenstalk.com/nivea-kiss-of-a-lifetime-contest/)
-- [7 Great Skin Care Sets from Philosophy ...](https://skincare.allwomenstalk.com/7-great-skin-care-sets-from-philosophy/)
-- [7 Fab Spring Products from Philosophy ...](https://skincare.allwomenstalk.com/7-fab-spring-products-from-philosophy/)
+- [REVIEW: Maybelline](https://allwomenstalk.com/review-maybelline/)
+- [john frieda luminous glaze review](https://allwomenstalk.com/review-john-frieda-luminous-color-glaze/)
+- [Beauty Soundbites \[ Lips \]](https://allwomenstalk.com/beauty-soundbites-lips/)
+- [REVIEW: Blissoma's Lip Elixir](https://allwomenstalk.com/review-blissomas-lip-elixir/)
+- [7 Great Skin Care Sets from Philosophy](https://skincare.allwomenstalk.com/7-great-skin-care-sets-from-philosophy/)
+- [7 Fab Spring Products from Philosophy](https://skincare.allwomenstalk.com/7-fab-spring-products-from-philosophy/)
 
 ## Site Information
 

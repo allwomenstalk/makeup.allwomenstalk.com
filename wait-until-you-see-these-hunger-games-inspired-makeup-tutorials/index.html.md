@@ -1,12 +1,12 @@
 ---
-title: "Wait until You See These Hunger Games Inspired Makeup Tutorials ..."
-description: "EYES on FIRE; GLITTER HUNGER GAMES; MOCKINGjAY on FIRE; The GIRL on FIRE; CAPITOL COUTURE"
+title: "Wait until You See These Hunger Games Inspired Makeup Tutorials"
+description: "The Hunger Games is in full swing with the release of Mockingjay Part 2!"
 url: "https://makeup.allwomenstalk.com/wait-until-you-see-these-hunger-games-inspired-makeup-tutorials/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Wait until You See These Hunger Games Inspired Makeup Tutorials ...
+# Wait until You See These Hunger Games Inspired Makeup Tutorials
 
 The Hunger Games is in full swing with the release of Mockingjay Part 2! For all my Hunger Games fans, check out these ahhh-mazing inspired makeup tutorials!
 
@@ -41,17 +41,17 @@ Ah, the ever so striking Katniss Everdeen glam look is to die for!
 ## Related Posts
 
 - [estee lalonde tattoo removal](https://makeup.allwomenstalk.com/make-these-new-years-resolutions-with-your-makeup/)
-- [false eyebrows](https://makeup.allwomenstalk.com/heres-how-to-fake-your-way-to-fuller-sexier-brows/)
-- [what lip color goes with green eyeshadow](https://makeup.allwomenstalk.com/how-to-use-red-and-green-in-your-makeup-routine/)
-- [makeup addict](https://makeup.allwomenstalk.com/things-every-makeup-addict-understands/)
-- [precious lashes](https://beauty.allwomenstalk.com/how-to-look-after-your-precious-eyelashes/)
-- [paris color le stylo smoky eye conquest](https://makeup.allwomenstalk.com/make-yourself-shine-on-new-years-with-these-makeup-looks/)
 - [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/double-winged-eyeliner-looks-youll-want-to-copy/)
-- [loreal paris riche le stylo shadow rose nude](https://makeup.allwomenstalk.com/makeup-tricks-to-get-all-eyes-focused-on-your-eyes/)
-- [best contouring makeup products](https://makeup.allwomenstalk.com/makeup-sets-thatll-make-contouring-easier-on-you/)
 - [loreal la maximalist eyeshadow neon skirt](https://beauty.allwomenstalk.com/a-beginners-guide-to-tweezing-your-brows/)
-- [7 Best YouTube Make-up Tutorials ...](https://allwomenstalk.com/7-best-youtube-make-up-tutorials/)
-- [7 Makeup Tutorials You Must Watch ...](https://makeup.allwomenstalk.com/makeup-tutorials-you-must-watch/)
+- [what lip color goes with green eyeshadow](https://makeup.allwomenstalk.com/how-to-use-red-and-green-in-your-makeup-routine/)
+- [best contouring makeup products](https://makeup.allwomenstalk.com/makeup-sets-thatll-make-contouring-easier-on-you/)
+- [paris color le stylo smoky eye conquest](https://makeup.allwomenstalk.com/make-yourself-shine-on-new-years-with-these-makeup-looks/)
+- [loreal paris riche le stylo shadow rose nude](https://makeup.allwomenstalk.com/makeup-tricks-to-get-all-eyes-focused-on-your-eyes/)
+- [makeup addict](https://makeup.allwomenstalk.com/things-every-makeup-addict-understands/)
+- [false eyebrows](https://makeup.allwomenstalk.com/heres-how-to-fake-your-way-to-fuller-sexier-brows/)
+- [precious lashes](https://beauty.allwomenstalk.com/how-to-look-after-your-precious-eyelashes/)
+- [7 Best YouTube Make-up Tutorials](https://allwomenstalk.com/7-best-youtube-make-up-tutorials/)
+- [7 Makeup Tutorials You Must Watch](https://makeup.allwomenstalk.com/makeup-tutorials-you-must-watch/)
 
 ## Site Information
 

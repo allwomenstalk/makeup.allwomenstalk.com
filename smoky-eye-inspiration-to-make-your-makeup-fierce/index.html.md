@@ -1,12 +1,12 @@
 ---
-title: "Smoky Eye Inspiration to Make Your Makeup Fierce ..."
-description: "Perfect for Daytime; Add Some Glitter; For a Night out; Subtle and Perfect; Super Colorful"
+title: "Smoky Eye Inspiration to Make Your Makeup Fierce"
+description: "A great smoky eye can be a girl's best friend. Once you master it, you'll love how it can transform your entire look."
 url: "https://makeup.allwomenstalk.com/smoky-eye-inspiration-to-make-your-makeup-fierce/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# Smoky Eye Inspiration to Make Your Makeup Fierce ...
+# Smoky Eye Inspiration to Make Your Makeup Fierce
 
 A great smoky eye can be a girl's best friend. Once you master it, you'll love how it can transform your entire look. Sometimes, you need to see others do the smoky eye before you can get it right. Use these photos are all the inspiration you need.
 
@@ -136,16 +136,16 @@ Are you inspired? Which look is your favorite?
 
 - [paris smoky eye hollywood icon](https://makeup.allwomenstalk.com/bad-makeup-habits-you-have-to-drop/)
 - [make up problem](https://makeup.allwomenstalk.com/solutions-to-your-pesky-makeup-problems/)
-- [the best lash primer](https://makeup.allwomenstalk.com/how-exactly-do-you-use-lash-primer/)
-- [what is jennifer lawrence natural hair color](https://makeup.allwomenstalk.com/makeup-looks-inspired-by-jennifer-lawrence/)
-- [best makeup primer for beginners](https://makeup.allwomenstalk.com/makeup-primers-for-beginners/)
-- [basic makeup images](https://makeup.allwomenstalk.com/basic-makeup-tips-for-girls-who-hate-makeup/)
-- [how many shades darker for contouring](https://makeup.allwomenstalk.com/how-clown-contouring-is-done/)
-- [chanel makeup tips](https://makeup.allwomenstalk.com/makeup-tips-that-work-as-well-as-plastic-surgery/)
 - [eyeliner hack](https://makeup.allwomenstalk.com/eyeliner-for-beginners/)
 - [sephora urban decay space cowboy](https://makeup.allwomenstalk.com/glamorous-golden-glitter-makeup-looks/)
-- [Beauty Tutorial: How to Get That Fabulous Smoky Lo...](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look/)
-- [Beauty Tutorial: How to Get That Fabulous Smoky Lo...](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look-2/)
+- [what is jennifer lawrence natural hair color](https://makeup.allwomenstalk.com/makeup-looks-inspired-by-jennifer-lawrence/)
+- [the best lash primer](https://makeup.allwomenstalk.com/how-exactly-do-you-use-lash-primer/)
+- [best makeup primer for beginners](https://makeup.allwomenstalk.com/makeup-primers-for-beginners/)
+- [chanel makeup tips](https://makeup.allwomenstalk.com/makeup-tips-that-work-as-well-as-plastic-surgery/)
+- [basic makeup images](https://makeup.allwomenstalk.com/basic-makeup-tips-for-girls-who-hate-makeup/)
+- [how many shades darker for contouring](https://makeup.allwomenstalk.com/how-clown-contouring-is-done/)
+- [Beauty Tutorial: How to Get That Fabulous Smoky Look](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look/)
+- [Beauty Tutorial: How to Get That Fabulous Smoky Look](https://allwomenstalk.com/beauty-tutorial-how-to-get-that-fabulous-smoky-look-2/)
 
 ## Site Information
 

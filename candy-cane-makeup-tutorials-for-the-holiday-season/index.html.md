@@ -1,12 +1,12 @@
 ---
-title: "7 Candy Cane Makeup Tutorials for the Holiday Season ..."
-description: "Candy Cane Eyeliner; Candy Cane Lips; Candy Cane Colors; Candy Cane Eyes; Candy Canes All over"
+title: "7 Candy Cane Makeup Tutorials for the Holiday Season"
+description: "Instead of wearing red and green makeup, you should try wearing red and white makeup. Why?"
 url: "https://makeup.allwomenstalk.com/candy-cane-makeup-tutorials-for-the-holiday-season/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-11-30"
 ---
 
-# 7 Candy Cane Makeup Tutorials for the Holiday Season ...
+# 7 Candy Cane Makeup Tutorials for the Holiday Season
 
 Instead of wearing red and green makeup, you should try wearing red and white makeup. Why? Because of candy canes, of course! They look as good as they taste, after all. That's why you should follow the advice in these tutorials to create candy cane inspired holiday looks:
 
@@ -42,18 +42,18 @@ You might not want to wear all of these out of the house, but they'll be perfect
 
 ## Related Posts
 
-- [christmas makeup](https://makeup.allwomenstalk.com/adorable-makeup-looks-youll-want-to-wear-on-christmas-day/)
 - [best tattoo cover up makeup](https://beauty.allwomenstalk.com/how-to-cover-up-your-tattoos-with-makeup/)
-- [loreal la maximalist eyeshadow neon skirt](https://beauty.allwomenstalk.com/a-beginners-guide-to-tweezing-your-brows/)
-- [estee lalonde tattoo removal](https://makeup.allwomenstalk.com/make-these-new-years-resolutions-with-your-makeup/)
-- [riche le stylo shadow blue spark](https://makeup.allwomenstalk.com/how-to-apply-eyeshadow-without-making-any-mistakes/)
-- [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/double-winged-eyeliner-looks-youll-want-to-copy/)
 - [sexiest makeup](https://makeup.allwomenstalk.com/sexy-makeup-infographics-to-get-you-ready-for-holidays/)
-- [stylo smoky eye blinged](https://lifestyle.allwomenstalk.com/how-to-create-a-cute-cut-crease-with-your-eye-shadow/)
 - [star wars schminke](https://fashion.allwomenstalk.com/sexy-star-wars-inspired-makeup-and-hair-tutorials/)
+- [stylo smoky eye blinged](https://lifestyle.allwomenstalk.com/how-to-create-a-cute-cut-crease-with-your-eye-shadow/)
+- [christmas makeup](https://makeup.allwomenstalk.com/adorable-makeup-looks-youll-want-to-wear-on-christmas-day/)
+- [riche le stylo shadow blue spark](https://makeup.allwomenstalk.com/how-to-apply-eyeshadow-without-making-any-mistakes/)
 - [katniss makeup artist](https://makeup.allwomenstalk.com/wait-until-you-see-these-hunger-games-inspired-makeup-tutorials/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [7 Best YouTube Make-up Tutorials ...](https://allwomenstalk.com/7-best-youtube-make-up-tutorials/)
+- [estee lalonde tattoo removal](https://makeup.allwomenstalk.com/make-these-new-years-resolutions-with-your-makeup/)
+- [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/double-winged-eyeliner-looks-youll-want-to-copy/)
+- [loreal la maximalist eyeshadow neon skirt](https://beauty.allwomenstalk.com/a-beginners-guide-to-tweezing-your-brows/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [7 Best YouTube Make-up Tutorials](https://allwomenstalk.com/7-best-youtube-make-up-tutorials/)
 
 ## Site Information
 

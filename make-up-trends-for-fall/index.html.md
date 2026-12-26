@@ -1,12 +1,12 @@
 ---
-title: "10 Make-up Trends for Fall 2018 ..."
-description: "Pinched Cheeks; Emerald Smoky Eye; Power Lips; Hot Pink Eyelids; Super Lashes"
+title: "10 Make-up Trends for Fall 2018"
+description: "One of the best things about makeup is that people are constantly finding new and exciting things to do with it."
 url: "https://makeup.allwomenstalk.com/make-up-trends-for-fall/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 10 Make\-up Trends for Fall 2018 ...
+# 10 Make\-up Trends for Fall 2018
 
 One of the best things about makeup is that people are constantly finding new and exciting things to do with it. You would think that a few staple products would only be able to create so many looks, but every season new techniques come around, along with a few old favourites that are ready to come back in the rotation! Any makeup enthusiast will know that there is a big difference between what looks are hot in the summer and what looks are hot in the fall. With September now in full swing, it’s time to see what this year has in store! Here are ten **makeup trends for fall 2018**.
 
@@ -73,17 +73,17 @@ Everyone is aiming to look a little more rebellious than usual this fall. Go for
 ## Related Posts
 
 - [2019 travel trends](https://travel.allwomenstalk.com/top-travel-trends-for/)
-- [Trends Blooming Gorgeous!](https://allwomenstalk.com/trends-blooming-gorgeous/)
 - [makeup looks 2019](https://makeup.allwomenstalk.com/hottest-makeup-trends-for/)
 - [spring/summer fashion trends 2023](https://allwomenstalk.com/spring-summer-fashion-trends/)
 - [armitron heart watch](https://allwomenstalk.com/armitron-watches/)
-- [fantastic makeup](https://allwomenstalk.com/fabulous-makeup-trends-for-spring-summer/)
 - [2007 jewelry](https://allwomenstalk.com/what-is-hot-jewelry-trends/)
 - [beauty trends winter](https://allwomenstalk.com/7-fashionable-beauty-trends-for-winter/)
-- [Fall 2008 Beauty Trend Gray and Purple Eyes ...](https://allwomenstalk.com/fall-beauty-trend-gray-and-purple-eyes/)
 - [fall fashion finds](https://allwomenstalk.com/top-10-fall-fashion-finds/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
-- [8 Make up Tricks for Autumn ...](https://makeup.allwomenstalk.com/make-up-tricks-for-autumn/)
+- [Trends Blooming Gorgeous!](https://allwomenstalk.com/trends-blooming-gorgeous/)
+- [Fall 2008 Beauty Trend Gray and Purple Eyes](https://allwomenstalk.com/fall-beauty-trend-gray-and-purple-eyes/)
+- [fantastic makeup](https://allwomenstalk.com/fabulous-makeup-trends-for-spring-summer/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [8 Make up Tricks for Autumn](https://makeup.allwomenstalk.com/make-up-tricks-for-autumn/)
 
 ## Site Information
 

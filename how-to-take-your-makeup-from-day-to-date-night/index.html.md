@@ -1,12 +1,12 @@
 ---
-title: "How to Take Your Makeup from Day to Date Night ..."
-description: "Do Damage Control First; Add a Small Layer of Foundation; Touch up Your Blush; Use Powder Sparingly; Add a Bit of Depth in the Crease"
+title: "How to Take Your Makeup from Day to Date Night"
+description: "So you’ve got a date after work but you can’t exactly show up for your job with date makeup."
 url: "https://makeup.allwomenstalk.com/how-to-take-your-makeup-from-day-to-date-night/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2015-10-25"
 ---
 
-# How to Take Your Makeup from Day to Date Night ...
+# How to Take Your Makeup from Day to Date Night
 
 So you’ve got a date after work but you can’t exactly show up for your job with date makeup. These tips can help you to easily, flawlessly take your makeup from day to date. A few quick steps can change your look from professional to sultry and sexy. Why start from scratch when a few touch ups can produce the same results?
 
@@ -42,18 +42,18 @@ These’re 7 steps to take your makeup from day to date. What’re your secrets 
 
 ## Related Posts
 
+- [flawless genius](https://makeup.allwomenstalk.com/tips-for-applying-your-concealer-flawlessly/)
+- [makeup on point](https://makeup.allwomenstalk.com/second-makeup-tweaks/)
 - [pink preppy makeup](https://makeup.allwomenstalk.com/makeup-thatll-make-you-look-preppy/)
-- [paris smoky eye hollywood icon](https://makeup.allwomenstalk.com/bad-makeup-habits-you-have-to-drop/)
 - [mascara tips for beginners](https://makeup.allwomenstalk.com/mascara-for-beginners/)
 - [loreal riche le smoky eye shadow blinged](https://makeup.allwomenstalk.com/makeup-videos-that-illustrate-perfect-cat-eyes/)
-- [makeup on point](https://makeup.allwomenstalk.com/second-makeup-tweaks/)
-- [loreal le stylo smoky eye amber](https://makeup.allwomenstalk.com/smoky-eye-inspiration-to-make-your-makeup-fierce/)
 - [mascara kylie jenner](https://makeup.allwomenstalk.com/steal-kylie-jenners-mascara-trick/)
-- [flawless genius](https://makeup.allwomenstalk.com/tips-for-applying-your-concealer-flawlessly/)
+- [loreal le stylo smoky eye amber](https://makeup.allwomenstalk.com/smoky-eye-inspiration-to-make-your-makeup-fierce/)
+- [paris smoky eye hollywood icon](https://makeup.allwomenstalk.com/bad-makeup-habits-you-have-to-drop/)
 - [make up problem](https://makeup.allwomenstalk.com/solutions-to-your-pesky-makeup-problems/)
 - [eyeliner hack](https://makeup.allwomenstalk.com/eyeliner-for-beginners/)
-- [Summerproof Your Makeup Look ...](https://allwomenstalk.com/summerproof-your-makeup-look/)
-- [10 Fabulous Tips on How to Take Your Look from Day...](https://beauty.allwomenstalk.com/fabulous-tips-on-how-to-take-your-look-from-day-to-night/)
+- [Summerproof Your Makeup Look](https://allwomenstalk.com/summerproof-your-makeup-look/)
+- [10 Fabulous Tips on How to Take Your Look from Day to Night](https://beauty.allwomenstalk.com/fabulous-tips-on-how-to-take-your-look-from-day-to-night/)
 
 ## Site Information
 

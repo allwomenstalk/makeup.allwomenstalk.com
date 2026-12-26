@@ -1,12 +1,12 @@
 ---
-title: "8 Cringe-Worthy Makeup Trends Ever ..."
-description: "Electric Blue Eye Shadow; Black Lip Liner; Guyliner; Frosted Lips; Sharpie Eyebrows"
+title: "8 Cringe-Worthy Makeup Trends Ever"
+description: "We’ve seen a lot of makeup trends throughout the years and I’d just like to remind you of how far we’ve come with 8 of the worst makeup ever!"
 url: "https://makeup.allwomenstalk.com/cringe-worthy-makeup-trends-ever/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Cringe\-Worthy Makeup Trends Ever ...
+# 8 Cringe\-Worthy Makeup Trends Ever
 
 We’ve seen a lot of makeup trends throughout the years and I’d just like to remind you of how far we’ve come with 8 of the [worst makeup](https://makeup.allwomenstalk.com/worst-makeup-brands-out-there/) ever! You might’ve even loved one of these looks at one time and rocked the hell out of it but these days, these makeup trends just won’t fly! Take a stroll down beauty memory lane with me and let’s be sure we don’t repeat our mistakes!
 
@@ -60,22 +60,20 @@ Okay, so spider leg mascara might be more of a mistake rather than one of the wo
 
 Were you guilty of wearing one of the looks in the 8 worst makeup ever? I know I am, I was fearless with makeup when I first started wearing it so I was quite reckless at times! What is your idea of one of the worst makeup trends? Any makeup trends you regret wearing?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/8380175/)
-
 ## Related Posts
 
-- [tips makeup](https://makeup.allwomenstalk.com/awesome-makeup-tips-for-green-eyes/)
-- [redhead makeup looks](https://makeup.allwomenstalk.com/little-known-makeup-tips-for-redheads/)
-- [square-shaped face](https://makeup.allwomenstalk.com/splendid-makeup-tips-for-square-shaped-faces/)
-- [paris color stylo eye shadow garnet](https://makeup.allwomenstalk.com/makeup-tricks-for-brunettes/)
 - [makeup hacks for oily skin](https://makeup.allwomenstalk.com/makeup-tricks-to-help-your-oily-face/)
 - [pastel eyeshadow looks](https://makeup.allwomenstalk.com/gorgeous-ways-to-wear-pastel-makeup/)
-- [blue makeup looks](https://makeup.allwomenstalk.com/amazing-blue-eye-makeup-tips/)
 - [hazel eyes blue eyeliner](https://makeup.allwomenstalk.com/makeup-colors-for-hazel-eyes/)
 - [sheer makeup look](https://makeup.allwomenstalk.com/ways-to-get-the-perfect-summer-makeup-look/)
+- [paris color stylo eye shadow garnet](https://makeup.allwomenstalk.com/makeup-tricks-for-brunettes/)
+- [square-shaped face](https://makeup.allwomenstalk.com/splendid-makeup-tips-for-square-shaped-faces/)
+- [blue makeup looks](https://makeup.allwomenstalk.com/amazing-blue-eye-makeup-tips/)
 - [ginger spice eye makeup](https://makeup.allwomenstalk.com/top-makeup-tips-for-redheads/)
-- [8 Unbelievably Awesome Bridal Makeup Video Tutoria...](https://wedding.allwomenstalk.com/unbelievably-awesome-bridal-makeup-video-tutorials/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [tips makeup](https://makeup.allwomenstalk.com/awesome-makeup-tips-for-green-eyes/)
+- [redhead makeup looks](https://makeup.allwomenstalk.com/little-known-makeup-tips-for-redheads/)
+- [8 Unbelievably Awesome Bridal Makeup Video Tutorials](https://wedding.allwomenstalk.com/unbelievably-awesome-bridal-makeup-video-tutorials/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
 
 ## Site Information
 

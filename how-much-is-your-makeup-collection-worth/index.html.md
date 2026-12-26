@@ -1,9 +1,9 @@
 ---
 title: "How Much is Your Makeup Collection Worth ?"
-description: "Over 35s; Teens; Top Three Spends; Why?"
+description: "Have you ever asked yourself how much is your makeup collection worth?"
 url: "https://makeup.allwomenstalk.com/how-much-is-your-makeup-collection-worth/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2018-01-30"
 ---
 
 # How Much is Your Makeup Collection Worth ?
@@ -35,17 +35,17 @@ Scary!
 ## Related Posts
 
 - [cheap highlighters](https://makeup.allwomenstalk.com/best-drugstore-highlighters-according-to-makeupalley-com/)
-- [good drugstore makeup](https://makeup.allwomenstalk.com/drugstore-makeup-products-under-10-that-are-worth-your-money/)
-- [getlemonhead](https://beauty.allwomenstalk.com/beauty-products-for-st-patricks-day/)
-- [is nars cruelty free](https://beauty.allwomenstalk.com/cruelty-free-beauty-brands-to-shop/)
-- [6 Feng Shui Beauty Essentials to Keep in Your Desk...](https://beauty.allwomenstalk.com/feng-shui-beauty-essentials-to-keep-in-your-desk/)
 - [makeup samples free](https://makeup.allwomenstalk.com/how-to-get-free-makeup-samples/)
-- [are fish scales used in cosmetics](https://makeup.allwomenstalk.com/ingredients-you-wont-believe-are-in-your-makeup/)
-- [top full coverage foundation](https://makeup.allwomenstalk.com/best-full-coverage-foundations/)
 - [date makeup looks](https://makeup.allwomenstalk.com/products-for-perfect-date-makeup/)
+- [good drugstore makeup](https://makeup.allwomenstalk.com/drugstore-makeup-products-under-10-that-are-worth-your-money/)
+- [top full coverage foundation](https://makeup.allwomenstalk.com/best-full-coverage-foundations/)
+- [are fish scales used in cosmetics](https://makeup.allwomenstalk.com/ingredients-you-wont-believe-are-in-your-makeup/)
+- [getlemonhead](https://beauty.allwomenstalk.com/beauty-products-for-st-patricks-day/)
+- [6 Feng Shui Beauty Essentials to Keep in Your Desk](https://beauty.allwomenstalk.com/feng-shui-beauty-essentials-to-keep-in-your-desk/)
+- [is nars cruelty free](https://beauty.allwomenstalk.com/cruelty-free-beauty-brands-to-shop/)
 - [can you wear makeup in middle school](https://makeup.allwomenstalk.com/makeup-products-for-middle-school-girls-to-wear/)
 - [How do You Organize Your Makeup?](https://allwomenstalk.com/how-do-you-organize-your-makeup/)
-- [Your Personal Cosmetic Palette ...](https://allwomenstalk.com/your-personal-cosmetic-palette/)
+- [Your Personal Cosmetic Palette](https://allwomenstalk.com/your-personal-cosmetic-palette/)
 
 ## Site Information
 

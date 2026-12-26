@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Stop Your Concealer from Caking ..."
-description: "Choose a Lightweight Formula as Your First Step; Apply Your Product with a Light Hand; Don’t Put Concealer Everywhere"
+title: "7 Ways to Stop Your Concealer from Caking"
+description: "There is nothing worse than cakey concealer. Instead of masking your blemishes, it just makes things look worse."
 url: "https://makeup.allwomenstalk.com/ways-to-stop-your-concealer-from-caking/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2016-03-23"
 ---
 
-# 7 Ways to Stop Your Concealer from Caking ...
+# 7 Ways to Stop Your Concealer from Caking
 
 There is nothing worse than cakey concealer. Instead of masking your blemishes, it just makes things look worse. You aren’t doomed to this problem provided you know how to get concealer on properly to prevent it from happening. Don’t worry. It’s pretty simple stuff and the payoff is huge. Here’s what the experts at Self magazine say you should be doing if you’re sick and tired of your concealer caking up on you.
 
@@ -42,18 +42,18 @@ What are your thoughts on concealer? What brand would you recommend?
 
 ## Related Posts
 
-- [natural makeup for eyes](https://makeup.allwomenstalk.com/these-natural-makeup-looks-actually-look-natural/)
-- [easy makeup tutorials](https://makeup.allwomenstalk.com/cheap-drugstore-makeup-tutorials-to-recreate/)
-- [eyeline styles](https://makeup.allwomenstalk.com/these-eyeliner-styles-are-perfect-for-any-and-all-occasions/)
-- [paris color riche stylo smoky eye neon](https://makeup.allwomenstalk.com/glitter-tears-are-the-hottest-new-makeup-trend/)
-- [correcting makeup](https://makeup.allwomenstalk.com/color-correcting-makeup-thatll-hide-your-skin-sins/)
-- [makeup hacks that actually work](https://makeup.allwomenstalk.com/weird-makeup-hacks-that-actually-work/)
-- [le stylo smoky shadow and brilliant](https://beauty.allwomenstalk.com/how-to-make-your-eyes-look-big-and-beautiful/)
 - [eye shadow tip](https://makeup.allwomenstalk.com/follow-these-tips-for-showstopping-eye-shadow/)
+- [makeup hacks that actually work](https://makeup.allwomenstalk.com/weird-makeup-hacks-that-actually-work/)
+- [paris color riche stylo smoky eye neon](https://makeup.allwomenstalk.com/glitter-tears-are-the-hottest-new-makeup-trend/)
+- [eyeline styles](https://makeup.allwomenstalk.com/these-eyeliner-styles-are-perfect-for-any-and-all-occasions/)
+- [easy makeup tutorials](https://makeup.allwomenstalk.com/cheap-drugstore-makeup-tutorials-to-recreate/)
+- [natural makeup for eyes](https://makeup.allwomenstalk.com/these-natural-makeup-looks-actually-look-natural/)
 - [pretty grunge makeup](https://makeup.allwomenstalk.com/grunge-makeup-looks-that-any-girl-can-pull-off/)
+- [correcting makeup](https://makeup.allwomenstalk.com/color-correcting-makeup-thatll-hide-your-skin-sins/)
+- [le stylo smoky shadow and brilliant](https://beauty.allwomenstalk.com/how-to-make-your-eyes-look-big-and-beautiful/)
 - [paris color stylo spark](https://makeup.allwomenstalk.com/you-can-put-a-spin-on-the-traditional-smoky-eye-with-these-tips/)
-- [7 Tips for Perfect Concealer ...](https://makeup.allwomenstalk.com/tips-for-perfect-concealer/)
-- [7 Tips to Make Your Makeup Last All Day ...](https://makeup.allwomenstalk.com/7-tips-to-make-your-makeup-last-all-day/)
+- [7 Tips for Perfect Concealer](https://makeup.allwomenstalk.com/tips-for-perfect-concealer/)
+- [7 Tips to Make Your Makeup Last All Day](https://makeup.allwomenstalk.com/7-tips-to-make-your-makeup-last-all-day/)
 
 ## Site Information
 

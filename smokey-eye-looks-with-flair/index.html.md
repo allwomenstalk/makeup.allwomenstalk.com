@@ -1,12 +1,12 @@
 ---
-title: "10 Smokey Eye Looks with Flair ..."
-description: "Dramatic Smokey Eye with Color; Colorful Smokey Eye; Orange Smokey Eye; Dark Yet Soft Smokey Eye; Red Smokey Eye"
+title: "10 Smokey Eye Looks with Flair"
+description: "There’s nothing like some flirty and sexy smokey eye looks to spice up a hum-drum day."
 url: "https://makeup.allwomenstalk.com/smokey-eye-looks-with-flair/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 10 Smokey Eye Looks with Flair ...
+# 10 Smokey Eye Looks with Flair
 
 There’s nothing like some flirty and sexy [smokey eye](https://makeup.allwomenstalk.com/how-to-create-a-reverse-smokey-eye/) looks to spice up a hum-drum day. When you look good, you feel good, which can lead to some pretty amazing things. But not all smokey eyes are created equal, and adding a little extra color to your look might be just the thing you need to go from sexy to sex goddess. If you’re planning on going for a night out with your girls, or on a date with a guy you’re really into, try some of these smokey eye looks!
 
@@ -54,18 +54,18 @@ Away with the boring old smokey eyes of the past, and welcome to these fun new l
 
 ## Related Posts
 
-- [asian big eye makeup](https://makeup.allwomenstalk.com/asian-eye-makeup-tricks-to-try/)
-- [pin up look makeup](https://makeup.allwomenstalk.com/pin-up-girl-makeup-looks-to-try/)
-- [how to apply liquid eye liner](https://makeup.allwomenstalk.com/tips-for-applying-eyeliner-perfectly/)
-- [cat eye makeup over 40](https://makeup.allwomenstalk.com/classic-makeup-looks-to-try/)
-- [good eye primers](https://makeup.allwomenstalk.com/primers-for-perfect-eyeshadow/)
-- [paris color le stylo smoky eye a twist](https://makeup.allwomenstalk.com/new-smoky-eye-looks/)
-- [beauty tips for black women](https://beauty.allwomenstalk.com/marvelous-makeup-tips-for-african-american-skin/)
-- [coral color lipstick](https://makeup.allwomenstalk.com/ways-to-incorporate-coral-makeup/)
-- [how to make your eyeliner not run](https://makeup.allwomenstalk.com/ways-to-keep-your-eyeliner-from-running/)
 - [natural makeup looks for pale skin](https://makeup.allwomenstalk.com/clever-makeup-ideas-for-medium-skin-tone/)
-- [Top 10 Smoky Eyes on Celebrities ...](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
-- [7 Best Smokey Eye Videos ...](https://allwomenstalk.com/7-best-smokey-eye-videos/)
+- [how to make your eyeliner not run](https://makeup.allwomenstalk.com/ways-to-keep-your-eyeliner-from-running/)
+- [coral color lipstick](https://makeup.allwomenstalk.com/ways-to-incorporate-coral-makeup/)
+- [beauty tips for black women](https://beauty.allwomenstalk.com/marvelous-makeup-tips-for-african-american-skin/)
+- [paris color le stylo smoky eye a twist](https://makeup.allwomenstalk.com/new-smoky-eye-looks/)
+- [good eye primers](https://makeup.allwomenstalk.com/primers-for-perfect-eyeshadow/)
+- [cat eye makeup over 40](https://makeup.allwomenstalk.com/classic-makeup-looks-to-try/)
+- [how to apply liquid eye liner](https://makeup.allwomenstalk.com/tips-for-applying-eyeliner-perfectly/)
+- [pin up look makeup](https://makeup.allwomenstalk.com/pin-up-girl-makeup-looks-to-try/)
+- [asian big eye makeup](https://makeup.allwomenstalk.com/asian-eye-makeup-tricks-to-try/)
+- [Top 10 Smoky Eyes on Celebrities](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
+- [7 Best Smokey Eye Videos](https://allwomenstalk.com/7-best-smokey-eye-videos/)
 
 ## Site Information
 

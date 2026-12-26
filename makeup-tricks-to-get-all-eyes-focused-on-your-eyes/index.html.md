@@ -1,12 +1,12 @@
 ---
-title: "7 Makeup Tricks to Get All Eyes Focused on Your Eyes ..."
-description: "Choose Eyeshadow Shades That Contrast to Your Eye Color; Don’t Forget Your Brow Bone; Master the Winged Liner Look; Discover the Magic of Lash Primer"
+title: "7 Makeup Tricks to Get All Eyes Focused on Your Eyes"
+description: "Don’t you love an eye makeup look that you can’t look away from? Do you want to know the secrets behind that sort of look?"
 url: "https://makeup.allwomenstalk.com/makeup-tricks-to-get-all-eyes-focused-on-your-eyes/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2015-12-28"
 ---
 
-# 7 Makeup Tricks to Get All Eyes Focused on Your Eyes ...
+# 7 Makeup Tricks to Get All Eyes Focused on Your Eyes
 
 Don’t you love an eye makeup look that you can’t look away from? Do you want to know the secrets behind that sort of look? These’re the 7 makeup tricks to get all eyes focused on your eyes! Every girl needs to know how to make her eyes the shining star when it comes to makeup application.
 
@@ -42,18 +42,18 @@ These’re 7 tips to help you make sure all eyes are on your eyes. How do you ma
 
 ## Related Posts
 
-- [loreal paris color shadow blinged](https://makeup.allwomenstalk.com/how-to-get-an-intense-smokey-eye/)
 - [makeup addict](https://makeup.allwomenstalk.com/things-every-makeup-addict-understands/)
-- [looking good with glasses](https://beauty.allwomenstalk.com/tweaks-thatll-make-your-glasses-look-more-stylish/)
-- [eye shape makeup](https://makeup.allwomenstalk.com/the-best-makeup-routine-for-your-eye-shape/)
 - [false eyebrows](https://makeup.allwomenstalk.com/heres-how-to-fake-your-way-to-fuller-sexier-brows/)
-- [lauren conrad makeup](https://makeup.allwomenstalk.com/steal-lauren-conrads-5-minute-makeup-routine/)
 - [precious lashes](https://beauty.allwomenstalk.com/how-to-look-after-your-precious-eyelashes/)
-- [why do i look wide in photos](https://beauty.allwomenstalk.com/all-you-need-to-do-to-make-your-eyes-look-wide-awake/)
-- [make up inspos](https://makeup.allwomenstalk.com/sexy-smokey-eye-makeup-inspos-to-rock-in/)
 - [tyra banks beauty](https://makeup.allwomenstalk.com/tyra-banks-two-minute-makeup-tutorial/)
-- [7 Makeup Tricks for Larger Eyes ...](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
-- [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
+- [make up inspos](https://makeup.allwomenstalk.com/sexy-smokey-eye-makeup-inspos-to-rock-in/)
+- [loreal paris color shadow blinged](https://makeup.allwomenstalk.com/how-to-get-an-intense-smokey-eye/)
+- [looking good with glasses](https://beauty.allwomenstalk.com/tweaks-thatll-make-your-glasses-look-more-stylish/)
+- [lauren conrad makeup](https://makeup.allwomenstalk.com/steal-lauren-conrads-5-minute-makeup-routine/)
+- [eye shape makeup](https://makeup.allwomenstalk.com/the-best-makeup-routine-for-your-eye-shape/)
+- [why do i look wide in photos](https://beauty.allwomenstalk.com/all-you-need-to-do-to-make-your-eyes-look-wide-awake/)
+- [7 Makeup Tricks for Larger Eyes](https://makeup.allwomenstalk.com/makeup-tricks-for-larger-eyes/)
+- [7 Summer Eye Makeup Tips](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
 
 ## Site Information
 

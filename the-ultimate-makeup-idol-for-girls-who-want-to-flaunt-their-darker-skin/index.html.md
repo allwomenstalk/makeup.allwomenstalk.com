@@ -1,12 +1,12 @@
 ---
-title: "The Ultimate Makeup Idol for Girls Who Want to Flaunt Their Darker Skin ..."
-description: "#1; #2; #3; #4; #5"
+title: "The Ultimate Makeup Idol for Girls Who Want to Flaunt Their Darker Skin"
+description: "I have a confession to make. I have a serious girlcrush on @sonjdradeluxe !"
 url: "https://makeup.allwomenstalk.com/the-ultimate-makeup-idol-for-girls-who-want-to-flaunt-their-darker-skin/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# The Ultimate Makeup Idol for Girls Who Want to Flaunt Their Darker Skin ...
+# The Ultimate Makeup Idol for Girls Who Want to Flaunt Their Darker Skin
 
 I have a confession to make. I have a serious girlcrush on [@sonjdradeluxe](https://www.facebook.com/unsupportedbrowser)! Don't get me wrong, it's not just because she's a total knockout, either! Number one, her hair is rad; number two, her makeup is always on point; and number three, her skin is absolutely flawless. We obviously know she's super talented and I just want to drink coffee and stare at her IG photos all day. Check out her photos below and I think you'll understand why I can't get enough of this girl!
 
@@ -309,17 +309,17 @@ I have a confession to make. I have a serious girlcrush on [@sonjdradeluxe](http
 ## Related Posts
 
 - [hottest instagram accounts 2023](https://beauty.allwomenstalk.com/hottest-beauty-products-all-influencers-are-secretly-using/)
-- [coachella color palette](https://beauty.allwomenstalk.com/drool-worthy-coachella-beauty-must-haves-for-this-year/)
-- [highlighters sephora](https://makeup.allwomenstalk.com/illuminating-highlighters-for-girls-who-want-a-radiant-complexion/)
 - [nigerian eyebrows](https://makeup.allwomenstalk.com/the-hottest-nigerian-makeup-artist-to-hit-the-web/)
 - [unicorn face makeup](https://makeup.allwomenstalk.com/droolworthy-unicorn-makeup-products/)
 - [festival makeup kit](https://makeup.allwomenstalk.com/all-the-makeup-you-need-for-this-festival-season/)
 - [best beauty products on a budget](https://beauty.allwomenstalk.com/best-beauty-products-under-20-for-girls-on-a-budget/)
-- [crystals for beauty](https://beauty.allwomenstalk.com/crystal-infused-beauty-products-for-the-new-age-girls/)
 - [makeup accessories amazon](https://makeup.allwomenstalk.com/best-selling-makeup-products-on-amazon-for-girls-who-like-quality-and-price/)
+- [coachella color palette](https://beauty.allwomenstalk.com/drool-worthy-coachella-beauty-must-haves-for-this-year/)
+- [highlighters sephora](https://makeup.allwomenstalk.com/illuminating-highlighters-for-girls-who-want-a-radiant-complexion/)
 - [urban decay unicorn](https://beauty.allwomenstalk.com/unicorn-coachella-beauty-products/)
-- [7 Fantastic Make up Tricks for Dark Skin ...](https://makeup.allwomenstalk.com/fantastic-make-up-tricks-for-dark-skin/)
-- [8 Marvelous Makeup Tips for Dark Skin...](https://makeup.allwomenstalk.com/marvelous-makeup-tips-for-dark-skin/)
+- [crystals for beauty](https://beauty.allwomenstalk.com/crystal-infused-beauty-products-for-the-new-age-girls/)
+- [7 Fantastic Make up Tricks for Dark Skin](https://makeup.allwomenstalk.com/fantastic-make-up-tricks-for-dark-skin/)
+- [8 Marvelous Makeup Tips for Dark Skin](https://makeup.allwomenstalk.com/marvelous-makeup-tips-for-dark-skin/)
 
 ## Site Information
 

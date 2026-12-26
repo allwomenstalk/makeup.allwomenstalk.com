@@ -1,9 +1,9 @@
 ---
 title: "Are You Wearing the Right Foundation?"
-description: "Your Skin Tone; Your Color; Your Skin Type; Your Age; The Amount of Coverage You Desire"
+description: "Selecting the right foundation for your unique skin type can be tricky."
 url: "https://makeup.allwomenstalk.com/are-you-wearing-the-right-foundation/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2015-03-07"
 ---
 
 # Are You Wearing the Right Foundation?
@@ -42,18 +42,18 @@ Hopefully these tips for selecting the right foundation were helpful! Would you 
 
 ## Related Posts
 
-- [What's Your Real Dream Date?](https://love.allwomenstalk.com/whats-your-real-dream-date/)
-- [do you think colors affect your mood](https://inspiration.allwomenstalk.com/this-is-fascinating-did-you-know-that-color-can-affect-your-mood/)
-- [which golden girl are you](https://celebs.allwomenstalk.com/which-golden-girl-are-you-most-like/)
-- [Which Dating Stereotype Secretly Gets You Going?](https://love.allwomenstalk.com/which-dating-stereotype-secretly-gets-you-going/)
-- [MASH: What's Your Dream Home?](https://lifestyle.allwomenstalk.com/mash-whats-your-dream-home/)
-- [dancing in the 90s](https://music.allwomenstalk.com/which-90s-dance-are-you/)
-- [Feeling Lost and Alone: Are You in the Midst of an...](https://health.allwomenstalk.com/feeling-lost-and-alone-are-you-in-the-midst-of-an-identity-crisis/)
 - [What do These Inkblots Say about You?](https://lifestyle.allwomenstalk.com/what-do-these-inkblots-say-about-you/)
-- [The World University Rankings 2015: Did Your Schoo...](https://lifestyle.allwomenstalk.com/the-world-university-rankings-did-your-school-make-the-top/)
+- [dancing in the 90s](https://music.allwomenstalk.com/which-90s-dance-are-you/)
+- [MASH: What's Your Dream Home?](https://lifestyle.allwomenstalk.com/mash-whats-your-dream-home/)
+- [Which Dating Stereotype Secretly Gets You Going?](https://love.allwomenstalk.com/which-dating-stereotype-secretly-gets-you-going/)
+- [do you think colors affect your mood](https://inspiration.allwomenstalk.com/this-is-fascinating-did-you-know-that-color-can-affect-your-mood/)
 - [What Shade of Grey Are You for Real?](https://love.allwomenstalk.com/what-shade-of-grey-are-you-for-real/)
+- [which golden girl are you](https://celebs.allwomenstalk.com/which-golden-girl-are-you-most-like/)
+- [Feeling Lost and Alone: Are You in the Midst of an Identity Crisis?](https://health.allwomenstalk.com/feeling-lost-and-alone-are-you-in-the-midst-of-an-identity-crisis/)
+- [The World University Rankings 2015: Did Your School Make the Top 10?](https://lifestyle.allwomenstalk.com/the-world-university-rankings-did-your-school-make-the-top/)
+- [What's Your Real Dream Date?](https://love.allwomenstalk.com/whats-your-real-dream-date/)
 - [Should Your Makeup Match Your Outfit?](https://makeup.allwomenstalk.com/should-your-makeup-match-your-outfit/)
-- [8 Easy Steps to Using Foundation for the First Tim...](https://makeup.allwomenstalk.com/easy-steps-to-using-foundation-for-the-first-time/)
+- [8 Easy Steps to Using Foundation for the First Time](https://makeup.allwomenstalk.com/easy-steps-to-using-foundation-for-the-first-time/)
 
 ## Site Information
 

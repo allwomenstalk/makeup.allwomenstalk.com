@@ -3,7 +3,7 @@ title: "Holiday Party Makeup: Frosty Lids, Berry Lips, and a Look That Matches t
 description: "Find holiday party makeup to match what you’re wearing. Try icy lids, a berry lip, a jewel-tone smoky eye, or a soft matte flush."
 url: "https://makeup.allwomenstalk.com/super-glamorous-makeup-looks-to-rock-this-holiday-season/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
 # Holiday Party Makeup: Frosty Lids, Berry Lips, and a Look That Matches the Outfit
@@ -57,18 +57,18 @@ Leave room for your hair in the final check. A dramatic part or an undone updo c
 
 ## Related Posts
 
-- [11 Beauty Products I'm Thankful for ...](https://beauty.allwomenstalk.com/beauty-products-im-thankful-for/)
-- [7 Cool Glitter Beauty Buys ...](https://beauty.allwomenstalk.com/cool-glitter-beauty-buys/)
-- [9 Cult Beauty Products Worth Their Hype ...](https://beauty.allwomenstalk.com/cult-beauty-products-worth-their-hype/)
-- [loreal paris le stylo eye shadow conquest](https://beauty.allwomenstalk.com/makeup-brushes-you-need-to-own/)
-- [paris la palette timeless spark](https://makeup.allwomenstalk.com/amazing-color-palette-makeup-pieces-for-spring/)
+- [9 Cult Beauty Products Worth Their Hype](https://beauty.allwomenstalk.com/cult-beauty-products-worth-their-hype/)
 - [best gold beauty products](https://makeup.allwomenstalk.com/great-gold-beauty-products-to-try-out/)
+- [loreal paris le stylo eye shadow conquest](https://beauty.allwomenstalk.com/makeup-brushes-you-need-to-own/)
 - [loreal paris color riche stylo eye bottomless](https://beauty.allwomenstalk.com/beauty-buys-too-pretty-to-use/)
-- [8 Makeup Collections of 2013 I Can't Wait for ...](https://makeup.allwomenstalk.com/makeup-collections-of-i-cant-wait-for/)
-- [7 Versatile Beauty Products for Your Daily Beauty ...](https://beauty.allwomenstalk.com/versatile-beauty-products-for-your-daily-beauty-routine/)
 - [vegan cosmetics list](https://makeup.allwomenstalk.com/vegan-makeup-products/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [8 Amazing Makeup Must-Haves for Winter You Simply ...](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
+- [8 Makeup Collections of 2013 I Can't Wait for](https://makeup.allwomenstalk.com/makeup-collections-of-i-cant-wait-for/)
+- [11 Beauty Products I'm Thankful for](https://beauty.allwomenstalk.com/beauty-products-im-thankful-for/)
+- [7 Cool Glitter Beauty Buys](https://beauty.allwomenstalk.com/cool-glitter-beauty-buys/)
+- [paris la palette timeless spark](https://makeup.allwomenstalk.com/amazing-color-palette-makeup-pieces-for-spring/)
+- [7 Versatile Beauty Products for Your Daily Beauty Routine](https://beauty.allwomenstalk.com/versatile-beauty-products-for-your-daily-beauty-routine/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [8 Amazing Makeup Must-Haves for Winter You Simply Need to Try](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Horrifying Ingredients in Cosmetics That Will Make You Squirm ..."
-description: "Methyl, Propyl, Butyl and Ethyl Parabens; Sodium Laureth Sulfate; Dibutyl Phthalate; BHA; Diethanolamine (DEA) & Triethanolamine (TEA)"
+title: "7 Horrifying Ingredients in Cosmetics That Will Make You Squirm"
+description: "There can be dozens of horrifying ingredients in cosmetics!"
 url: "https://makeup.allwomenstalk.com/horrifying-ingredients-in-cosmetics-that-will-make-you-squirm/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2014-01-31"
 ---
 
-# 7 Horrifying Ingredients in Cosmetics That Will Make You Squirm ...
+# 7 Horrifying Ingredients in Cosmetics That Will Make You Squirm
 
 There can be dozens of horrifying ingredients in cosmetics! In fact, women can shave several years off their life with the prolonged use of many beauty products because of the ingredients within the products. Here’s a list of horrifying ingredients in cosmetics that you should avoid!
 
@@ -42,18 +42,18 @@ Research makeup alternatives to find the most organic cosmetics available to you
 
 ## Related Posts
 
-- [top makeup removers](https://makeup.allwomenstalk.com/best-makeup-removers-for-clean-skin/)
-- [how to soften your skin](https://skincare.allwomenstalk.com/ingredients-that-will-soften-your-skin-in-no-time/)
-- [toiletry](https://lifestyle.allwomenstalk.com/toiletries-to-buy-online-instead-of-in-stores/)
-- [megan fox skin care](https://beauty.allwomenstalk.com/amazing-natural-oils-that-celebrities-use/)
-- [dr bronner peppermint soap uses](https://diy.allwomenstalk.com/incredible-uses-for-dr-bronners-castile-soap/)
-- [aquafresh white trays price](https://beauty.allwomenstalk.com/teeth-whitening-products-that-really-work/)
 - [foundation best for combination skin](https://makeup.allwomenstalk.com/best-foundations-for-combination-skin/)
+- [toiletry](https://lifestyle.allwomenstalk.com/toiletries-to-buy-online-instead-of-in-stores/)
 - [naturel makeup look](https://makeup.allwomenstalk.com/cosmetic-products-to-use-for-an-au-natural-look/)
-- [is apple sauce good for you](https://skincare.allwomenstalk.com/foods-you-can-use-to-make-homemade-face-masks/)
+- [top makeup removers](https://makeup.allwomenstalk.com/best-makeup-removers-for-clean-skin/)
+- [dr bronner peppermint soap uses](https://diy.allwomenstalk.com/incredible-uses-for-dr-bronners-castile-soap/)
 - [what foods have the highest antioxidants](https://food.allwomenstalk.com/antioxidant-rich-foods-that-will-leave-your-skin-glowing/)
-- [7 Dangerous Chemicals Found in Your Makeup Bag ...](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
-- [9 Harmful Ingredients in Cosmetic and Personal Car...](https://allwomenstalk.com/9-harmful-ingredients-in-cosmetic-and-personal-care-products/)
+- [is apple sauce good for you](https://skincare.allwomenstalk.com/foods-you-can-use-to-make-homemade-face-masks/)
+- [aquafresh white trays price](https://beauty.allwomenstalk.com/teeth-whitening-products-that-really-work/)
+- [megan fox skin care](https://beauty.allwomenstalk.com/amazing-natural-oils-that-celebrities-use/)
+- [how to soften your skin](https://skincare.allwomenstalk.com/ingredients-that-will-soften-your-skin-in-no-time/)
+- [7 Dangerous Chemicals Found in Your Makeup Bag](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
+- [9 Harmful Ingredients in Cosmetic and Personal Care Products](https://allwomenstalk.com/9-harmful-ingredients-in-cosmetic-and-personal-care-products/)
 
 ## Site Information
 

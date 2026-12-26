@@ -1,12 +1,12 @@
 ---
-title: "Makeup Lies We've All Fallen for at One Point or Another ..."
-description: "Always Conceal Your Eyes First; Dark Eyebrows Work for Everyone; A Foundation Brush is a Must-have Beauty Tool; Never Apply Makeup with Your Fingers"
+title: "Makeup Lies We've All Fallen for at One Point or Another"
+description: "There is so much makeup advice out there that it can be hard to tell the difference between truth and fiction."
 url: "https://makeup.allwomenstalk.com/makeup-lies-weve-all-fallen-for-at-one-point-or-another/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# Makeup Lies We've All Fallen for at One Point or Another ...
+# Makeup Lies We've All Fallen for at One Point or Another
 
 There is so much makeup advice out there that it can be hard to tell the difference between truth and fiction. Turns out that some of what you hear isn't necessarily true. I've fallen for some of these myths and I'm sure you have to. There's no shame in that, but TheList.com decided to take some of those lies and tell the truth, once and for all. Here are some falsehoods you can quit worrying about. Although, if something works for you, there's no need to change it if you don't want to.
 
@@ -86,18 +86,18 @@ So when should you dump that old lipstick? Dr. Tanzi says six months after the e
 
 ## Related Posts
 
-- [routine hot](https://makeup.allwomenstalk.com/ways-to-shorten-your-makeup-routine/)
 - [riche stylo smoky eye shadow java](https://beauty.allwomenstalk.com/classic-makeup-mistakes-women-need-to-stop-making/)
-- [paris riche stylo smoky timeless blue](https://makeup.allwomenstalk.com/tips-to-make-small-eyes-look-bigger/)
-- [does vaseline actually grow lashes](https://beauty.allwomenstalk.com/ways-to-make-your-eyelashes-grow/)
-- [paris riche le infinite sky](https://makeup.allwomenstalk.com/fab-makeup-hacks-for-the-lazy-girls-of-the-world/)
 - [flattering sunglasses](https://fashion.allwomenstalk.com/fab-tips-to-finding-the-most-flattering-sunglasses-for-your-face/)
-- [tinting eyebrows](https://beauty.allwomenstalk.com/how-to-tint-your-eyebrows/)
 - [amazing make up](https://makeup.allwomenstalk.com/how-to-fix-make-up-after-gym/)
 - [buzzfeed mascara](https://makeup.allwomenstalk.com/ways-to-make-your-makeup-look-the-best-it-ever-has/)
+- [paris riche le infinite sky](https://makeup.allwomenstalk.com/fab-makeup-hacks-for-the-lazy-girls-of-the-world/)
+- [tinting eyebrows](https://beauty.allwomenstalk.com/how-to-tint-your-eyebrows/)
+- [paris riche stylo smoky timeless blue](https://makeup.allwomenstalk.com/tips-to-make-small-eyes-look-bigger/)
+- [does vaseline actually grow lashes](https://beauty.allwomenstalk.com/ways-to-make-your-eyelashes-grow/)
 - [is it okay to wear makeup to the gym](https://makeup.allwomenstalk.com/hacks-for-wearing-makeup-at-the-gym/)
-- [Why It's Time to Consider Dollar Store Make-up ...](https://makeup.allwomenstalk.com/reasons-to-try-dollar-store-make-up/)
-- [Witty Makeup Memes All Makeup Lovers Can Relate to...](https://beauty.allwomenstalk.com/witty-makeup-memes-all-makeup-lovers-can-relate-to/)
+- [routine hot](https://makeup.allwomenstalk.com/ways-to-shorten-your-makeup-routine/)
+- [Why It's Time to Consider Dollar Store Make-up](https://makeup.allwomenstalk.com/reasons-to-try-dollar-store-make-up/)
+- [Witty Makeup Memes All Makeup Lovers Can Relate to](https://beauty.allwomenstalk.com/witty-makeup-memes-all-makeup-lovers-can-relate-to/)
 
 ## Site Information
 

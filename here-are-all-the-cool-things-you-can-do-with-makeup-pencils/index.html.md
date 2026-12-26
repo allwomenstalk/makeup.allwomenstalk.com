@@ -1,12 +1,12 @@
 ---
-title: "Here Are All the Cool Things You Can do with Makeup Pencils ..."
-description: "Use a Colorless Pencil as a Primer for Your Lip Products; Use That Wax Pencil on Your Eyebrows; Don’t Regret Impulse Buying Turquoise Liner"
+title: "Here Are All the Cool Things You Can do with Makeup Pencils"
+description: "Chances are your makeup bag has a couple of pencils, whether they’re for your eyes or your lips."
 url: "https://makeup.allwomenstalk.com/here-are-all-the-cool-things-you-can-do-with-makeup-pencils/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2015-10-05"
 ---
 
-# Here Are All the Cool Things You Can do with Makeup Pencils ...
+# Here Are All the Cool Things You Can do with Makeup Pencils
 
 Chances are your makeup bag has a couple of pencils, whether they’re for your eyes or your lips. Would you be surprised to find out that you can do so much more with those pencils than what they’re meant for? If you don’t currently use pencils, you are really in for a treat because they can enhance your current makeup look and give you loads of confidence and tons of compliments. Try one of these ideas with your pencils and you’ll see just what I mean.
 
@@ -42,18 +42,18 @@ What types of pencils do you use? Will you try any of these great ideas?
 
 ## Related Posts
 
-- [How to Use Gel Liner for Flawless Eyes ...](https://makeup.allwomenstalk.com/how-to-use-gel-liner-for-flawless-eyes/)
 - [clumpy mascara look](https://beauty.allwomenstalk.com/hot-new-ways-to-make-your-lashes-look-pretty/)
-- [Makeup Tips for Women Who Wear Contacts ...](https://makeup.allwomenstalk.com/makeup-tips-for-women-who-wear-contacts/)
-- [Everything There is Know about under Eye Masks ...](https://skincare.allwomenstalk.com/everything-there-is-know-about-under-eye-masks/)
-- [where to put concealer for beginners](https://makeup.allwomenstalk.com/concealer-for-beginners/)
-- [How to Fake Freckles for an Adorable New Look ...](https://skincare.allwomenstalk.com/how-to-fake-freckles-for-an-adorable-new-look/)
-- [21 Eye Shadows You Need for the Fall Season ...](https://beauty.allwomenstalk.com/eye-shadows-you-need-for-the-fall-season/)
-- [5-Minute Makeup Routine for Girls with Glasses ...](https://love.allwomenstalk.com/5-minute-makeup-routine-for-girls-with-glasses/)
-- [riche stylo eye shadow violet amour](https://makeup.allwomenstalk.com/how-to-deal-with-the-most-common-makeup-malfunctions/)
+- [5-Minute Makeup Routine for Girls with Glasses](https://love.allwomenstalk.com/5-minute-makeup-routine-for-girls-with-glasses/)
+- [How to Use Gel Liner for Flawless Eyes](https://makeup.allwomenstalk.com/how-to-use-gel-liner-for-flawless-eyes/)
 - [riche le stylo smoky eye smoldering](https://makeup.allwomenstalk.com/makeup-tips-for-pale-ladies/)
-- [10 Tips on How to Apply Eye Makeup ...](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
-- [7 Gorgeous Ways to Wear Eye Shadow ...](https://allwomenstalk.com/7-gorgeous-ways-to-wear-eye-shadow/)
+- [21 Eye Shadows You Need for the Fall Season](https://beauty.allwomenstalk.com/eye-shadows-you-need-for-the-fall-season/)
+- [where to put concealer for beginners](https://makeup.allwomenstalk.com/concealer-for-beginners/)
+- [How to Fake Freckles for an Adorable New Look](https://skincare.allwomenstalk.com/how-to-fake-freckles-for-an-adorable-new-look/)
+- [Makeup Tips for Women Who Wear Contacts](https://makeup.allwomenstalk.com/makeup-tips-for-women-who-wear-contacts/)
+- [riche stylo eye shadow violet amour](https://makeup.allwomenstalk.com/how-to-deal-with-the-most-common-makeup-malfunctions/)
+- [Everything There is Know about under Eye Masks](https://skincare.allwomenstalk.com/everything-there-is-know-about-under-eye-masks/)
+- [10 Tips on How to Apply Eye Makeup](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
+- [7 Gorgeous Ways to Wear Eye Shadow](https://allwomenstalk.com/7-gorgeous-ways-to-wear-eye-shadow/)
 
 ## Site Information
 

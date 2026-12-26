@@ -1,12 +1,12 @@
 ---
-title: "Let's Talk Dirty: What Happens when You Sleep in Your Makeup ..."
-description: "Your Risk Eyelash Breakage; You Can Experience Eye Irritation; Your Pores Become Clogged; Your Lips Can Dry out; Your Skin Has No Recovery Period"
+title: "Let's Talk Dirty: What Happens when You Sleep in Your Makeup"
+description: "We’ve all done it. You’ve had a long day, it’s late and you’re exhausted."
 url: "https://makeup.allwomenstalk.com/lets-talk-dirty-what-happens-when-you-sleep-in-your-makeup/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2015-05-08"
 ---
 
-# Let's Talk Dirty: What Happens when You Sleep in Your Makeup ...
+# Let's Talk Dirty: What Happens when You Sleep in Your Makeup
 
 We’ve all done it. You’ve had a long day, it’s late and you’re exhausted. It isn’t that big of a deal, is it? It turns out that sleeping in your makeup is a really bad idea. An occasional night isn’t the end of the world but if it’s a regular habit then it could cause some serious issues.
 
@@ -42,18 +42,18 @@ These are 7 things that can happen when you sleep in your makeup. How often do y
 
 ## Related Posts
 
-- [loreal color riche le stylo smoky unforgettable li...](https://makeup.allwomenstalk.com/tips-for-telling-when-its-time-to-replace-your-old-makeup/)
+- [Brush up on Your Beauty Skills: How to Choose and Care for Your Makeup Brushes](https://makeup.allwomenstalk.com/brush-up-on-your-beauty-skills-how-to-choose-and-care-for-your-makeup-brushes/)
+- [Beauty Hacks That'll Keep Your Makeup Where It Belongs](https://makeup.allwomenstalk.com/readerknows-beauty-hacks-thatll-keep-your-makeup-where-it-belongs/)
+- [loreal color riche le stylo smoky unforgettable lilac](https://makeup.allwomenstalk.com/tips-for-telling-when-its-time-to-replace-your-old-makeup/)
 - [loreal paris riche le stylo eye shadow sunshine](https://makeup.allwomenstalk.com/heres-how-to-adjust-your-makeup-routine-for-the-heat/)
-- [Brush up on Your Beauty Skills: How to Choose and ...](https://makeup.allwomenstalk.com/brush-up-on-your-beauty-skills-how-to-choose-and-care-for-your-makeup-brushes/)
-- [7 Make-up Tricks to Make Any Girl Look More Beauti...](https://makeup.allwomenstalk.com/make-up-tricks-to-make-any-girl-look-more-beautiful-in-minutes/)
-- [Beauty Hacks That'll Keep Your Makeup Where It Bel...](https://makeup.allwomenstalk.com/readerknows-beauty-hacks-thatll-keep-your-makeup-where-it-belongs/)
-- [Is Applying Makeup a Struggle? Here's What You Can...](https://makeup.allwomenstalk.com/is-applying-makeup-a-struggle-heres-what-you-can-do/)
+- [Is Applying Makeup a Struggle? Here's What You Can do](https://makeup.allwomenstalk.com/is-applying-makeup-a-struggle-heres-what-you-can-do/)
 - [loreal paris riche le smoky shadow skirt](https://makeup.allwomenstalk.com/why-we-should-all-stop-using-makeup-to-look-older/)
-- [How to Create the 'No Makeup' Look ...](https://makeup.allwomenstalk.com/how-to-create-the-no-makeup-look/)
-- [7 Tricks for Keeping Your Eyeliner Perfectly in Pl...](https://makeup.allwomenstalk.com/tricks-for-keeping-your-eyeliner-perfectly-in-place/)
-- [The Trick to Keeping Your Make-up in Place ...](https://makeup.allwomenstalk.com/the-trick-to-keeping-your-make-up-in-place/)
-- [7 Simple Steps to Wake up Your Makeup in Less than...](https://beauty.allwomenstalk.com/simple-steps-to-wake-up-your-makeup-in-less-than-a-minute/)
-- [The Key to Looking Beautiful before You Head to Be...](https://beauty.allwomenstalk.com/ways-to-look-good-before-bed/)
+- [The Trick to Keeping Your Make-up in Place](https://makeup.allwomenstalk.com/the-trick-to-keeping-your-make-up-in-place/)
+- [How to Create the 'No Makeup' Look](https://makeup.allwomenstalk.com/how-to-create-the-no-makeup-look/)
+- [7 Make-up Tricks to Make Any Girl Look More Beautiful in Minutes](https://makeup.allwomenstalk.com/make-up-tricks-to-make-any-girl-look-more-beautiful-in-minutes/)
+- [7 Tricks for Keeping Your Eyeliner Perfectly in Place](https://makeup.allwomenstalk.com/tricks-for-keeping-your-eyeliner-perfectly-in-place/)
+- [7 Simple Steps to Wake up Your Makeup in Less than a Minute](https://beauty.allwomenstalk.com/simple-steps-to-wake-up-your-makeup-in-less-than-a-minute/)
+- [The Key to Looking Beautiful before You Head to Bed](https://beauty.allwomenstalk.com/ways-to-look-good-before-bed/)
 
 ## Site Information
 

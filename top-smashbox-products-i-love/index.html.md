@@ -1,12 +1,12 @@
 ---
-title: "Top 9 Smashbox Products I Love ..."
-description: "Smashbox Step by Step Contour Kit; Smashbox Cosmetics Halo Hydrating Powder; Smashbox Cosmetics O-Glow Intuitive Cheek Color"
+title: "Top 9 Smashbox Products I Love"
+description: "I love Smashbox products! They are so different, feel so good on and last forever!"
 url: "https://makeup.allwomenstalk.com/top-smashbox-products-i-love/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# Top 9 Smashbox Products I Love ...
+# Top 9 Smashbox Products I Love
 
 I love Smashbox products! They are so different, feel so good on and last forever! Do you love Smashbox products? Do you have some favs out there? I do too and below, I've got my top 9 Smashbox products that blow my mind and that I use all of the time! Take a look and maybe my list matches up with yours!
 
@@ -82,22 +82,20 @@ The thing I like about this Smashbox product is that it combines cheeks and eyes
 
 Well ladies, that's my top 9 Smashbox products that I've fallen for, what Smashbox products do you love? Share 'em here! I'd love to hear if you like any of the products I do!
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/258042253619846612/)
-
 ## Related Posts
 
-- [blush ideas makeup](https://makeup.allwomenstalk.com/different-unique-uses-for-blush/)
-- [best of sephora](https://makeup.allwomenstalk.com/top-sephora-products/)
-- [necessary beauty products](https://beauty.allwomenstalk.com/unnecessary-beauty-products-you-actually-dont-need/)
-- [glow up checklist](https://beauty.allwomenstalk.com/top-beauty-products-you-need-on-your-fall-beauty-checklist/)
-- [makeup to even skin tone](https://skincare.allwomenstalk.com/makeup-products-that-will-get-you-an-even-skin-tone/)
-- [urban decay eyeshadow palette list](https://makeup.allwomenstalk.com/top-urban-decay-products-i-love/)
-- [basic makeup for teens](https://makeup.allwomenstalk.com/makeup-essentials-for-teenagers/)
 - [paris le stylo shadow lilac](https://makeup.allwomenstalk.com/must-have-eyeshadow-colors-for-spring/)
-- [bare essentials faux tan](https://makeup.allwomenstalk.com/best-bare-escentuals-products-youve-got-to-try/)
+- [basic makeup for teens](https://makeup.allwomenstalk.com/makeup-essentials-for-teenagers/)
+- [urban decay eyeshadow palette list](https://makeup.allwomenstalk.com/top-urban-decay-products-i-love/)
+- [makeup to even skin tone](https://skincare.allwomenstalk.com/makeup-products-that-will-get-you-an-even-skin-tone/)
+- [best of sephora](https://makeup.allwomenstalk.com/top-sephora-products/)
 - [oscillating mascara](https://beauty.allwomenstalk.com/most-gimmicky-beauty-products-ever/)
-- [9 Lipsticks I Swear by ...](https://makeup.allwomenstalk.com/9-lipsticks-i-swear-by/)
-- [9 of My Favorite Lip Products ...](https://allwomenstalk.com/9-of-my-favorite-lip-products/)
+- [bare essentials faux tan](https://makeup.allwomenstalk.com/best-bare-escentuals-products-youve-got-to-try/)
+- [necessary beauty products](https://beauty.allwomenstalk.com/unnecessary-beauty-products-you-actually-dont-need/)
+- [blush ideas makeup](https://makeup.allwomenstalk.com/different-unique-uses-for-blush/)
+- [glow up checklist](https://beauty.allwomenstalk.com/top-beauty-products-you-need-on-your-fall-beauty-checklist/)
+- [9 Lipsticks I Swear by](https://makeup.allwomenstalk.com/9-lipsticks-i-swear-by/)
+- [9 of My Favorite Lip Products](https://allwomenstalk.com/9-of-my-favorite-lip-products/)
 
 ## Site Information
 

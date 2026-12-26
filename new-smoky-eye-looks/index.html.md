@@ -1,12 +1,12 @@
 ---
-title: "8 New Smoky Eye Looks ..."
-description: "Shimmery Beauty; Neutral Eyes; Rich Colors; Smoky Wings; Alluring Stare"
+title: "8 New Smoky Eye Looks"
+description: "Smoky eyes are an eye makeup classic that is elegant for a night out, sexy for a day of partying and sensual on worn with the latest glamorous wear."
 url: "https://makeup.allwomenstalk.com/new-smoky-eye-looks/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-11-23"
 ---
 
-# 8 New Smoky Eye Looks ...
+# 8 New Smoky Eye Looks
 
 Smoky eyes are an eye makeup classic that is elegant for a night out, sexy for a day of partying and sensual on worn with the latest glamorous wear. No other eye shadow trick does it better than the smoky eyes to enhance the beauty of a Fashionista’s eyes. The dependable classic has been enriched with variations for a new thrill. Read my list of the top 7 new smoky eye looks for when you’re feeling in the mood for something different.
 
@@ -62,18 +62,18 @@ So ladies, if you've been excited about trying new smoky eyes, here they are! A 
 
 ## Related Posts
 
-- [metallic makeup look](https://makeup.allwomenstalk.com/metallic-makeup-looks-thatll-suit-everyone/)
-- [asian big eye makeup](https://makeup.allwomenstalk.com/asian-eye-makeup-tricks-to-try/)
 - [good eye primers](https://makeup.allwomenstalk.com/primers-for-perfect-eyeshadow/)
-- [how to pick the right blush color](https://makeup.allwomenstalk.com/totally-terrific-tips-on-choosing-your-best-blush/)
-- [best mascara for lengthening lashes](https://makeup.allwomenstalk.com/lengthening-mascaras-that-are-better-than-false-lashes/)
-- [makeup tips for photos](https://makeup.allwomenstalk.com/tips-for-photography-friendly-makeup/)
-- [how to apply liquid eye liner](https://makeup.allwomenstalk.com/tips-for-applying-eyeliner-perfectly/)
-- [paris eyeshadow mega neon skirt](https://beauty.allwomenstalk.com/reasons-why-blush-is-a-must-in-your-makeup-routine/)
-- [pin up look makeup](https://makeup.allwomenstalk.com/pin-up-girl-makeup-looks-to-try/)
 - [cat eye makeup over 40](https://makeup.allwomenstalk.com/classic-makeup-looks-to-try/)
-- [Top 10 Smoky Eyes on Celebrities ...](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
-- [7 Best Smokey Eye Videos ...](https://allwomenstalk.com/7-best-smokey-eye-videos/)
+- [how to apply liquid eye liner](https://makeup.allwomenstalk.com/tips-for-applying-eyeliner-perfectly/)
+- [pin up look makeup](https://makeup.allwomenstalk.com/pin-up-girl-makeup-looks-to-try/)
+- [asian big eye makeup](https://makeup.allwomenstalk.com/asian-eye-makeup-tricks-to-try/)
+- [makeup tips for photos](https://makeup.allwomenstalk.com/tips-for-photography-friendly-makeup/)
+- [best mascara for lengthening lashes](https://makeup.allwomenstalk.com/lengthening-mascaras-that-are-better-than-false-lashes/)
+- [paris eyeshadow mega neon skirt](https://beauty.allwomenstalk.com/reasons-why-blush-is-a-must-in-your-makeup-routine/)
+- [how to pick the right blush color](https://makeup.allwomenstalk.com/totally-terrific-tips-on-choosing-your-best-blush/)
+- [metallic makeup look](https://makeup.allwomenstalk.com/metallic-makeup-looks-thatll-suit-everyone/)
+- [Top 10 Smoky Eyes on Celebrities](https://allwomenstalk.com/top-10-smoky-eyes-on-celebrities/)
+- [7 Best Smokey Eye Videos](https://allwomenstalk.com/7-best-smokey-eye-videos/)
 
 ## Site Information
 

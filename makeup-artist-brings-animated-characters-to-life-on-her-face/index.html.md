@@ -1,12 +1,12 @@
 ---
-title: "Makeup Artist Brings Animated Characters to Life on Her Face ..."
-description: "Bugs Bunny; Mike Wazowski; Minion; The Cheshire Cat; Timon"
+title: "Makeup Artist Brings Animated Characters to Life on Her Face"
+description: "London-based makeup artist Laura Jenkinson has created quite the buzz with her super creative makeup abilities."
 url: "https://makeup.allwomenstalk.com/makeup-artist-brings-animated-characters-to-life-on-her-face/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Makeup Artist Brings Animated Characters to Life on Her Face ...
+# Makeup Artist Brings Animated Characters to Life on Her Face
 
 London-based makeup artist Laura Jenkinson has created quite the buzz with her super creative makeup abilities. The talented gal utilizes her lips, teeth, and chin to bring famous cartoon characters to life. On her Instagram account, she's racked up nearly 70,000 followers! Check out some of her coolest posts - they're going to make you wish you were that good with makeup!
 
@@ -74,18 +74,18 @@ Check out the rest of Laura's AMAZING photo collection on her Instagram account!
 
 ## Related Posts
 
+- [edge makeup](https://makeup.allwomenstalk.com/use-these-easy-makeup-tips-to-edge-up-your-look-this-fall/)
+- [brow envy too faced](https://makeup.allwomenstalk.com/steps-to-fill-in-thin-brows/)
 - [loreal color le stylo smoky eye vegas](https://makeup.allwomenstalk.com/step-up-your-smokey-eye-game-with-celeb-inspo/)
+- [loreal color riche le stylo shadow eternal blue](https://makeup.allwomenstalk.com/should-your-makeup-match-your-outfit/)
+- [wine red eyeshadow](https://makeup.allwomenstalk.com/ideas-for-a-fall-makeup-look/)
+- [loreal color riche stylo shadow paradise](https://makeup.allwomenstalk.com/makeup-tricks-to-make-your-eyes-look-beautifully-bright/)
 - [make up artist to the stars](https://makeup.allwomenstalk.com/awesome-make-up-artists-to-the-stars/)
 - [eye liner ideas](https://makeup.allwomenstalk.com/makeup-ideas-for-when-youre-bored/)
-- [loreal color riche stylo shadow paradise](https://makeup.allwomenstalk.com/makeup-tricks-to-make-your-eyes-look-beautifully-bright/)
-- [edge makeup](https://makeup.allwomenstalk.com/use-these-easy-makeup-tips-to-edge-up-your-look-this-fall/)
-- [loreal color riche le stylo shadow eternal blue](https://makeup.allwomenstalk.com/should-your-makeup-match-your-outfit/)
-- [loreal color riche le stylo smoky shadow bottomles...](https://makeup.allwomenstalk.com/makeup-tips-and-tricks-for-teens/)
-- [wine red eyeshadow](https://makeup.allwomenstalk.com/ideas-for-a-fall-makeup-look/)
-- [brow envy too faced](https://makeup.allwomenstalk.com/steps-to-fill-in-thin-brows/)
 - [makeup for thanksgiving](https://makeup.allwomenstalk.com/easy-tips-for-your-thanksgiving-make-up-look/)
-- [The Makeup Show ...](https://allwomenstalk.com/the-makeup-show/)
-- [The Makeup Show: Product Finds ...](https://allwomenstalk.com/the-makeup-show-product-finds/)
+- [loreal color riche le stylo smoky shadow bottomless java](https://makeup.allwomenstalk.com/makeup-tips-and-tricks-for-teens/)
+- [The Makeup Show](https://allwomenstalk.com/the-makeup-show/)
+- [The Makeup Show: Product Finds](https://allwomenstalk.com/the-makeup-show-product-finds/)
 
 ## Site Information
 

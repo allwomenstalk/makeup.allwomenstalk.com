@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Items from the Catching Fire Makeup Collection ..."
-description: "District 1: Ink It! by Perfect Point plus in Golden Ink; District 3: SmokyShadowBlast in Silver Sky; District 4: Flamed out Shadow Pencil in Lime Green"
+title: "7 Gorgeous Items from the Catching Fire Makeup Collection"
+description: "I'm so stoked about CoverGirl's Catching Fire makeup collection, aka the Capitol Collection."
 url: "https://makeup.allwomenstalk.com/gorgeous-items-from-the-catching-fire-makeup-collection/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Gorgeous Items from the Catching Fire Makeup Collection ...
+# 7 Gorgeous Items from the Catching Fire Makeup Collection
 
 I'm so stoked about CoverGirl's Catching Fire makeup collection, aka the Capitol Collection. Mind, I'm a Hunger Games junkie anyway; I loved the books, adored the first movie, can't wait for the second, and now I'm dying to incorporate a little bit of each district into my daytime and nighttime looks. These makeups are gorgeous, and while I'll never be able to do the beauties of District 1 or District 9 any justice, I'm sure, I'm still so excited about these pieces from the Catching Fire makeup collection! There are 12 districts, of course, but these are the individual pieces from my top 7. Make sure you share your top picks, too!
 
@@ -56,18 +56,18 @@ Are these not just stunningly gorgeous? I can pass on looking like Effie, I thin
 
 ## Related Posts
 
-- [7 Beauty Products for Lazy Girls Looking for Short...](https://beauty.allwomenstalk.com/beauty-products-for-lazy-girls-looking-for-shortcuts/)
-- [7 of My Favorite Inexpensive Beauty Products ...](https://beauty.allwomenstalk.com/of-my-favorite-inexpensive-beauty-products/)
-- [7 Bargain Shopping Sites to save Big on Fashion an...](https://money.allwomenstalk.com/bargain-shopping-sites-to-save-big-on-fashion-and-beauty-products/)
-- [9 Mood-boosting Beauty Products to Beat the Winter...](https://beauty.allwomenstalk.com/mood-boosting-beauty-products-to-beat-the-winter-blues/)
-- [9 Cult Beauty Buys under $10 You've Got to Try out...](https://beauty.allwomenstalk.com/cult-beauty-buys-under-10-youve-got-to-try-out/)
-- [Top 11 Best Primers ...](https://beauty.allwomenstalk.com/top-best-primers/)
-- [which one is the best foundation](https://beauty.allwomenstalk.com/best-foundations/)
-- [7 Must-have Multi-tasking Beauty Products for the ...](https://makeup.allwomenstalk.com/must-have-multi-tasking-beauty-products-for-the-busy-holiday-season/)
-- [7 Pink Beauty Products for Your Makeup Bag ...](https://makeup.allwomenstalk.com/pink-beauty-products-for-your-makeup-bag/)
 - [best dramatic lashes](https://beauty.allwomenstalk.com/of-the-best-false-lashes-for-dramatic-eyes/)
-- [7 Summer Makeup Looks ...](https://makeup.allwomenstalk.com/summer-makeup-looks/)
-- [A Top 5 Makeup Picks ...](https://allwomenstalk.com/a-top-5-makeup-picks/)
+- [7 Pink Beauty Products for Your Makeup Bag](https://makeup.allwomenstalk.com/pink-beauty-products-for-your-makeup-bag/)
+- [which one is the best foundation](https://beauty.allwomenstalk.com/best-foundations/)
+- [Top 11 Best Primers](https://beauty.allwomenstalk.com/top-best-primers/)
+- [7 Bargain Shopping Sites to save Big on Fashion and Beauty Products](https://money.allwomenstalk.com/bargain-shopping-sites-to-save-big-on-fashion-and-beauty-products/)
+- [7 of My Favorite Inexpensive Beauty Products](https://beauty.allwomenstalk.com/of-my-favorite-inexpensive-beauty-products/)
+- [9 Mood-boosting Beauty Products to Beat the Winter Blues](https://beauty.allwomenstalk.com/mood-boosting-beauty-products-to-beat-the-winter-blues/)
+- [7 Must-have Multi-tasking Beauty Products for the Busy Holiday Season](https://makeup.allwomenstalk.com/must-have-multi-tasking-beauty-products-for-the-busy-holiday-season/)
+- [7 Beauty Products for Lazy Girls Looking for Shortcuts](https://beauty.allwomenstalk.com/beauty-products-for-lazy-girls-looking-for-shortcuts/)
+- [9 Cult Beauty Buys under $10 You've Got to Try out](https://beauty.allwomenstalk.com/cult-beauty-buys-under-10-youve-got-to-try-out/)
+- [7 Summer Makeup Looks](https://makeup.allwomenstalk.com/summer-makeup-looks/)
+- [A Top 5 Makeup Picks](https://allwomenstalk.com/a-top-5-makeup-picks/)
 
 ## Site Information
 

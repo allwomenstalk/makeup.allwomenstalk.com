@@ -1,12 +1,12 @@
 ---
-title: "Bored of Your Natural Make-up? Try These Amazing Neon Colors Instead ..."
-description: "Sleek I-Divine Ultra Matte Palettes; ElektroCute Neon Pigment; Kaboodle Pink Liquid Eyeliner; Bella Pierre Neon Nail Color; Love Nails Neon 6-Pack"
+title: "Bored of Your Natural Make-up? Try These Amazing Neon Colors Instead"
+description: "I spent many of my growing up years in the 1980’s and early 1990’s, which means I’m well acquainted with the popularity of neon colors during that time."
 url: "https://makeup.allwomenstalk.com/bored-of-your-natural-make-up-try-these-amazing-neon-colors-instead/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# Bored of Your Natural Make\-up? Try These Amazing Neon Colors Instead ...
+# Bored of Your Natural Make\-up? Try These Amazing Neon Colors Instead
 
 I spent many of my growing up years in the 1980’s and early 1990’s, which means I’m well acquainted with the popularity of neon colors during that time. If you missed it the first time around, you’re in luck because neon is back in a big way. It’s not the same as when I was a kid though. I’m not seeing the huge earrings, the strange leggings or the giant headbands of my youth. Instead, I’m seeing neon in a grown up way. That includes the introduction of loads of neon colored make-up. Here are some of the best of the best.
 
@@ -64,18 +64,18 @@ Have you tried wearing neon make-up? Do you have any tips to share for getting i
 
 ## Related Posts
 
+- [when is your shadow the longest](https://makeup.allwomenstalk.com/which-make-up-will-make-your-eyelashes-look-the-longest/)
 - [color le stylo smoky eye silver couture](https://makeup.allwomenstalk.com/look-smoking-hot-by-watching-these-tutorials-for-the-perfect-smokey-eye/)
 - [summer make up](https://makeup.allwomenstalk.com/these-summer-makeup-looks-will-make-you-look-gorge-instantly/)
-- [the vanity room](https://makeup.allwomenstalk.com/find-your-fantasy-makeup-room-inspiration-here/)
-- [btown eyed girl](https://makeup.allwomenstalk.com/the-best-make-up-tips-for-brown-eyed-girls/)
 - [how to trim lashes](https://makeup.allwomenstalk.com/how-to-master-the-art-of-putting-on-false-eyelashes/)
-- [best eyebrows for diamond face](https://beauty.allwomenstalk.com/what-are-the-best-eyebrows-for-your-face-shape/)
 - [argaphobia](https://lifestyle.allwomenstalk.com/join-us-on-meerkat-now-to-discuss-what-we-should-write-about-next/)
-- [when is your shadow the longest](https://makeup.allwomenstalk.com/which-make-up-will-make-your-eyelashes-look-the-longest/)
-- [blue eyes pink eyeshadow](https://makeup.allwomenstalk.com/the-best-makeup-tips-for-blue-eyed-girls/)
 - [smokey eye brown and gold](https://makeup.allwomenstalk.com/smoldering-smokey-eye-tutorials-to-complement-different-skin-tones/)
-- [7 Colorful Makeup Trends to Try ...](https://makeup.allwomenstalk.com/colorful-makeup-trends-to-try/)
-- [7 Gorgeous Alternatives to Lipstick to Try ...](https://beauty.allwomenstalk.com/gorgeous-alternatives-to-lipstick-to-try/)
+- [blue eyes pink eyeshadow](https://makeup.allwomenstalk.com/the-best-makeup-tips-for-blue-eyed-girls/)
+- [btown eyed girl](https://makeup.allwomenstalk.com/the-best-make-up-tips-for-brown-eyed-girls/)
+- [best eyebrows for diamond face](https://beauty.allwomenstalk.com/what-are-the-best-eyebrows-for-your-face-shape/)
+- [the vanity room](https://makeup.allwomenstalk.com/find-your-fantasy-makeup-room-inspiration-here/)
+- [7 Colorful Makeup Trends to Try](https://makeup.allwomenstalk.com/colorful-makeup-trends-to-try/)
+- [7 Gorgeous Alternatives to Lipstick to Try](https://beauty.allwomenstalk.com/gorgeous-alternatives-to-lipstick-to-try/)
 
 ## Site Information
 

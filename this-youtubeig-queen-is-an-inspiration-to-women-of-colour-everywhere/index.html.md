@@ -1,12 +1,12 @@
 ---
-title: "This YouTube/IG Queen is an Inspiration to Women of Color Everywhere ..."
-description: "#1; #2; #3; #4; #5"
+title: "This YouTube/IG Queen is an Inspiration to Women of Color Everywhere"
+description: "Native New Yorker Yonlea Maiden has style. She's fierce with a capital F."
 url: "https://makeup.allwomenstalk.com/this-youtubeig-queen-is-an-inspiration-to-women-of-colour-everywhere/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# This YouTube/IG Queen is an Inspiration to Women of Color Everywhere ...
+# This YouTube/IG Queen is an Inspiration to Women of Color Everywhere
 
 Native New Yorker Yonlea Maiden has style. She's fierce with a capital F. On fleek brows, super sharp eye flicks and the perfect pout ... this is how it's done. Check out the wonderful work of this beautiful and talented make up maven then follow her on IG [@makeupbylonn](https://www.facebook.com/unsupportedbrowser). Oh, and she has a YouTube channel too [youtube.com](https://www.youtube.com/user/BeautifulLonny7/featured)
 
@@ -373,17 +373,17 @@ Native New Yorker Yonlea Maiden has style. She's fierce with a capital F. On fle
 ## Related Posts
 
 - [patricia bright and mike](https://parenting.allwomenstalk.com/the-ultimate-hot-mama-of-youtube-right-here/)
-- [common misconceptions about feminism](https://lifestyle.allwomenstalk.com/misconceptions-about-feminism/)
-- [lucy sutcliffe and kaelyn](https://celebs.allwomenstalk.com/inspirational-lesbian-celebs/)
 - [inspiring women podcast](https://inspiration.allwomenstalk.com/inspiring-women-run-podcasts-to-listen-to-this-weekend/)
-- [girl from the office](https://movies.allwomenstalk.com/women-from-the-office-who-should-be-your-role-models/)
-- [women comparison](https://inspiration.allwomenstalk.com/women-are-like-water/)
-- [important female scientists](https://celebs.allwomenstalk.com/famous-female-scientists/)
 - [woman empowerment quotes](https://celebs.allwomenstalk.com/quotes-on-female-empowerment/)
-- [girl punk outfit](https://fashion.allwomenstalk.com/celebrity-punk-style-icons/)
 - [video game characters girl](https://apps.allwomenstalk.com/most-badass-female-video-game-characters/)
-- [20 Most Fit Celebrity Women to Be Inspired by ...](https://celebs.allwomenstalk.com/most-fit-celebrity-women-to-be-inspired-by/)
-- [She Traveled the World to Prove ALL Women Are Beau...](https://beauty.allwomenstalk.com/she-traveled-the-world-to-prove-all-women-are-beautiful/)
+- [girl punk outfit](https://fashion.allwomenstalk.com/celebrity-punk-style-icons/)
+- [important female scientists](https://celebs.allwomenstalk.com/famous-female-scientists/)
+- [lucy sutcliffe and kaelyn](https://celebs.allwomenstalk.com/inspirational-lesbian-celebs/)
+- [common misconceptions about feminism](https://lifestyle.allwomenstalk.com/misconceptions-about-feminism/)
+- [women comparison](https://inspiration.allwomenstalk.com/women-are-like-water/)
+- [girl from the office](https://movies.allwomenstalk.com/women-from-the-office-who-should-be-your-role-models/)
+- [20 Most Fit Celebrity Women to Be Inspired by](https://celebs.allwomenstalk.com/most-fit-celebrity-women-to-be-inspired-by/)
+- [She Traveled the World to Prove ALL Women Are Beautiful](https://beauty.allwomenstalk.com/she-traveled-the-world-to-prove-all-women-are-beautiful/)
 
 ## Site Information
 

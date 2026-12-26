@@ -1,9 +1,9 @@
 ---
 title: "What Happens When Supermodels Swear by Charlotte Tilbury’s Super Nudes"
-description: "Sculpted Perfection: The Art of Contouring; Eyes That Speak Volumes; The Luscious Lips of Nudegasm; Elevate Your Complexion with Charlotte’s Magic"
+description: "Picture this: you're getting ready for a night out, sipping your favorite iced latte as the music pumps you up for the evening ahead."
 url: "https://makeup.allwomenstalk.com/charlotte-tilbury-super-nudes-collection/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2025-05-19"
 ---
 
 # What Happens When Supermodels Swear by Charlotte Tilbury’s Super Nudes

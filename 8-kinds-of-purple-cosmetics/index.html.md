@@ -1,12 +1,12 @@
 ---
-title: "8 Kinds of Purple Cosmetics ..."
-description: "Barry M Kohl Pencil in Bright Metallic Purple; Poison Plum Eyeshadow; Estee Lauder Wilde Violet Pure Color Long Lasting Lipstick"
+title: "8 Kinds of Purple Cosmetics"
+description: "As I think I’ve mentioned before, I confess, I love purple."
 url: "https://makeup.allwomenstalk.com/8-kinds-of-purple-cosmetics/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-07"
 ---
 
-# 8 Kinds of Purple Cosmetics ...
+# 8 Kinds of Purple Cosmetics
 
 As I think I’ve mentioned before, I confess, I love purple. I further confess that this sometimes make me feel like the Sweet Valley Twins series influenced me way too much. I can’t help it, though. I’m gaga for violet, lilac, plum, and various other shades – and yeah, I wear corresponding shades of makeup. Once I even dyed my bangs purple. Just my bangs – but that’s another phase of my wayward youth. The neat thing is that shades of purple are still holding strong in current trends, including makeup trends. If any small part of you still longs to be a member of the Unicorns or if you just like to wear the shade, then I’ve got all kinds of purple cosmetics for you to consider.
 
@@ -68,18 +68,18 @@ At first, I didn’t realize there were all kinds of purple cosmetics that would
 
 ## Related Posts
 
-- [7 Dangerous Chemicals Found in Your Makeup Bag ...](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
-- [10 New Makeup Products of Fall 2011 ...](https://makeup.allwomenstalk.com/new-makeup-products-of-fall/)
-- [best makeup products winter](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
-- [models own bronzer](https://makeup.allwomenstalk.com/bronzers-under-20/)
-- [cosmetics and accessories](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
-- [newed makeup](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
-- [7 Great New Mascaras You've Got to Try ...](https://makeup.allwomenstalk.com/great-new-mascaras-youve-got-to-try/)
 - [dior kiss lip gloss](https://makeup.allwomenstalk.com/beauty-products-i-totally-hated/)
-- [best mascara under 10](https://makeup.allwomenstalk.com/best-mascaras-under-10-00/)
+- [cosmetics and accessories](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
+- [models own bronzer](https://makeup.allwomenstalk.com/bronzers-under-20/)
+- [7 Great New Mascaras You've Got to Try](https://makeup.allwomenstalk.com/great-new-mascaras-youve-got-to-try/)
 - [best oil-free foundation](https://makeup.allwomenstalk.com/light-oil-free-foundations/)
-- [8 Quirky Cosmetics Cases ...](https://makeup.allwomenstalk.com/quirky-cosmetics-cases/)
-- [8 Gorgeous Sugarpill Eye Shadows ...](https://makeup.allwomenstalk.com/8-gorgeous-sugarpill-eye-shadows/)
+- [newed makeup](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [10 New Makeup Products of Fall 2011](https://makeup.allwomenstalk.com/new-makeup-products-of-fall/)
+- [7 Dangerous Chemicals Found in Your Makeup Bag](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
+- [best makeup products winter](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
+- [best mascara under 10](https://makeup.allwomenstalk.com/best-mascaras-under-10-00/)
+- [8 Quirky Cosmetics Cases](https://makeup.allwomenstalk.com/quirky-cosmetics-cases/)
+- [8 Gorgeous Sugarpill Eye Shadows](https://makeup.allwomenstalk.com/8-gorgeous-sugarpill-eye-shadows/)
 
 ## Site Information
 

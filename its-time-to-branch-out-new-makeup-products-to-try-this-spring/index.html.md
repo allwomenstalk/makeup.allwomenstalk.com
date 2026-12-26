@@ -1,12 +1,12 @@
 ---
-title: "It's Time to Branch out! New Makeup Products to Try This Spring ..."
-description: "A Bright Manicure; Fuchsia Lips; Black Liquid Liner; Jewel Toned Eyeshadow; Lilac-Based Look"
+title: "It's Time to Branch out! New Makeup Products to Try This Spring"
+description: "Spring is all about new beginnings, and your makeup routine is no exception!"
 url: "https://makeup.allwomenstalk.com/its-time-to-branch-out-new-makeup-products-to-try-this-spring/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# It's Time to Branch out! New Makeup Products to Try This Spring ...
+# It's Time to Branch out! New Makeup Products to Try This Spring
 
 Spring is all about new beginnings, and your makeup routine is no exception! If you’re looking to switch things up this spring with some new makeup looks, this list will give you some great ideas about makeup trends and inspiration that are sweeping the makeup world this spring! Spring is all about color, and these makeup looks will help bring some color into your usual makeup routine and make it a little bit more unusual than what you’re normally used to! I love trying new things out in the spring, so if you’re like me, I’m sure that you’ll love this list of new ideas!
 
@@ -56,18 +56,18 @@ What’s your favorite spring makeup trend? Will you try any of these out? I thi
 
 ## Related Posts
 
-- [Keep It or Toss It? Here's the Shelf Life for Your...](https://makeup.allwomenstalk.com/keep-it-or-toss-it-heres-the-shelf-life-for-your-favorite-beauty-products/)
-- [Apps That Every Beauty Addict Must Have ...](https://apps.allwomenstalk.com/apps-that-every-beauty-addict-must-have/)
+- [Apps That Every Beauty Addict Must Have](https://apps.allwomenstalk.com/apps-that-every-beauty-addict-must-have/)
 - [is powder7 legit](https://makeup.allwomenstalk.com/the-power-of-loose-powder-amazing-things-you-can-do-with-1-cheap-product/)
-- [paris riche stylo eye sunshine](https://makeup.allwomenstalk.com/summery-makeup-styles-you-cant-live-without-this-season/)
-- [Amazing Chocolate Based Beauty Products You'll Wan...](https://beauty.allwomenstalk.com/amazing-chocolate-based-beauty-products-youll-want-to-devour/)
-- [7 Lines of Celeb Beauty Products That Are Actually...](https://beauty.allwomenstalk.com/lines-of-celeb-beauty-products-that-are-actually-worth-their-price/)
-- [Lazy Beauty: 7 Amazing Products in Spray Form You ...](https://beauty.allwomenstalk.com/lazy-beauty-amazing-products-in-spray-form-you-must-own/)
-- [7 Time Saving Makeup Products You Need Now ...](https://makeup.allwomenstalk.com/time-saving-makeup-products-you-need-now/)
-- [21 Bags That Will Make You so Glad You Wear Make-u...](https://makeup.allwomenstalk.com/bags-that-will-make-you-so-glad-you-wear-make-up/)
+- [7 Time Saving Makeup Products You Need Now](https://makeup.allwomenstalk.com/time-saving-makeup-products-you-need-now/)
+- [Keep It or Toss It? Here's the Shelf Life for Your Favorite Beauty Products](https://makeup.allwomenstalk.com/keep-it-or-toss-it-heres-the-shelf-life-for-your-favorite-beauty-products/)
+- [Lazy Beauty: 7 Amazing Products in Spray Form You Must Own](https://beauty.allwomenstalk.com/lazy-beauty-amazing-products-in-spray-form-you-must-own/)
 - [benefit coralista dupe](https://makeup.allwomenstalk.com/stay-in-the-fashion-loop-with-these-dirt-cheap-makeup-dupes/)
-- [10 New Makeup Products of Fall 2011 ...](https://makeup.allwomenstalk.com/new-makeup-products-of-fall/)
-- [7 New Makeup Products of This Season ...](https://makeup.allwomenstalk.com/new-makeup-products-of-this-season/)
+- [paris riche stylo eye sunshine](https://makeup.allwomenstalk.com/summery-makeup-styles-you-cant-live-without-this-season/)
+- [21 Bags That Will Make You so Glad You Wear Make-up](https://makeup.allwomenstalk.com/bags-that-will-make-you-so-glad-you-wear-make-up/)
+- [7 Lines of Celeb Beauty Products That Are Actually Worth Their Price](https://beauty.allwomenstalk.com/lines-of-celeb-beauty-products-that-are-actually-worth-their-price/)
+- [Amazing Chocolate Based Beauty Products You'll Want to Devour](https://beauty.allwomenstalk.com/amazing-chocolate-based-beauty-products-youll-want-to-devour/)
+- [10 New Makeup Products of Fall 2011](https://makeup.allwomenstalk.com/new-makeup-products-of-fall/)
+- [7 New Makeup Products of This Season](https://makeup.allwomenstalk.com/new-makeup-products-of-this-season/)
 
 ## Site Information
 

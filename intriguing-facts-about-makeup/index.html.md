@@ -1,12 +1,12 @@
 ---
-title: "10 Intriguing Facts about Makeup ..."
-description: "Something’s Fishy; Word Fun; Makeup Origins; Alabaster Beauty; Mother of Tan"
+title: "10 Intriguing Facts about Makeup"
+description: "Let’s take a break from all the makeup tips and tricks and learn about some of the more interesting facts about makeup!"
 url: "https://makeup.allwomenstalk.com/intriguing-facts-about-makeup/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 10 Intriguing Facts about Makeup ...
+# 10 Intriguing Facts about Makeup
 
 Let’s take a break from all the makeup tips and tricks and learn about some of the more interesting facts about makeup! Makeup has a long history and some days, I don’t know what I’d do without it! I don’t want to give you a history lesson on beauty products. But I thought it’d be fun to learn some of the lesser known facts about makeup and learn some more about one of our favorite pastimes!
 
@@ -54,18 +54,18 @@ Sometimes it’s fun to learn about a different side of makeup. I think we have 
 
 ## Related Posts
 
-- [how to make hazel eyes pop with makeup](https://makeup.allwomenstalk.com/makeup-tips-for-hazel-eyes/)
-- [best makeup for someone who doesn't wear makeup](https://makeup.allwomenstalk.com/makeup-tips-for-girls-who-hate-makeup/)
-- [how to make the eyes bigger](https://beauty.allwomenstalk.com/ways-to-make-your-eyes-look-bigger/)
-- [ivory colour skin](https://makeup.allwomenstalk.com/clever-makeup-tips-for-ivory-skin/)
-- [wide set almond eyes](https://makeup.allwomenstalk.com/tips-on-how-to-find-out-your-eye-shape/)
-- [makeup red lip](https://makeup.allwomenstalk.com/clever-eye-makeup-tips-to-go-with-red-lipstick/)
-- [eye makeup unique](https://makeup.allwomenstalk.com/swirl-makeup-tutorials-for-unique-eye-makeup/)
-- [office makeup tips](https://makeup.allwomenstalk.com/makeup-tips-for-the-office/)
 - [trends for teenagers](https://makeup.allwomenstalk.com/awesome-makeup-trends-for-teenagers/)
+- [ivory colour skin](https://makeup.allwomenstalk.com/clever-makeup-tips-for-ivory-skin/)
 - [tomboy glow up](https://makeup.allwomenstalk.com/splendid-makeup-tips-for-tomboys/)
-- [8 Tricks Make up Artists Use ...](https://makeup.allwomenstalk.com/8-tricks-make-up-artists-use/)
-- [15 Fast Makeup Tips ...](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
+- [eye makeup unique](https://makeup.allwomenstalk.com/swirl-makeup-tutorials-for-unique-eye-makeup/)
+- [makeup red lip](https://makeup.allwomenstalk.com/clever-eye-makeup-tips-to-go-with-red-lipstick/)
+- [office makeup tips](https://makeup.allwomenstalk.com/makeup-tips-for-the-office/)
+- [how to make hazel eyes pop with makeup](https://makeup.allwomenstalk.com/makeup-tips-for-hazel-eyes/)
+- [how to make the eyes bigger](https://beauty.allwomenstalk.com/ways-to-make-your-eyes-look-bigger/)
+- [wide set almond eyes](https://makeup.allwomenstalk.com/tips-on-how-to-find-out-your-eye-shape/)
+- [best makeup for someone who doesn't wear makeup](https://makeup.allwomenstalk.com/makeup-tips-for-girls-who-hate-makeup/)
+- [8 Tricks Make up Artists Use](https://makeup.allwomenstalk.com/8-tricks-make-up-artists-use/)
+- [15 Fast Makeup Tips](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
 
 ## Site Information
 

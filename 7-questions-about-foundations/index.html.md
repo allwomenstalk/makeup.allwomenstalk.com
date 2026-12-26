@@ -1,12 +1,12 @@
 ---
-title: "7 Questions about Foundations ..."
-description: "Foundations for Dry Skin; Getting a Flawless Foundation; Keeping Foundation around; Foundations for Oily Skin; Questions of Cover up"
+title: "7 Questions about Foundations"
+description: "Foundation is pretty tricky. It's hard to find something that works, it's hard to make it look good, and it's hard to make it last."
 url: "https://makeup.allwomenstalk.com/7-questions-about-foundations/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Questions about Foundations ...
+# 7 Questions about Foundations
 
 Foundation is pretty tricky. It's hard to find something that works, it's hard to make it look good, and it's hard to make it last. When it comes to makeup, I always have the most questions about foundation itself, and I figured a lot of other women must feel the same way. So, I found 7 common questions about foundations and some answers that I hope will be helpful!
 
@@ -44,18 +44,18 @@ Top Photo Credit: _C Pitblado_
 
 ## Related Posts
 
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [loreal la maximalist eyeshadow primped previous](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
 - [apostrophe after z for possessive](https://lifestyle.allwomenstalk.com/dos-and-donts-of-life/)
-- [8 Sobering but Simple Lessons in Life We Can Learn...](https://lifestyle.allwomenstalk.com/sobering-but-simple-lessons-in-life-we-can-learn-from-children/)
-- [myths love](https://love.allwomenstalk.com/popular-love-myths/)
-- [The "Wisdom" of Some People](https://allwomenstalk.com/the-wisdom-of-some-people/)
-- [life gets better with age](https://lifestyle.allwomenstalk.com/things-that-get-better-with-age/)
 - [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
 - [lessons that should be taught in school](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
-- [10 Times You Don't Need to Apologize ...](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [loreal la maximalist eyeshadow primped previous](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
-- [7 Shopping Mistakes ...](https://lifestyle.allwomenstalk.com/7-shopping-mistakes/)
-- [7 New Foundations You Should Try ...](https://allwomenstalk.com/7-new-foundations-you-should-try/)
+- [10 Times You Don't Need to Apologize](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
+- [The "Wisdom" of Some People](https://allwomenstalk.com/the-wisdom-of-some-people/)
+- [8 Sobering but Simple Lessons in Life We Can Learn from Children](https://lifestyle.allwomenstalk.com/sobering-but-simple-lessons-in-life-we-can-learn-from-children/)
+- [life gets better with age](https://lifestyle.allwomenstalk.com/things-that-get-better-with-age/)
+- [myths love](https://love.allwomenstalk.com/popular-love-myths/)
+- [7 Shopping Mistakes](https://lifestyle.allwomenstalk.com/7-shopping-mistakes/)
+- [7 New Foundations You Should Try](https://allwomenstalk.com/7-new-foundations-you-should-try/)
 
 ## Site Information
 

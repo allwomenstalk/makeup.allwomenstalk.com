@@ -1,12 +1,12 @@
 ---
-title: "8 Arty Makeup Collaborations That Will Blow Your Mind Away ..."
-description: "Alber Elbaz for Lancôme; Andy Warhol for Nars; Fafi for MAC; Karl Lagerfeld for Shu Uemura; Matthew Williamson for Benefit"
+title: "8 Arty Makeup Collaborations That Will Blow Your Mind Away"
+description: "Everyone seems to be collaborating with each other these days, and makeup collaborations are a great example of this."
 url: "https://makeup.allwomenstalk.com/arty-makeup-collaborations/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 8 Arty Makeup Collaborations That Will Blow Your Mind Away ...
+# 8 Arty Makeup Collaborations That Will Blow Your Mind Away
 
 Everyone seems to be collaborating with each other these days, and makeup collaborations are a great example of this. Lately we’ve seen many cosmetics companies release limited edition makeup collections that have been created in collaboration with popular designers or artists. Makeup can be an art form in itself, so when makeup brands team with artists and designers, you know something memorable is in the works. Take a look at these arty makeup collaborations.
 
@@ -62,18 +62,18 @@ These are just a few examples of arty makeup collections. It just goes to show t
 
 ## Related Posts
 
-- [paris riche le stylo smoky eye shadow rose](https://makeup.allwomenstalk.com/gorgeous-makeup-shades-for-fall-thatll-look-good-on-anyone-that-wears-them/)
-- [beauty tools every woman needs](https://makeup.allwomenstalk.com/incredible-beauty-tools-you-should-own-for-flawless-makeup/)
-- [must have make up tools](https://makeup.allwomenstalk.com/essential-beauty-tools-that-you-must-have-in-your-makeup-bag/)
-- [goth alternative makeup](https://makeup.allwomenstalk.com/dark-beauty-products-for-a-gothic-makeup-look/)
-- [double duty beauty products](https://beauty.allwomenstalk.com/awesome-double-duty-beauty-products-that-every-girl-should-have/)
-- [best makeup brands for makeup artists](https://makeup.allwomenstalk.com/must-see-makeup-lines-by-makeup-artists/)
-- [tarte amazonian clay brow mousse](https://beauty.allwomenstalk.com/clever-beauty-products-that-you-need-in-your-life/)
-- [fashion subscription boxes](https://fashion.allwomenstalk.com/fashion-and-beauty-subscription-boxes-to-get-delivered-to-your-door/)
-- [list of beauty products every girl needs](https://beauty.allwomenstalk.com/brilliant-beauty-products-every-glamour-girl-needs/)
 - [define pristinely](https://makeup.allwomenstalk.com/pristinely-white-makeup-products-to-lighten-your-look/)
-- [8 Must Know Makeup Secrets ...](https://allwomenstalk.com/8-must-know-makeup-secrets/)
-- [8 Spring Makeup Lines I Love ...](https://makeup.allwomenstalk.com/spring-makeup-lines-i-love/)
+- [fashion subscription boxes](https://fashion.allwomenstalk.com/fashion-and-beauty-subscription-boxes-to-get-delivered-to-your-door/)
+- [tarte amazonian clay brow mousse](https://beauty.allwomenstalk.com/clever-beauty-products-that-you-need-in-your-life/)
+- [goth alternative makeup](https://makeup.allwomenstalk.com/dark-beauty-products-for-a-gothic-makeup-look/)
+- [beauty tools every woman needs](https://makeup.allwomenstalk.com/incredible-beauty-tools-you-should-own-for-flawless-makeup/)
+- [paris riche le stylo smoky eye shadow rose](https://makeup.allwomenstalk.com/gorgeous-makeup-shades-for-fall-thatll-look-good-on-anyone-that-wears-them/)
+- [double duty beauty products](https://beauty.allwomenstalk.com/awesome-double-duty-beauty-products-that-every-girl-should-have/)
+- [list of beauty products every girl needs](https://beauty.allwomenstalk.com/brilliant-beauty-products-every-glamour-girl-needs/)
+- [best makeup brands for makeup artists](https://makeup.allwomenstalk.com/must-see-makeup-lines-by-makeup-artists/)
+- [must have make up tools](https://makeup.allwomenstalk.com/essential-beauty-tools-that-you-must-have-in-your-makeup-bag/)
+- [8 Must Know Makeup Secrets](https://allwomenstalk.com/8-must-know-makeup-secrets/)
+- [8 Spring Makeup Lines I Love](https://makeup.allwomenstalk.com/spring-makeup-lines-i-love/)
 
 ## Site Information
 

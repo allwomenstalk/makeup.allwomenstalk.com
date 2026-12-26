@@ -1,12 +1,12 @@
 ---
-title: "7 Weird Makeup Trends to Avoid ..."
-description: "Blinged out Brows; Pink Eye; Face Stickers; Color Blocked Makeup; Bleached Brows"
+title: "7 Weird Makeup Trends to Avoid"
+description: "Weird makeup trends often start on the designer runways, where everything is at the height of haute!"
 url: "https://makeup.allwomenstalk.com/weird-makeup-trends-to-avoid/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Weird Makeup Trends to Avoid ...
+# 7 Weird Makeup Trends to Avoid
 
 Weird makeup trends often start on the designer runways, where everything is at the height of haute! Lately, we've been seeing a lot of embellishment and exaggerated color on the runways. However, when you translate these strange makeup looks into the everyday, they’re not always a hit. Unless you’re headed to a costume party, these are a few of the weirder makeup trends that are best left on the runway.
 
@@ -48,26 +48,26 @@ If you look back to the Fall 2012 runways, it’d seem that bright blue lips wer
 
 ## 7. Brazen Blusher
 
-_ Makeup artists seem to be ditching the less is more rule when it comes to applying blush. Application is not always limited to the cheeks either, with the eyes and forehead all prone to the blush brush. From all-over pink eyes at Chanel’s Cruise collections to A.F. Vandevorst’s Fall 2012 beauty looks, who knew that overdosing on the blusher could be so high fashion?
+![Brazen Blusher](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/makeup/2012/11/7_450x600.jpg)
+
+Makeup artists seem to be ditching the less is more rule when it comes to applying blush. Application is not always limited to the cheeks either, with the eyes and forehead all prone to the blush brush. From all-over pink eyes at Chanel’s Cruise collections to A.F. Vandevorst’s Fall 2012 beauty looks, who knew that overdosing on the blusher could be so high fashion?
 
 These are just a few weird makeup trends that have taken centre stage in recent years. Would you be daring enough to try any of these makeup looks? What weird makeup trend do you think is best left on the runways?
 
-Top Image Source:lolaeve.blogspot.in_
-
 ## Related Posts
 
-- [color le stylo eye blinged and brilliant](https://makeup.allwomenstalk.com/fab-ways-to-apply-colored-eyeliner/)
-- [too much eyeshadow](https://makeup.allwomenstalk.com/fab-ways-to-tell-if-youre-wearing-too-much-makeup/)
+- [how to hide dark circles with concealer](https://makeup.allwomenstalk.com/concealer-tricks-to-hide-dark-circles/)
+- [if you trim your eyelashes will they grow longer](https://beauty.allwomenstalk.com/beauty-tips-for-long-luscious-lashes/)
+- [beauty tips for makeup](https://makeup.allwomenstalk.com/makeup-tips-to-make-you-look-prettier/)
 - [how to contour double chin for beginners](https://makeup.allwomenstalk.com/clever-makeup-tricks-for-women-with-a-double-chin/)
-- [brows and beauty room](https://beauty.allwomenstalk.com/steps-to-perfectly-manicured-brows/)
+- [brown outfit makeup](https://makeup.allwomenstalk.com/non-drab-ways-to-wear-brown-makeup-this-fall/)
 - [best bb cream for freckles](https://makeup.allwomenstalk.com/clever-makeup-tricks-to-enhance-your-freckles/)
 - [color stylo eye java](https://makeup.allwomenstalk.com/trendy-eyeliner-colors-you-need-to-try/)
-- [if you trim your eyelashes will they grow longer](https://beauty.allwomenstalk.com/beauty-tips-for-long-luscious-lashes/)
-- [how to hide dark circles with concealer](https://makeup.allwomenstalk.com/concealer-tricks-to-hide-dark-circles/)
-- [beauty tips for makeup](https://makeup.allwomenstalk.com/makeup-tips-to-make-you-look-prettier/)
-- [brown outfit makeup](https://makeup.allwomenstalk.com/non-drab-ways-to-wear-brown-makeup-this-fall/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
-- [8 Classic Make up Mistakes to Avoid ...](https://allwomenstalk.com/8-classic-make-up-mistakes-to-avoid/)
+- [brows and beauty room](https://beauty.allwomenstalk.com/steps-to-perfectly-manicured-brows/)
+- [color le stylo eye blinged and brilliant](https://makeup.allwomenstalk.com/fab-ways-to-apply-colored-eyeliner/)
+- [too much eyeshadow](https://makeup.allwomenstalk.com/fab-ways-to-tell-if-youre-wearing-too-much-makeup/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [8 Classic Make up Mistakes to Avoid](https://allwomenstalk.com/8-classic-make-up-mistakes-to-avoid/)
 
 ## Site Information
 

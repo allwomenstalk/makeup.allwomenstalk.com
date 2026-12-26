@@ -1,12 +1,12 @@
 ---
-title: "9 Promising Eye Makeup Commandments to Follow to the Tee ..."
-description: "Prime the Lids with a Bit of Foundation or Translucent Powder; There is a Shade of Brown Eye Shadow That Works on Everyone"
+title: "9 Promising Eye Makeup Commandments to Follow to the Tee"
+description: "I am still reading Allure's Confessions of a Beauty Editor by Linda Wells, and I must say it has the best eye makeup commandments!"
 url: "https://makeup.allwomenstalk.com/promising-eye-makeup-commandments-to-follow-to-the-tee/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2013-08-01"
 ---
 
-# 9 Promising Eye Makeup Commandments to Follow to the Tee ...
+# 9 Promising Eye Makeup Commandments to Follow to the Tee
 
 I am still reading Allure's Confessions of a Beauty Editor by Linda Wells, and I must say it has the best eye makeup commandments! I didn’t know a majority of these rules and they are totally changing the way I put on my makeup. I’ve gathered all the best advice for eye makeup and summed it all up here in this article. So if you want makeup changing advice for the best results, check out these eye makeup commandments.
 
@@ -50,18 +50,18 @@ Are these commandments as good as promised? Like I said, they are changing the w
 
 ## Related Posts
 
-- [bridesmaid makeup tips](https://wedding.allwomenstalk.com/essential-makeup-tips-for-bridesmaids-that-you-will-love/)
-- [the most important point to keep in mind about mak...](https://makeup.allwomenstalk.com/makeup-maintenance-tips-that-every-girl-should-keep-in-mind/)
-- [11 Best Concealers to Make Your Skin Look Perfect ...](https://makeup.allwomenstalk.com/best-concealers-to-make-your-skin-look-perfect/)
-- [9 Tips on Dry Brushing You Won't Want to Miss ...](https://skincare.allwomenstalk.com/tips-on-dry-brushing-you-wont-want-to-miss/)
-- [7 Tips for Thick, Luscious Lashes That Will Be the...](https://makeup.allwomenstalk.com/tips-for-thick-luscious-lashes-that-will-be-the-envy-of-all/)
-- [7 Must-read Tips on Removing Makeup Stains ...](https://beauty.allwomenstalk.com/must-read-tips-on-removing-makeup-stains/)
-- [loreal color riche le stylo smoky shadow pearly](https://makeup.allwomenstalk.com/times-not-to-worry-about-wearing-makeup/)
-- [7 Contouring and Highlighting Tips to Bring out Yo...](https://makeup.allwomenstalk.com/contouring-and-highlighting-tips-to-bring-out-your-best-features/)
-- [paris color riche le stylo neon skirt](https://makeup.allwomenstalk.com/gorgeous-makeup-tricks-to-make-your-eyes-pop/)
+- [7 Contouring and Highlighting Tips to Bring out Your Best Features](https://makeup.allwomenstalk.com/contouring-and-highlighting-tips-to-bring-out-your-best-features/)
 - [makeup tips to make you look older](https://makeup.allwomenstalk.com/age-defying-makeup-tricks-that-anyone-can-master/)
-- [7 Summer Eye Makeup Tips ...](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
-- [10 Tips on How to Apply Eye Makeup ...](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
+- [the most important point to keep in mind about makeup is that it should](https://makeup.allwomenstalk.com/makeup-maintenance-tips-that-every-girl-should-keep-in-mind/)
+- [bridesmaid makeup tips](https://wedding.allwomenstalk.com/essential-makeup-tips-for-bridesmaids-that-you-will-love/)
+- [loreal color riche le stylo smoky shadow pearly](https://makeup.allwomenstalk.com/times-not-to-worry-about-wearing-makeup/)
+- [7 Tips for Thick, Luscious Lashes That Will Be the Envy of All](https://makeup.allwomenstalk.com/tips-for-thick-luscious-lashes-that-will-be-the-envy-of-all/)
+- [11 Best Concealers to Make Your Skin Look Perfect](https://makeup.allwomenstalk.com/best-concealers-to-make-your-skin-look-perfect/)
+- [paris color riche le stylo neon skirt](https://makeup.allwomenstalk.com/gorgeous-makeup-tricks-to-make-your-eyes-pop/)
+- [9 Tips on Dry Brushing You Won't Want to Miss](https://skincare.allwomenstalk.com/tips-on-dry-brushing-you-wont-want-to-miss/)
+- [7 Must-read Tips on Removing Makeup Stains](https://beauty.allwomenstalk.com/must-read-tips-on-removing-makeup-stains/)
+- [7 Summer Eye Makeup Tips](https://makeup.allwomenstalk.com/summer-eye-makeup-tips/)
+- [10 Tips on How to Apply Eye Makeup](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
 
 ## Site Information
 

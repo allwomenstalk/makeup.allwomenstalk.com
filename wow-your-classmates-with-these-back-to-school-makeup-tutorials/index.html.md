@@ -1,12 +1,12 @@
 ---
-title: "Too Cool for School Makeup Tutorials to Wow Your Classmates ..."
-description: "The Beginner’s Guide to Makeup; A Simple Guide to Eye Makeup; For Those Days when You’re Running Late; Back to School Beauty on a Budget"
+title: "Too Cool for School Makeup Tutorials to Wow Your Classmates"
+description: "It’s back to school time and you’re probably thinking about how you want to look your best this year, which is a totally normal thing for a girl to do!"
 url: "https://makeup.allwomenstalk.com/wow-your-classmates-with-these-back-to-school-makeup-tutorials/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-09-17"
 ---
 
-# Too Cool for School Makeup Tutorials to Wow Your Classmates ...
+# Too Cool for School Makeup Tutorials to Wow Your Classmates
 
 It’s back to school time and you’re probably thinking about how you want to look your best this year, which is a totally normal thing for a girl to do! It’s good to be armed with some inside info on what makeup looks are best for back to school. These are some tutorials to give you inspiration, tips and advice. I hope this this is your best year yet!
 
@@ -42,18 +42,18 @@ These are some great tutorials for back to school makeup. Which one is your favo
 
 ## Related Posts
 
-- [paris stylo smoky eye shadow hollywood icon](https://makeup.allwomenstalk.com/white-eyeliner-inspirations-that-you-can-copy-with-ease/)
-- [natural date makeup](https://makeup.allwomenstalk.com/the-secrets-to-perfect-date-night-makeup/)
 - [70s gogo dancer makeup](https://makeup.allwomenstalk.com/eyeliner-shape-alternates-to-the-cat-eye/)
-- [how to apply waterline eyeliner](https://makeup.allwomenstalk.com/tips-for-tightlining-your-eyes-when-applying-liner/)
-- [fall look makeup](https://makeup.allwomenstalk.com/golden-makeup-looks-for-fall/)
-- [how to convince your parents to let you wear makeu...](https://makeup.allwomenstalk.com/how-to-convince-your-parents-to-let-you-wear-makeup/)
 - [how to keep eye makeup from running](https://makeup.allwomenstalk.com/this-is-how-to-keep-your-eyeliner-from-running/)
-- [color stylo eye shadow rush](https://makeup.allwomenstalk.com/stuck-in-a-makeup-rut-scroll-through-these-amazing-makeup-looks-for-instant-inspiration/)
 - [celebrity with cat eyes](https://makeup.allwomenstalk.com/check-out-how-your-favorite-celebrity-wears-the-cat-eye-look/)
 - [paris riche le stylo always pearly](https://makeup.allwomenstalk.com/reasons-to-mix-up-your-makeup/)
-- [8 Splendid Makeup Tricks to Follow for Pre-Teens ....](https://makeup.allwomenstalk.com/splendid-makeup-tricks-to-follow-for-pre-teens/)
-- [8 Awesome Vintage Makeup Tutorials ...](https://makeup.allwomenstalk.com/awesome-vintage-makeup-tutorials/)
+- [how to apply waterline eyeliner](https://makeup.allwomenstalk.com/tips-for-tightlining-your-eyes-when-applying-liner/)
+- [natural date makeup](https://makeup.allwomenstalk.com/the-secrets-to-perfect-date-night-makeup/)
+- [color stylo eye shadow rush](https://makeup.allwomenstalk.com/stuck-in-a-makeup-rut-scroll-through-these-amazing-makeup-looks-for-instant-inspiration/)
+- [how to convince your parents to let you wear makeup at 13](https://makeup.allwomenstalk.com/how-to-convince-your-parents-to-let-you-wear-makeup/)
+- [fall look makeup](https://makeup.allwomenstalk.com/golden-makeup-looks-for-fall/)
+- [paris stylo smoky eye shadow hollywood icon](https://makeup.allwomenstalk.com/white-eyeliner-inspirations-that-you-can-copy-with-ease/)
+- [8 Splendid Makeup Tricks to Follow for Pre-Teens](https://makeup.allwomenstalk.com/splendid-makeup-tricks-to-follow-for-pre-teens/)
+- [8 Awesome Vintage Makeup Tutorials](https://makeup.allwomenstalk.com/awesome-vintage-makeup-tutorials/)
 
 ## Site Information
 

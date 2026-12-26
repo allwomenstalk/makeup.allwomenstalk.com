@@ -1,12 +1,12 @@
 ---
-title: "The Unexpected Magic in Your Makeup Bag..."
-description: "Discovering the Allure: Mattes and Metallics; Waterproof Wonder: Longevity and Application; Style Meets Substance: The Design; Crafting Your Perfect Look"
+title: "The Unexpected Magic in Your Makeup Bag"
+description: "One fine evening, as I was getting ready for a night out with friends, I realized something crucial was missing from my makeup arsenal: the perfect…"
 url: "https://makeup.allwomenstalk.com/charlotte-tilbury-rock-n-kohl-eyeliner/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2025-05-31"
 ---
 
-# The Unexpected Magic in Your Makeup Bag...
+# The Unexpected Magic in Your Makeup Bag
 
 One fine evening, as I was getting ready for a night out with friends, I realized something crucial was missing from my makeup arsenal: the perfect eyeliner. Enter _Charlotte Tilbury_, a brand synonymous with glamour and elegance. As I discovered the Rock ‘N’ Kohl collection, it felt like stumbling upon a treasure trove of beauty magic. These aren't just any eyeliners; they're celebrated for their rich, kajal-inspired texture and an alluring formula that promises to transform any look from ordinary to extraordinary. With playful **super nudes** and bold **feline flicks**, I couldn't help but become enamored by these stunning shades.
 

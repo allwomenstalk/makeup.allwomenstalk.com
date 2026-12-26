@@ -1,9 +1,9 @@
 ---
 title: "3 Cult REFY and Polite Society Products for Your Perfect Cherry Cola Lips"
-description: "REFY Blur Liner in Umber; REFY Lip Blush in Canyon; Polite Society's Glossy Lip Balm in French Caramel; Creating the Perfect Cherry Cola Lips"
+description: "Mmm… Cherry Cola Lips 👄🍒 … Have you ever tried to capture the essence of everyone's favorite drink on your lips?"
 url: "https://makeup.allwomenstalk.com/perfect-cherry-cola-lips-refy-polite-society/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-10-17"
 ---
 
 # 3 Cult REFY and Polite Society Products for Your Perfect Cherry Cola Lips

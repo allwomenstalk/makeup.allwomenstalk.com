@@ -1,12 +1,12 @@
 ---
-title: "8 Amazing Color Palette Makeup Pieces for Spring ..."
-description: "Dior Cherie Bow; NYX Love in Florence; Chanel Raffinement Palette; Too Faced Boudoir Eye Palette; Estee Lauder Pretty Naughty Eye Shadow Palette"
+title: "8 Amazing Color Palette Makeup Pieces for Spring"
+description: "Color palette makeup goodness has never been more tempting than these past couple of seasons and the spring, obviously, won’t prove to be any more…"
 url: "https://makeup.allwomenstalk.com/amazing-color-palette-makeup-pieces-for-spring/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2013-02-27"
 ---
 
-# 8 Amazing Color Palette Makeup Pieces for Spring ...
+# 8 Amazing Color Palette Makeup Pieces for Spring
 
 Color palette makeup goodness has never been more tempting than these past couple of seasons and the spring, obviously, won’t prove to be any more merciful to our wallets! An ideal color palette makeup box for spring 2013 is everything you imagined it would be – it’s fresh, it’s chic, classy, neutral for day, vamp for night, each little perfectly designed box a guilty pleasure even the toughest budgetistas won’t be able to resist. Today’s post won’t help you take control of your cravings either, as I’m about the review my favorite makeup palettes for spring. Do take a peek, you know you want to.
 
@@ -46,18 +46,18 @@ Which of these makeup palettes for spring do you like the most? I’d sooo love 
 
 ## Related Posts
 
-- [8 Unique Benefits of Mineral Makeup ...](https://makeup.allwomenstalk.com/unique-benefits-of-mineral-makeup/)
-- [7 Make up for Ever Products to Try ...](https://beauty.allwomenstalk.com/make-up-for-ever-products-to-try/)
-- [7 Versatile Beauty Products for Your Daily Beauty ...](https://beauty.allwomenstalk.com/versatile-beauty-products-for-your-daily-beauty-routine/)
-- [7 Multipurpose Beauty Products to save You Time .....](https://beauty.allwomenstalk.com/multipurpose-beauty-products-to-save-you-time/)
-- [7 Time-Saving Must Have Makeup Tools ...](https://makeup.allwomenstalk.com/time-saving-must-have-makeup-tools/)
-- [7 Guilt-free Chocolate Beauty Products ...](https://beauty.allwomenstalk.com/guilt-free-chocolate-beauty-products/)
-- [8 Hot Beauty Gadgets to Check out ...](https://beauty.allwomenstalk.com/hot-beauty-gadgets-to-check-out/)
-- [8 Great Beauty Products from Fashion Brands ...](https://beauty.allwomenstalk.com/great-beauty-products-from-fashion-brands/)
-- [10 Beauty Products Made from Roses ...](https://beauty.allwomenstalk.com/beauty-products-made-from-roses/)
-- [7 Marvelous Mary Kay Beauty Products ...](https://beauty.allwomenstalk.com/marvelous-mary-kay-beauty-products/)
-- [8 Prettiest Eyeshadows for Spring ...](https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/)
-- [8 Prettiest Spring Eyeshadows ...](https://allwomenstalk.com/8-prettiest-spring-eyeshadows/)
+- [7 Versatile Beauty Products for Your Daily Beauty Routine](https://beauty.allwomenstalk.com/versatile-beauty-products-for-your-daily-beauty-routine/)
+- [7 Guilt-free Chocolate Beauty Products](https://beauty.allwomenstalk.com/guilt-free-chocolate-beauty-products/)
+- [7 Multipurpose Beauty Products to save You Time](https://beauty.allwomenstalk.com/multipurpose-beauty-products-to-save-you-time/)
+- [8 Unique Benefits of Mineral Makeup](https://makeup.allwomenstalk.com/unique-benefits-of-mineral-makeup/)
+- [8 Great Beauty Products from Fashion Brands](https://beauty.allwomenstalk.com/great-beauty-products-from-fashion-brands/)
+- [7 Marvelous Mary Kay Beauty Products](https://beauty.allwomenstalk.com/marvelous-mary-kay-beauty-products/)
+- [8 Hot Beauty Gadgets to Check out](https://beauty.allwomenstalk.com/hot-beauty-gadgets-to-check-out/)
+- [7 Make up for Ever Products to Try](https://beauty.allwomenstalk.com/make-up-for-ever-products-to-try/)
+- [10 Beauty Products Made from Roses](https://beauty.allwomenstalk.com/beauty-products-made-from-roses/)
+- [7 Time-Saving Must Have Makeup Tools](https://makeup.allwomenstalk.com/time-saving-must-have-makeup-tools/)
+- [8 Prettiest Eyeshadows for Spring](https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/)
+- [8 Prettiest Spring Eyeshadows](https://allwomenstalk.com/8-prettiest-spring-eyeshadows/)
 
 ## Site Information
 

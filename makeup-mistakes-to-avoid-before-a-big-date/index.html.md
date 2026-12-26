@@ -1,12 +1,12 @@
 ---
-title: "7 Makeup Mistakes to Avoid before a Big Date ..."
-description: "All over Eyeliner; Lipstick That Gravitates towards Your Teeth; Painting the White Cliffs of Dover under Your Eyes"
+title: "7 Makeup Mistakes to Avoid before a Big Date"
+description: "So you have carefully worked your way around Tinder/a dating site/a great bar to secure THE perfect date and now you need to know which makeup mistakes…"
 url: "https://makeup.allwomenstalk.com/makeup-mistakes-to-avoid-before-a-big-date/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Makeup Mistakes to Avoid before a Big Date ...
+# 7 Makeup Mistakes to Avoid before a Big Date
 
 So you have carefully worked your way around Tinder/a dating site/a great bar to secure THE perfect date and now you need to know which makeup mistakes to avoid. While beauty isn't always a deal breaker when it comes to dating, there are some tragedies you will want to avoid for your own post-date sanity. The sort of makeup mistakes to avoid are easily made, which also means they are often simple to avoid. Dodging the following seven can avoid the types of disasters that come with paying a visit to the bathroom during your date, looking in the mirror, and thinking "Why did I do this to myself?"
 
@@ -56,18 +56,18 @@ Hopefully the person you head off on a date with is so nice that your beauty dis
 
 ## Related Posts
 
+- [7 Simple Makeup Tricks That Are Goof Proof](https://makeup.allwomenstalk.com/simple-makeup-tricks-that-are-goof-proof/)
+- [7 Simple Ways to Shake up Your Makeup Routine](https://makeup.allwomenstalk.com/simple-ways-to-shake-up-your-makeup-routine/)
+- [7 Makeup Tips for Sensitive Skin That Work like Magic](https://makeup.allwomenstalk.com/makeup-tips-for-sensitive-skin-that-work-like-magic/)
+- [7 Amazing Makeup Tutorials for the New Year](https://makeup.allwomenstalk.com/amazing-makeup-tutorials-for-the-new-year/)
+- [7 Tips for Buying Eco-friendly Makeup](https://makeup.allwomenstalk.com/tips-for-buying-eco-friendly-makeup/)
 - [paris color riche stylo eye shadow eternal blue](https://makeup.allwomenstalk.com/things-to-avoid-doing-with-your-usual-makeup-routine/)
-- [7 Tips for Buying Eco-friendly Makeup ...](https://makeup.allwomenstalk.com/tips-for-buying-eco-friendly-makeup/)
-- [7 Amazing Makeup Tutorials for the New Year ...](https://makeup.allwomenstalk.com/amazing-makeup-tutorials-for-the-new-year/)
-- [7 Tips on Shaping Your Eyebrows so They Look Fabul...](https://beauty.allwomenstalk.com/tips-on-shaping-your-eyebrows-so-they-look-fabulous/)
-- [7 Make-up Trends You Can Skip if You Want to ...](https://beauty.allwomenstalk.com/make-up-trends-you-can-skip-if-you-want-to/)
-- [7 Makeup Tips for Sensitive Skin That Work like Ma...](https://makeup.allwomenstalk.com/makeup-tips-for-sensitive-skin-that-work-like-magic/)
-- [11 Easy Ways to Make Your Eyes Look Bigger ...](https://beauty.allwomenstalk.com/easy-ways-to-make-your-eyes-look-bigger/)
-- [7 Simple Ways to Shake up Your Makeup Routine ...](https://makeup.allwomenstalk.com/simple-ways-to-shake-up-your-makeup-routine/)
-- [7 Simple Makeup Tricks That Are Goof Proof ...](https://makeup.allwomenstalk.com/simple-makeup-tricks-that-are-goof-proof/)
+- [7 Tips on Shaping Your Eyebrows so They Look Fabulous](https://beauty.allwomenstalk.com/tips-on-shaping-your-eyebrows-so-they-look-fabulous/)
 - [natural ways to do makeup](https://makeup.allwomenstalk.com/steps-to-achieving-a-natural-makeup-look-that-captures-your-true-beauty/)
-- [8 Most Common Makeup Mistakes ...](https://allwomenstalk.com/8-most-common-makeup-mistakes/)
-- [8 Classic Make up Mistakes to Avoid ...](https://allwomenstalk.com/8-classic-make-up-mistakes-to-avoid/)
+- [7 Make-up Trends You Can Skip if You Want to](https://beauty.allwomenstalk.com/make-up-trends-you-can-skip-if-you-want-to/)
+- [11 Easy Ways to Make Your Eyes Look Bigger](https://beauty.allwomenstalk.com/easy-ways-to-make-your-eyes-look-bigger/)
+- [8 Most Common Makeup Mistakes](https://allwomenstalk.com/8-most-common-makeup-mistakes/)
+- [8 Classic Make up Mistakes to Avoid](https://allwomenstalk.com/8-classic-make-up-mistakes-to-avoid/)
 
 ## Site Information
 

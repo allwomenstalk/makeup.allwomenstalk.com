@@ -1,12 +1,12 @@
 ---
-title: "27 Sexy Smokey Eye Makeup Inspos to Rock in 2017 ..."
-description: "Katosu's Baby Blues; Keira Rowland's Silvery MAC Smokey Eye; This Glittery, Glam Gold Smokey Eye; Anna Christy's Casual Smokey Eye"
+title: "27 Sexy Smokey Eye Makeup Inspos to Rock in 2017"
+description: "There's no hotter eye makeup trend right now than the classic smokey eye, and with so many ways to wear it, there's no reason not to try it in 2016."
 url: "https://makeup.allwomenstalk.com/sexy-smokey-eye-makeup-inspos-to-rock-in/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2017-01-16"
 ---
 
-# 27 Sexy Smokey Eye Makeup Inspos to Rock in 2017 ...
+# 27 Sexy Smokey Eye Makeup Inspos to Rock in 2017
 
 There's no hotter eye makeup trend right now than the classic smokey eye, and with so many ways to wear it, there's no reason not to try it in 2016. Here are a few [smokey eye](https://makeup.allwomenstalk.com/how-to-create-a-reverse-smokey-eye/) inspos to ring in the New Year. Let's make 2016 the Year of the Sexy Smokey Eye!
 
@@ -126,8 +126,6 @@ Love that lip color, too!
 
 ## Related Posts
 
-- [how to use color oops](https://hair.allwomenstalk.com/dont-panic-heres-how-to-fix-that-bad-hair-color/)
-- [learn how to do your makeup](https://makeup.allwomenstalk.com/a-video-for-women-who-have-never-learned-how-to-do-makeup/)
 - [loreal paris color shadow blinged](https://makeup.allwomenstalk.com/how-to-get-an-intense-smokey-eye/)
 - [looking good with glasses](https://beauty.allwomenstalk.com/tweaks-thatll-make-your-glasses-look-more-stylish/)
 - [lauren conrad makeup](https://makeup.allwomenstalk.com/steal-lauren-conrads-5-minute-makeup-routine/)
@@ -136,8 +134,10 @@ Love that lip color, too!
 - [riche stylo always pearly](https://makeup.allwomenstalk.com/secrets-girls-with-gorgeous-makeup-wont-tell-you/)
 - [nose lashes](https://beauty.allwomenstalk.com/things-you-need-to-do-for-long-lashes/)
 - [make up colorful](https://makeup.allwomenstalk.com/gorgeous-ways-to-add-some-color-to-your-face/)
-- [13 Classic Makeup Looks to Rock ...](https://beauty.allwomenstalk.com/classic-makeup-looks-to-rock/)
-- [7 Best Smokey Eye Videos ...](https://allwomenstalk.com/7-best-smokey-eye-videos/)
+- [how to use color oops](https://hair.allwomenstalk.com/dont-panic-heres-how-to-fix-that-bad-hair-color/)
+- [learn how to do your makeup](https://makeup.allwomenstalk.com/a-video-for-women-who-have-never-learned-how-to-do-makeup/)
+- [13 Classic Makeup Looks to Rock](https://beauty.allwomenstalk.com/classic-makeup-looks-to-rock/)
+- [7 Best Smokey Eye Videos](https://allwomenstalk.com/7-best-smokey-eye-videos/)
 
 ## Site Information
 

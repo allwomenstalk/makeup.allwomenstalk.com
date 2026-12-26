@@ -1,12 +1,12 @@
 ---
-title: "7 Beauty Products I Totally Hated ..."
-description: "Max Factor 2000 Calorie Mascara; Eucerin Redness Relief Perfecting Lotion; Diorkiss; Nivea Sun-Kissed Gradual Tanning Lotion; Max Factor Colour Adapt"
+title: "7 Beauty Products I Totally Hated"
+description: "Some beauty products are my all time favorites, and yet there are some beauty product I totally hated."
 url: "https://makeup.allwomenstalk.com/beauty-products-i-totally-hated/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Beauty Products I Totally Hated ...
+# 7 Beauty Products I Totally Hated
 
 Some beauty products are my all time favorites, and yet there are some beauty product I totally hated. Now, I won’t speak about perfumes as that has a lot to do with personal taste, however, some products like mascaras, foundations and glosses had major disadvatages anyone could notice really soon. So, here’s the list of those beauty products I totally hated, just in case you ever need a my oppinion:
 
@@ -61,18 +61,18 @@ Yes, these are the beauty product I totally hated and now it’s time for my usu
 
 ## Related Posts
 
-- [7 Dangerous Chemicals Found in Your Makeup Bag ...](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
-- [10 New Makeup Products of Fall 2011 ...](https://makeup.allwomenstalk.com/new-makeup-products-of-fall/)
-- [best oil-free foundation](https://makeup.allwomenstalk.com/light-oil-free-foundations/)
-- [7 Great New Mascaras You've Got to Try ...](https://makeup.allwomenstalk.com/great-new-mascaras-youve-got-to-try/)
-- [newed makeup](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
-- [best mascara under 10](https://makeup.allwomenstalk.com/best-mascaras-under-10-00/)
-- [models own bronzer](https://makeup.allwomenstalk.com/bronzers-under-20/)
-- [best makeup products winter](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
-- [riche stylo shadow infinite sky](https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/)
 - [cosmetics and accessories](https://makeup.allwomenstalk.com/essential-makeup-accessories/)
-- [7 Hair Products My Stylist Loves ...](https://fashion.allwomenstalk.com/7-hair-products-my-stylist-loves/)
-- [7 Best Hairstyling Products Ever ...](https://allwomenstalk.com/7-best-hairstyling-products-ever/)
+- [models own bronzer](https://makeup.allwomenstalk.com/bronzers-under-20/)
+- [7 Great New Mascaras You've Got to Try](https://makeup.allwomenstalk.com/great-new-mascaras-youve-got-to-try/)
+- [best oil-free foundation](https://makeup.allwomenstalk.com/light-oil-free-foundations/)
+- [newed makeup](https://makeup.allwomenstalk.com/hot-new-makeup-products-to-try/)
+- [10 New Makeup Products of Fall 2011](https://makeup.allwomenstalk.com/new-makeup-products-of-fall/)
+- [7 Dangerous Chemicals Found in Your Makeup Bag](https://makeup.allwomenstalk.com/7-dangerous-chemicals-found-in-your-makeup-bag/)
+- [best makeup products winter](https://makeup.allwomenstalk.com/amazing-makeup-must-haves-for-winter-you-simply-need-to-try/)
+- [best mascara under 10](https://makeup.allwomenstalk.com/best-mascaras-under-10-00/)
+- [riche stylo shadow infinite sky](https://makeup.allwomenstalk.com/8-prettiest-eyeshadows-for-spring/)
+- [7 Hair Products My Stylist Loves](https://fashion.allwomenstalk.com/7-hair-products-my-stylist-loves/)
+- [7 Best Hairstyling Products Ever](https://allwomenstalk.com/7-best-hairstyling-products-ever/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Common Makeup Items You Don't Actually Need ..."
-description: "Eye Liner; Primer; Lip Liner; Highlighter; Multiple Individual Concealers"
+title: "7 Common Makeup Items You Don't Actually Need"
+description: "After going through old makeup a few weeks ago, I uncovered quite a few common makeup items you don't actually need."
 url: "https://makeup.allwomenstalk.com/common-makeup-items-you-dont-actually-need/"
 category: "makeup"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 7 Common Makeup Items You Don't Actually Need ...
+# 7 Common Makeup Items You Don't Actually Need
 
 After going through old makeup a few weeks ago, I uncovered quite a few common makeup items you don't actually need. While you might use them, they're not vital to your daily makeup routine. Skip these items and you'll notice the same thing I did. It takes far less time to apply and you still look incredible. Go ahead, clean out your makeup drawer and skip a few steps each morning.
 
@@ -42,18 +42,18 @@ I know we all of our favorite makeup items, but these are items you don't really
 
 ## Related Posts
 
-- [best things to splurge on](https://money.allwomenstalk.com/indispensable-products-women-splurge-on-and-you-should-too/)
+- [loreal paris le stylo pearly](https://beauty.allwomenstalk.com/beauty-products-to-keep-at-work/)
+- [eye shadow palette face one color](https://makeup.allwomenstalk.com/eyeshadow-palettes-for-cool-skin-tones/)
 - [discontinue lipstick](https://beauty.allwomenstalk.com/things-you-can-do-if-your-favorite-beauty-product-is-discontinued/)
-- [shaina and kathy had a fight and haven't talked fo...](https://fashion.allwomenstalk.com/products-all-makeup-and-fashion-junkies-need-to-have/)
 - [organizer for girls](https://makeup.allwomenstalk.com/makeup-organizers-to-bring-order-to-your-stash/)
 - [mascara primer drugstore](https://makeup.allwomenstalk.com/drugstore-mascaras-that-you-should-try/)
-- [body glitter 90s](https://beauty.allwomenstalk.com/90s-make-up-products-thatll-blow-your-mind-and-improve-your-beauty-routine/)
-- [eye shadow palette face one color](https://makeup.allwomenstalk.com/eyeshadow-palettes-for-cool-skin-tones/)
-- [lanzaroti](https://makeup.allwomenstalk.com/gross-products-in-your-make-up-that-you-never-knew-about/)
-- [loreal paris le stylo pearly](https://beauty.allwomenstalk.com/beauty-products-to-keep-at-work/)
 - [thermasilk hair spray](https://beauty.allwomenstalk.com/discontinued-beauty-products-we-wish-would-come-back/)
-- [7 New Make up Products You'll Love ...](https://allwomenstalk.com/7-new-make-up-products-youll-love/)
-- [7 Things You Have to Check in Your Make up Bag ...](https://allwomenstalk.com/7-things-you-have-to-check-in-your-make-up-bag/)
+- [best things to splurge on](https://money.allwomenstalk.com/indispensable-products-women-splurge-on-and-you-should-too/)
+- [shaina and kathy had a fight and haven't talked for weeks. they used to be best friends. how can each of them help fix their relationship?](https://fashion.allwomenstalk.com/products-all-makeup-and-fashion-junkies-need-to-have/)
+- [body glitter 90s](https://beauty.allwomenstalk.com/90s-make-up-products-thatll-blow-your-mind-and-improve-your-beauty-routine/)
+- [lanzaroti](https://makeup.allwomenstalk.com/gross-products-in-your-make-up-that-you-never-knew-about/)
+- [7 New Make up Products You'll Love](https://allwomenstalk.com/7-new-make-up-products-youll-love/)
+- [7 Things You Have to Check in Your Make up Bag](https://allwomenstalk.com/7-things-you-have-to-check-in-your-make-up-bag/)
 
 ## Site Information
 
