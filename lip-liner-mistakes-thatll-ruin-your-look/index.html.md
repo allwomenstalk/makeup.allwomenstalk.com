@@ -3,7 +3,7 @@ title: "Lip Liner Mistakes That'll Ruin Your Look"
 description: "Lip liner is still in style. You can use it to make your lips look larger, or to simply define them."
 url: "https://makeup.allwomenstalk.com/lip-liner-mistakes-thatll-ruin-your-look/"
 category: "makeup"
-last_updated: "2024-05-27"
+last_updated: "2026-12-28"
 ---
 
 # Lip Liner Mistakes That'll Ruin Your Look
@@ -18,7 +18,8 @@ Try to find a lip liner that's the same shade as your lip stick. Unless, of cour
 
 ## 2. Lining Lips before Lipstick
 
-[https://media.giphy.com/media/BnbU4iJcirkUo/giphy.gif](https://media.giphy.com/media/BnbU4iJcirkUo/giphy.gif)
+![Lining Lips before Lipstick](https://media.giphy.com/media/BnbU4iJcirkUo/giphy.gif)
+
 You should actually apply your lipstick first, and then put on your lip liner, so it's easier for you to change or define your lip line.
 
 ## 3. Working Too Fast
