@@ -3,7 +3,7 @@ title: "Tips for Sleeping in Your Makeup"
 description: "You shouldn't make a habit of sleeping in your makeup."
 url: "https://makeup.allwomenstalk.com/tips-for-sleeping-in-your-makeup/"
 category: "makeup"
-last_updated: "2024-04-10"
+last_updated: "2026-12-28"
 ---
 
 # Tips for Sleeping in Your Makeup
@@ -12,12 +12,14 @@ You shouldn't make a habit of sleeping in your makeup. However, Kim K does it al
 
 ## 1. Set Your Makeup with Loose Powder
 
-[https://media.giphy.com/media/gmHYv3SVxRdmM/giphy.gif](https://media.giphy.com/media/gmHYv3SVxRdmM/giphy.gif)
+![Set Your Makeup with Loose Powder](https://media.giphy.com/media/gmHYv3SVxRdmM/giphy.gif)
+
 This way, your makeup will last longer.
 
 ## 2. Skip Your Normal Skincare Routine
 
-[https://media.giphy.com/media/4ZcDctB90D16w/giphy.gif](https://media.giphy.com/media/4ZcDctB90D16w/giphy.gif)
+![Skip Your Normal Skincare Routine](https://media.giphy.com/media/4ZcDctB90D16w/giphy.gif)
+
 Moisturizer, face oils, and eye cream will ruin your makeup, so don't use them if you plan on sleeping in your makeup.
 
 ## 3. Sleep on a Silk Pillowcase
@@ -34,12 +36,14 @@ Try to sleep on your back, so that your makeup doesn't rub off on your pillow an
 
 ## 5. Refresh Your Makeup in the AM
 
-[https://media.giphy.com/media/i6hhAddlCU2C4/giphy.gif](https://media.giphy.com/media/i6hhAddlCU2C4/giphy.gif)
+![Refresh Your Makeup in the AM](https://media.giphy.com/media/i6hhAddlCU2C4/giphy.gif)
+
 Spray some skin mist on your face and touchup the mascara that has faded away overnight.
 
 ## 6. Don't Wear the Same Face of Makeup for More than 18 Hours
 
-[https://media.giphy.com/media/uMxlQ4Th8jYHu/giphy.gif](https://media.giphy.com/media/uMxlQ4Th8jYHu/giphy.gif)
+![Don't Wear the Same Face of Makeup for More than 18 Hours](https://media.giphy.com/media/uMxlQ4Th8jYHu/giphy.gif)
+
 Your skin needs to breathe to stay healthy, you know.
 
 It's not healthy to sleep in your makeup. However, if you're going to do it every once in a while, make sure you follow these tips.
