@@ -3,7 +3,7 @@ title: "Make It Your Mission to Learn These Makeup Tricks in 2016"
 description: "You want to look your best, don't you? That's why you need to work on your makeup technique."
 url: "https://makeup.allwomenstalk.com/make-it-your-mission-to-learn-these-makeup-tricks-in/"
 category: "makeup"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # Make It Your Mission to Learn These Makeup Tricks in 2016
@@ -48,7 +48,8 @@ Everyone's obsessed with eyebrows nowadays. That's why you should learn how to p
 
 ## 7. Fuller Lips
 
-[https://media.giphy.com/media/111jnJg0QK7fri/giphy.gif](https://media.giphy.com/media/111jnJg0QK7fri/giphy.gif)
+![Fuller Lips](https://media.giphy.com/media/111jnJg0QK7fri/giphy.gif)
+
 We have Kylie Jenner to thank for this trend. Even if you don't buy her lip kit, you should try your best to make your lips look fuller.
 
 Are you a pro at any of these things?
